@@ -3406,6 +3406,8 @@ Id: ach_coaches_dlc_suffix
 Suffix for achievement descriptions for Euro Truck Simulator 2 shown on the Steam website (http://steamcommunity.com/stats/227300/achievements/). Appended to every description requiring given DLC/module.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="mg (mg07)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;(Coaches DLC'si gereklidir)&quot;</note>
       </trans-unit>
       <trans-unit id="829924" resname="NEW_ACHIEVEMENT_61_11_NAME">
         <source>Land of Fire and Ice</source>

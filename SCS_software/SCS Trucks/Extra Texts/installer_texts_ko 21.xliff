@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.1" srcLang="en" trgLang="ko" xmlns="urn:oasis:names:tc:xliff:document:2.0" xmlns:mda="urn:oasis:names:tc:xliff:metadata:2.0" xmlns:crowdin="https://crowdin.com/xliff">
+  <file id="48" original="/extra_texts/installer_texts.json">
+    <mda:metadata>
+      <mda:metaGroup category="tool">
+        <mda:meta type="tool-id">crowdin</mda:meta>
+        <mda:meta type="tool-name">Crowdin</mda:meta>
+      </mda:metaGroup>
+    </mda:metadata>
+    <unit id="u46048" name="no_steam">
+      <notes>
+        <note category="source">Id: no_steam
+Error message shown when DLC installer detects that the user is trying to apply it to Steam version of the game.</note>
+      </notes>
+      <segment state="translated">
+        <source>Steam version of the game is not supported by this installer. You need to install the DLC through Steam.</source>
+        <target>스팀 버전의 게임은 이 인스톨러에서 지원하지 않습니다 DLC는 스팀에서 설치해야합니다</target>
+      </segment>
+    </unit>
+    <unit id="u46050" name="app_path_not_found">
+      <notes>
+        <note category="source">Id: app_path_not_found
+Error message shown when DLC installer is unable to automatically locate folder containing the game.</note>
+      </notes>
+      <segment state="translated">
+        <source>Unable to detect the folder containing {#BASE_PRODUCT_NAME}. Please select it.</source>
+        <target>{#BASE_PRODUCT_NAME}가 들어있는 폴더를 검색할 수 없습니다.</target>
+      </segment>
+    </unit>
+    <unit id="u46052" name="not_found">
+      <notes>
+        <note category="source">Id: not_found
+Error message shown by DLC installer when the user selects folder which does not contain the game.</note>
+      </notes>
+      <segment state="translated">
+        <source>The specified folder does not contain {#BASE_PRODUCT_NAME}. You need to select the folder containing the game.</source>
+        <target>지정된 폴더 안에 {#BASE_PRODUCT_NAME}가 포함되어 있지 않습니다. 게임이 들어있는 폴더를 선택하십시오.</target>
+      </segment>
+    </unit>
+    <unit id="u46054" name="not_dir">
+      <notes>
+        <note category="source">Id: not_dir
+Error message shown by DLC installer when the selected folder does not exist.</note>
+        <note category="x-crowdin-comment" crowdin:from="REMOVED_USER">Mellor &quot;cartafol&quot;:
+&quot;O cartafol especificado non existe. Tes que indicar o cartafol que conteña {#BASE_PRODUCT_NAME}.&quot;</note>
+      </notes>
+      <segment state="translated">
+        <source>The specified folder does not exist. You need to select the folder containing {#BASE_PRODUCT_NAME}.</source>
+        <target>지정한 폴더가 존재하지 않습니다 당신은 {#BASE_PRODUCT_NAME}(이)가 들어있는 폴더를 선택해야 합니다.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

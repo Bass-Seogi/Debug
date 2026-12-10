@@ -5,6 +5,16 @@
       <tool tool-id="crowdin" tool-name="Crowdin" tool-version="1.1"/>
     </header>
     <body>
+      <trans-unit id="438" resname="lang_name">
+        <source>English</source>
+        <target state="translated">한국어</target>
+        <context-group purpose="information">
+          <context context-type="source">lang_name
+
+Id: lang_name
+Name of currently selected language, please do not translate, put your native language name here in your native language.</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="72180" resname="steam_controller">
         <source>Steam Controller</source>
         <target state="translated">스팀 컨트롤러</target>
@@ -16,14 +26,13 @@ Name of Steam Controller input device. It is followed by ID number (e.g. `Steam 
 Group: Steam Controller UI localization in game</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="438" resname="lang_name">
-        <source>English</source>
-        <target state="translated">한국어</target>
+      <trans-unit id="440" resname="moded_game">
+        <source>The game contains unauthorized modifications. No support is available for modified game. In case of problems or crashes try to remove your mod packs!</source>
+        <target state="translated">무단으로 변경된 데이터가 게임에 포함되어있습니다. 수정된 게임은 지원 대상이 아닙니다. 문제 또는 충돌이 발생할 경우 MOD를 제거하시기 바랍니다!</target>
         <context-group purpose="information">
-          <context context-type="source">lang_name
+          <context context-type="source">moded_game
 
-Id: lang_name
-Name of currently selected language, please do not translate, put your native language name here in your native language.</context>
+Id: moded_game</context>
         </context-group>
       </trans-unit>
       <trans-unit id="72182" resname="steam_emulated_controller">
@@ -35,15 +44,6 @@ Name of currently selected language, please do not translate, put your native la
 Id: steam_emulated_controller
 Name of input device which is emulated by Steam Controler API. It is followed by ID number (e.g. `Steam Emulated Controller 000000123456789A`).
 Group: Steam Controller UI localization in game</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="440" resname="moded_game">
-        <source>The game contains unauthorized modifications. No support is available for modified game. In case of problems or crashes try to remove your mod packs!</source>
-        <target state="translated">무단으로 변경된 데이터가 게임에 포함되어있습니다. 수정된 게임은 지원 대상이 아닙니다. 문제 또는 충돌이 발생할 경우 MOD를 제거하시기 바랍니다!</target>
-        <context-group purpose="information">
-          <context context-type="source">moded_game
-
-Id: moded_game</context>
         </context-group>
       </trans-unit>
       <trans-unit id="442" resname="europe.mbd">
@@ -107,16 +107,6 @@ Id: sctrl_action_set_layer_default
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="708142" resname="loading_location_country" translate="no">
-        <source>Somewhere in $COUNTRY$</source>
-        <target state="translated">$COUNTRY$ 어딘가에</target>
-        <context-group purpose="information">
-          <context context-type="source">loading_location_country
-
-Id: loading_location_country
-Message shown on loading screen when player location is inside specific country.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="554975" resname="steam_sctrl_action_set_layer_map">
         <source>Map</source>
         <target state="translated">지도</target>
@@ -125,6 +115,16 @@ Message shown on loading screen when player location is inside specific country.
 
 Id: sctrl_action_set_layer_map
 Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="708142" resname="loading_location_country" translate="no">
+        <source>Somewhere in $COUNTRY$</source>
+        <target state="translated">$COUNTRY$ 어딘가에</target>
+        <context-group purpose="information">
+          <context context-type="source">loading_location_country
+
+Id: loading_location_country
+Message shown on loading screen when player location is inside specific country.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="554977" resname="steam_sctrl_action_set_layer_truck_config">
@@ -167,6 +167,16 @@ Id: current_job_title</context>
         </context-group>
         <note from="Krezzin" priority="4">&quot;Текуща работа&quot; в момента се появява на няколко места - на работния плот и на зареждащия екран, в случая: &quot;Текуща работа: замразена храна&quot;. Така &quot;работа&quot; може да се замести от &quot;доставка&quot; и се получи по-добрият вариант: &quot;Текуща доставка: замразена храна&quot;</note>
       </trans-unit>
+      <trans-unit id="554981" resname="steam_sctrl_action_set_driving">
+        <source>Driving</source>
+        <target state="translated">주행</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_set_driving
+
+Id: sctrl_action_set_driving
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="448" resname="desktop">
         <source>Desktop</source>
         <target state="translated">바탕화면</target>
@@ -177,13 +187,13 @@ Id: desktop
 Icon label under &quot;Back to desktop&quot; button</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="554981" resname="steam_sctrl_action_set_driving">
-        <source>Driving</source>
-        <target state="translated">주행</target>
+      <trans-unit id="554983" resname="steam_sctrl_action_set_layer_photo_mode">
+        <source>Photo Mode</source>
+        <target state="translated">포토 모드</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_set_driving
+          <context context-type="source">steam_sctrl_action_set_layer_photo_mode
 
-Id: sctrl_action_set_driving
+Id: sctrl_action_set_layer_photo_mode
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
@@ -196,16 +206,6 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: engine_t
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="554983" resname="steam_sctrl_action_set_layer_photo_mode">
-        <source>Photo Mode</source>
-        <target state="translated">포토 모드</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_set_layer_photo_mode
-
-Id: sctrl_action_set_layer_photo_mode
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="554985" resname="steam_sctrl_action_set_layer_photo_walk">
@@ -251,6 +251,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="554989" resname="steam_sctrl_action_mouse_rel_position">
+        <source>Mouse Move</source>
+        <target state="translated">마우스 이동</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_mouse_rel_position
+
+Id: sctrl_action_mouse_rel_position
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="456" resname="transmission">
         <source>Transmission</source>
         <target state="translated">변속기</target>
@@ -262,13 +273,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="554989" resname="steam_sctrl_action_mouse_rel_position">
-        <source>Mouse Move</source>
-        <target state="translated">마우스 이동</target>
+      <trans-unit id="554991" resname="steam_sctrl_action_mouse_button_left">
+        <source>Mouse Left</source>
+        <target state="translated">마우스 왼쪽</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_mouse_rel_position
+          <context context-type="source">steam_sctrl_action_mouse_button_left
 
-Id: sctrl_action_mouse_rel_position
+Id: sctrl_action_mouse_button_left
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -290,17 +301,6 @@ https://stdict.korean.go.kr/search/searchView.do?word_no=440627&amp;searchKeywor
 Please check your Crowdin messege.
 수정하신 문자 중 '섀'를 포함한 일부 문자는 게임에서 표시되지 않습니다. 예전 문자로 복원하십시오.
 이와 관련된 내용은 Crowdin 메시지로 보내드렸습니다.</note>
-      </trans-unit>
-      <trans-unit id="554991" resname="steam_sctrl_action_mouse_button_left">
-        <source>Mouse Left</source>
-        <target state="translated">마우스 왼쪽</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_mouse_button_left
-
-Id: sctrl_action_mouse_button_left
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
       </trans-unit>
       <trans-unit id="460" resname="chassis">
         <source>Chassis</source>
@@ -324,17 +324,6 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="554995" resname="steam_sctrl_action_pause">
-        <source>Pause</source>
-        <target state="translated">일시 정지</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_pause
-
-Id: sctrl_action_pause
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="462" resname="cabin_t">
         <source>CABIN</source>
         <target state="translated">캐빈</target>
@@ -346,13 +335,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="554997" resname="steam_sctrl_action_back">
-        <source>Back</source>
-        <target state="translated">이전</target>
+      <trans-unit id="554995" resname="steam_sctrl_action_pause">
+        <source>Pause</source>
+        <target state="translated">일시 정지</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_back
+          <context context-type="source">steam_sctrl_action_pause
 
-Id: sctrl_action_back
+Id: sctrl_action_pause
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -366,6 +355,17 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: cabin
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="554997" resname="steam_sctrl_action_back">
+        <source>Back</source>
+        <target state="translated">이전</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_back
+
+Id: sctrl_action_back
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="466" resname="wheels_t">
@@ -390,6 +390,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555001" resname="steam_sctrl_action_aforward">
+        <source>Throttle/Forward</source>
+        <target state="translated">가속/전진</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_aforward
+
+Id: sctrl_action_aforward
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="468" resname="wheels">
         <source>Wheels</source>
         <target state="translated">휠</target>
@@ -401,13 +412,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555001" resname="steam_sctrl_action_aforward">
-        <source>Throttle/Forward</source>
-        <target state="translated">가속/전진</target>
+      <trans-unit id="555003" resname="steam_sctrl_action_abackward">
+        <source>Brake/Backward</source>
+        <target state="translated">브레이크/후진</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_aforward
+          <context context-type="source">steam_sctrl_action_abackward
 
-Id: sctrl_action_aforward
+Id: sctrl_action_abackward
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -426,13 +437,13 @@ Keep the uppercased strings in upper case where possible.</context>
 כי מדובר במשאית עם שני מושבים ומיטה לפעמים. קשה לקרוא לזה ממש תא נוסעים.</note>
         <note from="Constantinos (Costpap)" priority="4">The currently provided translation in Greek is incorrect, as it includes a space at the end of the text which is not present in the original text. Due to that, I suggest that my translation should be considered instead.</note>
       </trans-unit>
-      <trans-unit id="555003" resname="steam_sctrl_action_abackward">
-        <source>Brake/Backward</source>
-        <target state="translated">브레이크/후진</target>
+      <trans-unit id="555005" resname="steam_sctrl_action_clutch">
+        <source>Clutch</source>
+        <target state="translated">클러치</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_abackward
+          <context context-type="source">steam_sctrl_action_clutch
 
-Id: sctrl_action_abackward
+Id: sctrl_action_clutch
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -448,15 +459,15 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555005" resname="steam_sctrl_action_clutch">
-        <source>Clutch</source>
-        <target state="translated">클러치</target>
+      <trans-unit id="474" resname="accessory_t">
+        <source>ACCESSORIES</source>
+        <target state="translated">액세서리</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_clutch
+          <context context-type="source">accessory_t
 
-Id: sctrl_action_clutch
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
+Id: accessory_t
+Group: Names of list categories which might be shown in various shopping screens.
+Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555007" resname="steam_sctrl_action_scrol_up">
@@ -470,15 +481,15 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="474" resname="accessory_t">
-        <source>ACCESSORIES</source>
-        <target state="translated">액세서리</target>
+      <trans-unit id="555009" resname="steam_sctrl_action_scrol_dwn">
+        <source>Scroll Down</source>
+        <target state="translated">스크롤 다운</target>
         <context-group purpose="information">
-          <context context-type="source">accessory_t
+          <context context-type="source">steam_sctrl_action_scrol_dwn
 
-Id: accessory_t
-Group: Names of list categories which might be shown in various shopping screens.
-Keep the uppercased strings in upper case where possible.</context>
+Id: sctrl_action_scrol_dwn
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="476" resname="accessory">
@@ -490,17 +501,6 @@ Keep the uppercased strings in upper case where possible.</context>
 Id: accessory
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555009" resname="steam_sctrl_action_scrol_dwn">
-        <source>Scroll Down</source>
-        <target state="translated">스크롤 다운</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_scrol_dwn
-
-Id: sctrl_action_scrol_dwn
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="587605" resname="in_accessory_t">
@@ -525,17 +525,6 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555013" resname="steam_sctrl_action_mapzoom_out">
-        <source>Map Zoom Out</source>
-        <target state="translated">지도 축소</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_mapzoom_out
-
-Id: sctrl_action_mapzoom_out
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="587607" resname="in_accessory">
         <source>Interior Accessories</source>
         <target state="translated">인테리어 액세서리</target>
@@ -545,6 +534,17 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: in_accessory
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555013" resname="steam_sctrl_action_mapzoom_out">
+        <source>Map Zoom Out</source>
+        <target state="translated">지도 축소</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_mapzoom_out
+
+Id: sctrl_action_mapzoom_out
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="478" resname="paint_job_t">
@@ -578,6 +578,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555017" resname="steam_sctrl_action_skip">
+        <source>Skip</source>
+        <target state="translated">건너뛰기</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_skip
+
+Id: sctrl_action_skip
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="480" resname="paint_job">
         <source>Stock colour</source>
         <target state="translated">순정 색상</target>
@@ -591,17 +602,6 @@ Keep the uppercased strings in upper case where possible.</context>
         </context-group>
         <note from="Alexandre Brochu (rookie_one)" priority="4">The currently approved translation is not correct, please review my translation:
 &quot;Couleurs d'origines&quot;</note>
-      </trans-unit>
-      <trans-unit id="555017" resname="steam_sctrl_action_skip">
-        <source>Skip</source>
-        <target state="translated">건너뛰기</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_skip
-
-Id: sctrl_action_skip
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
       </trans-unit>
       <trans-unit id="482" resname="every_paint_job_t">
         <source>PAINT JOB</source>
@@ -649,17 +649,6 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="684322" resname="brand_t" translate="no">
-        <source>VEHICLE DESIGN</source>
-        <target state="translated">차량 디자인</target>
-        <context-group purpose="information">
-          <context context-type="source">brand_t
-
-Id: brand_t
-Group: Names of list categories which might be shown in various shopping screens.
-Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="555023" resname="steam_sctrl_action_j_up">
         <source>Up</source>
         <target state="translated">위</target>
@@ -669,6 +658,17 @@ Keep the uppercased strings in upper case where possible.</context>
 Id: sctrl_action_j_up
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="684322" resname="brand_t" translate="no">
+        <source>VEHICLE DESIGN</source>
+        <target state="translated">차량 디자인</target>
+        <context-group purpose="information">
+          <context context-type="source">brand_t
+
+Id: brand_t
+Group: Names of list categories which might be shown in various shopping screens.
+Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="684324" resname="brand" translate="no">
@@ -693,6 +693,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555027" resname="steam_sctrl_action_joy_nav_prv">
+        <source>Previous Screen</source>
+        <target state="translated">이전 화면</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_joy_nav_prv
+
+Id: sctrl_action_joy_nav_prv
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="490" resname="basket_t">
         <source>ORDER</source>
         <target state="translated">주문</target>
@@ -705,13 +716,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555027" resname="steam_sctrl_action_joy_nav_prv">
-        <source>Previous Screen</source>
-        <target state="translated">이전 화면</target>
+      <trans-unit id="555029" resname="steam_sctrl_action_joy_nav_nxt">
+        <source>Next Screen</source>
+        <target state="translated">다음 화면</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_joy_nav_prv
+          <context context-type="source">steam_sctrl_action_joy_nav_nxt
 
-Id: sctrl_action_joy_nav_prv
+Id: sctrl_action_joy_nav_nxt
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -729,13 +740,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555029" resname="steam_sctrl_action_joy_nav_nxt">
-        <source>Next Screen</source>
-        <target state="translated">다음 화면</target>
+      <trans-unit id="555031" resname="steam_sctrl_action_joy_sec_prv">
+        <source>Previous Tab</source>
+        <target state="translated">이전 탭</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_joy_nav_nxt
+          <context context-type="source">steam_sctrl_action_joy_sec_prv
 
-Id: sctrl_action_joy_nav_nxt
+Id: sctrl_action_joy_sec_prv
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -752,15 +763,16 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555031" resname="steam_sctrl_action_joy_sec_prv">
-        <source>Previous Tab</source>
-        <target state="translated">이전 탭</target>
+      <trans-unit id="684330" resname="current_vehicle_params" translate="no">
+        <source>Vehicle Configuration</source>
+        <target state="translated">차량 구성</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_joy_sec_prv
+          <context context-type="source">current_vehicle_params
 
-Id: sctrl_action_joy_sec_prv
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
+Id: current_vehicle_params
+Header inside the vehicle analysis widget for vehicle parameters
+Group: Names of list categories which might be shown in various shopping screens.
+Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555033" resname="steam_sctrl_action_joy_sec_nxt">
@@ -772,18 +784,6 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: sctrl_action_joy_sec_nxt
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="684330" resname="current_vehicle_params" translate="no">
-        <source>Vehicle Configuration</source>
-        <target state="translated">차량 구성</target>
-        <context-group purpose="information">
-          <context context-type="source">current_vehicle_params
-
-Id: current_vehicle_params
-Header inside the vehicle analysis widget for vehicle parameters
-Group: Names of list categories which might be shown in various shopping screens.
-Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="684332" resname="current_vehicle_parameters" translate="no">
@@ -925,6 +925,17 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555041" resname="steam_sctrl_action_shortcut_4">
+        <source>Shortcut 4</source>
+        <target state="translated">바로가기 4</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_shortcut_4
+
+Id: sctrl_action_shortcut_4
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="510" resname="engine_torque">
         <source>Torque</source>
         <target state="translated">토크</target>
@@ -937,13 +948,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555041" resname="steam_sctrl_action_shortcut_4">
-        <source>Shortcut 4</source>
-        <target state="translated">바로가기 4</target>
+      <trans-unit id="589829" resname="steam_sctrl_action_shortcut_4h" translate="no">
+        <source>Shortcut 4 Hold</source>
+        <target state="translated">바로가기 4 홀드</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_shortcut_4
+          <context context-type="source">steam_sctrl_action_shortcut_4h
 
-Id: sctrl_action_shortcut_4
+Id: sctrl_action_shortcut_4h
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -960,13 +971,13 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="589829" resname="steam_sctrl_action_shortcut_4h" translate="no">
-        <source>Shortcut 4 Hold</source>
-        <target state="translated">바로가기 4 홀드</target>
+      <trans-unit id="555043" resname="steam_sctrl_action_j_cam_lk">
+        <source>Truck Scene Camera Look</source>
+        <target state="translated">트럭 장면 카메라 보기</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_shortcut_4h
+          <context context-type="source">steam_sctrl_action_j_cam_lk
 
-Id: sctrl_action_shortcut_4h
+Id: sctrl_action_j_cam_lk
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -981,17 +992,6 @@ Id: last_gear_ratio
 Last Gear Ratio of the gearbox
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555043" resname="steam_sctrl_action_j_cam_lk">
-        <source>Truck Scene Camera Look</source>
-        <target state="translated">트럭 장면 카메라 보기</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_j_cam_lk
-
-Id: sctrl_action_j_cam_lk
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555045" resname="steam_sctrl_action_j_cam_mv">
@@ -1024,6 +1024,17 @@ https://prnt.sc/VOlJ6RecgFW_ - You can see that text is too long and it looks un
         <note from="Alexander Tselikov (San_Sany4)" priority="4">Alternatively, I suggest just using «Главная пара». It is short and popular way to say the ratio that makes sense in context, e.g. «У этого моста главная пара 3,08».</note>
         <note from="* ResTed * (_ResTed_)" priority="4">Question is still relevant...</note>
       </trans-unit>
+      <trans-unit id="555047" resname="steam_sctrl_action_j_trzoom_in">
+        <source>Truck Scene Zoom In</source>
+        <target state="translated">트럭 장면 확대</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_j_trzoom_in
+
+Id: sctrl_action_j_trzoom_in
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="518" resname="effective_wheel_base">
         <source>Effective Wheelbase</source>
         <target state="translated">유효 축간거리</target>
@@ -1034,17 +1045,6 @@ Id: effective_wheel_base
 truck's wheelbase in meters, m
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555047" resname="steam_sctrl_action_j_trzoom_in">
-        <source>Truck Scene Zoom In</source>
-        <target state="translated">트럭 장면 확대</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_j_trzoom_in
-
-Id: sctrl_action_j_trzoom_in
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="520" resname="steer_angle">
@@ -1070,6 +1070,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555051" resname="steam_sctrl_action_j_mapzom_in">
+        <source>Map Zoom In</source>
+        <target state="translated">지도 확대</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_j_mapzom_in
+
+Id: sctrl_action_j_mapzom_in
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="522" resname="retarder_analysis">
         <source>Retarder</source>
         <target state="translated">리타더</target>
@@ -1080,17 +1091,6 @@ Id: retarder_analysis
 retarder presense value yes / no
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555051" resname="steam_sctrl_action_j_mapzom_in">
-        <source>Map Zoom In</source>
-        <target state="translated">지도 확대</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_j_mapzom_in
-
-Id: sctrl_action_j_mapzom_in
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="524" resname="powered_axles">
@@ -1185,17 +1185,6 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555061" resname="steam_sctrl_action_phot_z_j_out">
-        <source>Photo Mode Zoom Out</source>
-        <target state="translated">포토 모드 축소</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_phot_z_j_out
-
-Id: sctrl_action_phot_z_j_out
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="532" resname="power">
         <source>Engine Power</source>
         <target state="translated">엔진 마력</target>
@@ -1210,16 +1199,15 @@ Keep the uppercased strings in upper case where possible.</context>
         <note from="* ResTed * (_ResTed_)" priority="4">The currently approved translation is not correct. Please review my suggestion:
 &quot;Мощность&quot; - the full translation does not fit in the line and the text is overlaid. Since the window shows information about the truck, one word &quot;Power&quot; is enough to understand that this is the power of the truck, or rather its engine.</note>
       </trans-unit>
-      <trans-unit id="103072" resname="truck_analysis_heavy_introduction" translate="no">
-        <source>You are about to set for a heavy haul job. Review your current truck configuration to make sure it's up to the task.</source>
-        <target state="translated">중량화물을 운송하려고 합니다. 현재 트럭 구성을 검토하여 문제가 없는지 확인하십시오.</target>
+      <trans-unit id="555061" resname="steam_sctrl_action_phot_z_j_out">
+        <source>Photo Mode Zoom Out</source>
+        <target state="translated">포토 모드 축소</target>
         <context-group purpose="information">
-          <context context-type="source">truck_analysis_heavy_introduction
+          <context context-type="source">steam_sctrl_action_phot_z_j_out
 
-Id: truck_analysis_heavy_introduction
-Description in the truck analysis pop-up window when taking heavy cargo job
-Group: Names of list categories which might be shown in various shopping screens.
-Keep the uppercased strings in upper case where possible.</context>
+Id: sctrl_action_phot_z_j_out
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555063" resname="steam_sctrl_action_photoup">
@@ -1231,6 +1219,18 @@ Keep the uppercased strings in upper case where possible.</context>
 Id: sctrl_action_photoup
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="103072" resname="truck_analysis_heavy_introduction" translate="no">
+        <source>You are about to set for a heavy haul job. Review your current truck configuration to make sure it's up to the task.</source>
+        <target state="translated">중량화물을 운송하려고 합니다. 현재 트럭 구성을 검토하여 문제가 없는지 확인하십시오.</target>
+        <context-group purpose="information">
+          <context context-type="source">truck_analysis_heavy_introduction
+
+Id: truck_analysis_heavy_introduction
+Description in the truck analysis pop-up window when taking heavy cargo job
+Group: Names of list categories which might be shown in various shopping screens.
+Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="684334" resname="vehicle_analysis_info_tooltip" translate="no">
@@ -1279,17 +1279,6 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555069" resname="steam_sctrl_action_photosman">
-        <source>Photo Mode Open Gallery</source>
-        <target state="translated">포토 모드 갤러리 열기</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_photosman
-
-Id: sctrl_action_photosman
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="540" resname="heavy_cargo_tooltip">
         <source>Optimized for heavy haulage and special transport</source>
         <target state="translated">중량화물 및 특수화물 운송 업무에 최적화 됨</target>
@@ -1300,6 +1289,17 @@ Id: heavy_cargo_tooltip
 Tooltip description for the Heavy Cargo bar in Truck Analysis
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555069" resname="steam_sctrl_action_photosman">
+        <source>Photo Mode Open Gallery</source>
+        <target state="translated">포토 모드 갤러리 열기</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_photosman
+
+Id: sctrl_action_photosman
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555071" resname="steam_sctrl_action_photonames">
@@ -1325,6 +1325,17 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555073" resname="steam_sctrl_action_photo_hctrl">
+        <source>Photo Mode Toggle Controls</source>
+        <target state="translated">포토 모드 컨트롤 윈도우 토글</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_photo_hctrl
+
+Id: sctrl_action_photo_hctrl
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="684338" resname="hill_climbing_tooltip" translate="no">
         <source>Optimisation of vehicle's power-train for smoother hill climbing and descent</source>
         <target state="translated">오르막과 내리막을 더욱 부드럽게 주행하기 위해 최적화된 차량 파워트레인</target>
@@ -1335,17 +1346,6 @@ Id: hill_climbing_tooltip
 Tooltip description for the Hill Traversal bar in Vehicle Analysis
 Group: Names of list categories which might be shown in various shopping screens.
 Keep the uppercased strings in upper case where possible.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555073" resname="steam_sctrl_action_photo_hctrl">
-        <source>Photo Mode Toggle Controls</source>
-        <target state="translated">포토 모드 컨트롤 윈도우 토글</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_photo_hctrl
-
-Id: sctrl_action_photo_hctrl
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555075" resname="steam_sctrl_action_photo_opts">
@@ -1373,17 +1373,6 @@ Keep the uppercased strings in upper case where possible.</context>
         <note from="haimlvov10" priority="4">Can we have screenshots of the UI, to get a better understanding of the spoken context?</note>
         <note from="Davide Scambelluri (fagiani)" priority="4">In italian &quot;ruvide&quot; is not correct in the context of describing a road.</note>
       </trans-unit>
-      <trans-unit id="555077" resname="steam_sctrl_action_photores">
-        <source>Photo Mode Reset Settings</source>
-        <target state="translated">포토 모드 설정 초기화</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_photores
-
-Id: sctrl_action_photores
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="548" resname="analysis_popup_heavy_tooltip">
         <source>This parameter is essential for heavy cargo transport</source>
         <target state="translated">이 항목은 중량화물 수송에 필수적임</target>
@@ -1396,14 +1385,15 @@ Group: Names of list categories which might be shown in various shopping screens
 Keep the uppercased strings in upper case where possible.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="550" resname="personal_t">
-        <source>PERSONAL STATUS</source>
-        <target state="translated">내 현재 상태</target>
+      <trans-unit id="555077" resname="steam_sctrl_action_photores">
+        <source>Photo Mode Reset Settings</source>
+        <target state="translated">포토 모드 설정 초기화</target>
         <context-group purpose="information">
-          <context context-type="source">personal_t
+          <context context-type="source">steam_sctrl_action_photores
 
-Id: personal_t
-Title of window containing information about the player's avatar. Please keep in upper case where possible.</context>
+Id: sctrl_action_photores
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555079" resname="steam_sctrl_action_simple_accept">
@@ -1417,14 +1407,14 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="552" resname="company_t">
-        <source>COMPANY STATUS</source>
-        <target state="translated">회사 현황</target>
+      <trans-unit id="550" resname="personal_t">
+        <source>PERSONAL STATUS</source>
+        <target state="translated">내 현재 상태</target>
         <context-group purpose="information">
-          <context context-type="source">company_t
+          <context context-type="source">personal_t
 
-Id: company_t
-Title of window containing information about player's company. Please keep in upper case where possible.</context>
+Id: personal_t
+Title of window containing information about the player's avatar. Please keep in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555081" resname="steam_sctrl_action_simple_cancel">
@@ -1436,6 +1426,16 @@ Title of window containing information about player's company. Please keep in up
 Id: sctrl_action_simple_cancel
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="552" resname="company_t">
+        <source>COMPANY STATUS</source>
+        <target state="translated">회사 현황</target>
+        <context-group purpose="information">
+          <context context-type="source">company_t
+
+Id: company_t
+Title of window containing information about player's company. Please keep in upper case where possible.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555083" resname="steam_sctrl_action_simple_context1">
@@ -1548,6 +1548,17 @@ Title of the screen. Please keep in upper case where possible.&quot;
 Group: Screen showing list of the upgrades.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555093" resname="steam_sctrl_action_simple_pov1_right">
+        <source>D-pad Right Button</source>
+        <target state="translated">Dpad 오른쪽 버튼</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_pov1_right
+
+Id: sctrl_action_simple_pov1_right
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="16440" resname="truck_upgrades">
         <source>Truck Upgrades</source>
         <target state="translated">트럭 업그레이드</target>
@@ -1559,13 +1570,13 @@ The name of the screen containing truck upgrades.
 Group: Screen showing list of the upgrades.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555093" resname="steam_sctrl_action_simple_pov1_right">
-        <source>D-pad Right Button</source>
-        <target state="translated">Dpad 오른쪽 버튼</target>
+      <trans-unit id="555095" resname="steam_sctrl_action_simple_pov1_down">
+        <source>D-pad Down Button</source>
+        <target state="translated">Dpad 아래쪽 버튼</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_pov1_right
+          <context context-type="source">steam_sctrl_action_simple_pov1_down
 
-Id: sctrl_action_simple_pov1_right
+Id: sctrl_action_simple_pov1_down
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -1581,13 +1592,13 @@ The name of the screen containing trailer upgrades.
 Group: Screen showing list of the upgrades.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555095" resname="steam_sctrl_action_simple_pov1_down">
-        <source>D-pad Down Button</source>
-        <target state="translated">Dpad 아래쪽 버튼</target>
+      <trans-unit id="555097" resname="steam_sctrl_action_simple_pov1_left">
+        <source>D-pad Left Button</source>
+        <target state="translated">Dpad 왼쪽 버튼</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_pov1_down
+          <context context-type="source">steam_sctrl_action_simple_pov1_left
 
-Id: sctrl_action_simple_pov1_down
+Id: sctrl_action_simple_pov1_left
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -1601,17 +1612,6 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: new_upgrades_about
 Help message associated with new upgrades icon.
 Group: Screen showing list of the upgrades.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555097" resname="steam_sctrl_action_simple_pov1_left">
-        <source>D-pad Left Button</source>
-        <target state="translated">Dpad 왼쪽 버튼</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_pov1_left
-
-Id: sctrl_action_simple_pov1_left
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555099" resname="steam_sctrl_action_simple_lb">
@@ -1658,17 +1658,6 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555103" resname="steam_sctrl_action_simple_menu1">
-        <source>Menu 1 Button</source>
-        <target state="translated">메뉴 1 버튼</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_menu1
-
-Id: sctrl_action_simple_menu1
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="570" resname="new_upgrades_notice">
         <source>New upgrades available!</source>
         <target state="translated">새 업그레이드가 존재합니다!</target>
@@ -1678,6 +1667,17 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: new_upgrades_notice
 Shown as icon in corner of screen when new upgrades are available.
 Group: Screen showing list of the upgrades.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555103" resname="steam_sctrl_action_simple_menu1">
+        <source>Menu 1 Button</source>
+        <target state="translated">메뉴 1 버튼</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_menu1
+
+Id: sctrl_action_simple_menu1
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555105" resname="steam_sctrl_action_simple_menu2">
@@ -1723,6 +1723,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555109" resname="steam_sctrl_action_simple_x">
+        <source>Left Stick X</source>
+        <target state="translated">왼쪽 스틱 X</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_x
+
+Id: sctrl_action_simple_x
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="347500" resname="truck_service_t">
         <source>SERVICE</source>
         <target state="translated">서비스</target>
@@ -1733,17 +1744,6 @@ Id: truck_service_t
 Title of the screen. Please keep in upper case where possible.
 Group: Truck service screen.
 Allows to repair damaged components of the truck.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555109" resname="steam_sctrl_action_simple_x">
-        <source>Left Stick X</source>
-        <target state="translated">왼쪽 스틱 X</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_x
-
-Id: sctrl_action_simple_x
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555111" resname="steam_sctrl_action_simple_y">
@@ -1793,17 +1793,6 @@ Group: Truck service screen.
 Allows to repair damaged components of the truck.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555115" resname="steam_sctrl_action_simple_rx">
-        <source>Right Stick X</source>
-        <target state="translated">오른쪽 스틱 X</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_rx
-
-Id: sctrl_action_simple_rx
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="582" resname="damage_t">
         <source>DAMAGE REPORT</source>
         <target state="translated">대미지 리포트</target>
@@ -1814,6 +1803,17 @@ Id: damage_t
 Header of section displaying status of individual components of the vehicle (engine, transmission, ....). Please keep in upper case where possible. Please keep in upper case where possible.
 Group: Truck service screen.
 Allows to repair damaged components of the truck.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555115" resname="steam_sctrl_action_simple_rx">
+        <source>Right Stick X</source>
+        <target state="translated">오른쪽 스틱 X</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_rx
+
+Id: sctrl_action_simple_rx
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555117" resname="steam_sctrl_action_simple_ry">
@@ -1908,17 +1908,6 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555125" resname="steam_sctrl_action_simple_v1">
-        <source>Axis 1</source>
-        <target state="translated">축 1</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_v1
-
-Id: sctrl_action_simple_v1
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="347510" resname="repair">
         <source>Confirm</source>
         <target state="translated">확인</target>
@@ -1929,6 +1918,17 @@ Id: repair
 Button which confirms selected actions.
 Group: Truck service screen.
 Allows to repair damaged components of the truck.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555125" resname="steam_sctrl_action_simple_v1">
+        <source>Axis 1</source>
+        <target state="translated">축 1</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_v1
+
+Id: sctrl_action_simple_v1
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555127" resname="steam_sctrl_action_simple_v2x">
@@ -1954,6 +1954,17 @@ Group: Truck service screen.
 Allows to repair damaged components of the truck.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555129" resname="steam_sctrl_action_simple_v2y">
+        <source>Axis 2 Y</source>
+        <target state="translated">축 2 Y</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_v2y
+
+Id: sctrl_action_simple_v2y
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="684348" resname="vehicle_config_t" translate="no">
         <source>CONFIGURATOR</source>
         <target state="translated">차량 구성</target>
@@ -1966,13 +1977,13 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555129" resname="steam_sctrl_action_simple_v2y">
-        <source>Axis 2 Y</source>
-        <target state="translated">축 2 Y</target>
+      <trans-unit id="555131" resname="steam_sctrl_action_simple_v2">
+        <source>Axis 2</source>
+        <target state="translated">축 2</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_v2y
+          <context context-type="source">steam_sctrl_action_simple_v2
 
-Id: sctrl_action_simple_v2y
+Id: sctrl_action_simple_v2
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -1987,17 +1998,6 @@ Id: vehicle_config
 Icon allowing player to upgrade the vehicle.
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555131" resname="steam_sctrl_action_simple_v2">
-        <source>Axis 2</source>
-        <target state="translated">축 2</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_v2
-
-Id: sctrl_action_simple_v2
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555133" resname="steam_sctrl_action_simple_v3x">
@@ -2023,18 +2023,6 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="592" resname="price">
-        <source>Price</source>
-        <target state="translated">가격</target>
-        <context-group purpose="information">
-          <context context-type="source">price
-
-Id: price
-Label of line with combined price of all new parts in basket.
-Group: Truck upgrade/configuration screen.
-Allows to add or remove various accessories.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="555135" resname="steam_sctrl_action_simple_v3y">
         <source>Axis 3 Y</source>
         <target state="translated">축 3 Y</target>
@@ -2046,15 +2034,16 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555137" resname="steam_sctrl_action_simple_v3">
-        <source>Axis 3</source>
-        <target state="translated">축 3</target>
+      <trans-unit id="592" resname="price">
+        <source>Price</source>
+        <target state="translated">가격</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_v3
+          <context context-type="source">price
 
-Id: sctrl_action_simple_v3
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
+Id: price
+Label of line with combined price of all new parts in basket.
+Group: Truck upgrade/configuration screen.
+Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="594" resname="refund">
@@ -2069,13 +2058,13 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555139" resname="steam_sctrl_action_simple_v4x">
-        <source>Axis 4 X</source>
-        <target state="translated">축 4 X</target>
+      <trans-unit id="555137" resname="steam_sctrl_action_simple_v3">
+        <source>Axis 3</source>
+        <target state="translated">축 3</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_v4x
+          <context context-type="source">steam_sctrl_action_simple_v3
 
-Id: sctrl_action_simple_v4x
+Id: sctrl_action_simple_v3
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -2090,6 +2079,17 @@ Id: select_cat
 Text shown if user did not select any component category.
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555139" resname="steam_sctrl_action_simple_v4x">
+        <source>Axis 4 X</source>
+        <target state="translated">축 4 X</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_v4x
+
+Id: sctrl_action_simple_v4x
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555141" resname="steam_sctrl_action_simple_v4y">
@@ -2137,17 +2137,6 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555145" resname="steam_sctrl_action_simple_lt">
-        <source>Left Trigger</source>
-        <target state="translated">왼쪽 트리거</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_lt
-
-Id: sctrl_action_simple_lt
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="602" resname="tc_extra_price">
         <source>Additional price:</source>
         <target state="translated">추가 가격:</target>
@@ -2158,6 +2147,17 @@ Id: tc_extra_price
 Followed by difference between the new price with all the modifications and the price of the original configuration.
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555145" resname="steam_sctrl_action_simple_lt">
+        <source>Left Trigger</source>
+        <target state="translated">왼쪽 트리거</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_lt
+
+Id: sctrl_action_simple_lt
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="604" resname="tc_new_total">
@@ -2206,6 +2206,17 @@ Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555151" resname="steam_sctrl_action_simple_a2">
+        <source>Trigger 2</source>
+        <target state="translated">트리거 2</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_a2
+
+Id: sctrl_action_simple_a2
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="204300" resname="refund_t">
         <source>REFUND</source>
         <target state="translated">환불</target>
@@ -2216,17 +2227,6 @@ Id: refund_t
 Title of dialog box with missing parts refundation
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555151" resname="steam_sctrl_action_simple_a2">
-        <source>Trigger 2</source>
-        <target state="translated">트리거 2</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_a2
-
-Id: sctrl_action_simple_a2
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555153" resname="steam_sctrl_action_simple_a3">
@@ -2251,17 +2251,6 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555155" resname="steam_sctrl_action_simple_a4">
-        <source>Trigger 4</source>
-        <target state="translated">트리거 4</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_a4
-
-Id: sctrl_action_simple_a4
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="204304" resname="part_type_aftermarket">
         <source>Aftermarket part</source>
         <target state="translated">애프터마켓 부품</target>
@@ -2277,13 +2266,13 @@ Allows to add or remove various accessories.</context>
 Since it's a part that is not available as a &quot;stock part&quot;, aftermarket parts are more accurately translated as &quot;pièce de rechange&quot;</note>
         <note from="Mel85" priority="4">@rookie_one &quot;Pièce de rechange&quot; is more accurate if you speak about a part that you will change like a brake pad (a part that you replace by a new one). Here this is a part to customize your truck.</note>
       </trans-unit>
-      <trans-unit id="555157" resname="steam_sctrl_action_simple_b1">
-        <source>Button 1</source>
-        <target state="translated">버튼 1</target>
+      <trans-unit id="555155" resname="steam_sctrl_action_simple_a4">
+        <source>Trigger 4</source>
+        <target state="translated">트리거 4</target>
         <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_b1
+          <context context-type="source">steam_sctrl_action_simple_a4
 
-Id: sctrl_action_simple_b1
+Id: sctrl_action_simple_a4
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
@@ -2302,6 +2291,17 @@ Allows to add or remove various accessories.</context>
 &quot;Pièce originale&quot;
 Factory part mean an original part that can be installed at the factory, as such &quot;pièce originale&quot; would be a more accurate translation</note>
         <note from="Mel85" priority="4">@rookie_one Maybe more &quot;Pièce d'origine&quot; ?</note>
+      </trans-unit>
+      <trans-unit id="555157" resname="steam_sctrl_action_simple_b1">
+        <source>Button 1</source>
+        <target state="translated">버튼 1</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_b1
+
+Id: sctrl_action_simple_b1
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
       </trans-unit>
       <trans-unit id="555159" resname="steam_sctrl_action_simple_b2">
         <source>Button 2</source>
@@ -2330,17 +2330,6 @@ Licensed part means a part that is authorized and fully supported by the manufac
         <note from="Mel85" priority="4">@rookie_one These are parts made by for example HS-Schoch, so they are under licence so &quot;Pièce sous licence&quot;.
 &quot;Pièce autorisée&quot; would mean that some part are not allowed.</note>
       </trans-unit>
-      <trans-unit id="555161" resname="steam_sctrl_action_simple_b3">
-        <source>Button 3</source>
-        <target state="translated">버튼 3</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_b3
-
-Id: sctrl_action_simple_b3
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="587609" resname="overlay_reset_cam">
         <source>Camera reset</source>
         <target state="translated">카메라 재설정</target>
@@ -2350,6 +2339,17 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: overlay_reset_cam
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555161" resname="steam_sctrl_action_simple_b3">
+        <source>Button 3</source>
+        <target state="translated">버튼 3</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_b3
+
+Id: sctrl_action_simple_b3
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555163" resname="steam_sctrl_action_simple_b4">
@@ -2374,17 +2374,6 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="587613" resname="overlay_fullscreen_activate">
-        <source>Fullscreen</source>
-        <target state="translated">전체화면</target>
-        <context-group purpose="information">
-          <context context-type="source">overlay_fullscreen_activate
-
-Id: overlay_fullscreen_activate
-Group: Truck upgrade/configuration screen.
-Allows to add or remove various accessories.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="555165" resname="steam_sctrl_action_simple_b5">
         <source>Button 5</source>
         <target state="translated">버튼 5</target>
@@ -2394,6 +2383,17 @@ Allows to add or remove various accessories.</context>
 Id: sctrl_action_simple_b5
 Group: Individual bindable actions
 Group: Steam Controller UI localizations in Steam client</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="587613" resname="overlay_fullscreen_activate">
+        <source>Fullscreen</source>
+        <target state="translated">전체화면</target>
+        <context-group purpose="information">
+          <context context-type="source">overlay_fullscreen_activate
+
+Id: overlay_fullscreen_activate
+Group: Truck upgrade/configuration screen.
+Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555167" resname="steam_sctrl_action_simple_b6">
@@ -2418,17 +2418,6 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555169" resname="steam_sctrl_action_simple_b7">
-        <source>Button 7</source>
-        <target state="translated">버튼 7</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_sctrl_action_simple_b7
-
-Id: sctrl_action_simple_b7
-Group: Individual bindable actions
-Group: Steam Controller UI localizations in Steam client</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="587617" resname="overlay_screenshot">
         <source>Screenshot</source>
         <target state="translated">스크린샷</target>
@@ -2438,6 +2427,17 @@ Group: Steam Controller UI localizations in Steam client</context>
 Id: overlay_screenshot
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555169" resname="steam_sctrl_action_simple_b7">
+        <source>Button 7</source>
+        <target state="translated">버튼 7</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_sctrl_action_simple_b7
+
+Id: sctrl_action_simple_b7
+Group: Individual bindable actions
+Group: Steam Controller UI localizations in Steam client</context>
         </context-group>
       </trans-unit>
       <trans-unit id="587619" resname="overlay_att_truck">
@@ -2485,17 +2485,6 @@ Title of the message box.
 Group: Steam Input mapping mode introduction message box.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="587623" resname="overlay_att_trailer">
-        <source>Attach trailer</source>
-        <target state="translated">트레일러 연결</target>
-        <context-group purpose="information">
-          <context context-type="source">overlay_att_trailer
-
-Id: overlay_att_trailer
-Group: Truck upgrade/configuration screen.
-Allows to add or remove various accessories.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="555175" resname="steam_decide_steam_input_mode">
         <source>Introducing new &lt;color value=@@clr_sel@@&gt;In-game Mapping Mode&lt;color value=@@clr_txt@@&gt;, which supports full in-game key binding configurations and better button hints. This is the recommended mode.&lt;br&gt;&lt;br&gt;Keep &lt;color value=@@clr_sel@@&gt;Steam Client Mapping Mode&lt;color value=@@clr_txt@@&gt; if you've customized your gamepad layout through the Steam Client.&lt;br&gt;&lt;br&gt;You can change the mode anytime in the options using the Input Wizard.</source>
         <target state="translated">새로운 &lt;color value=@@clr_sel@@&gt;게임 내 매핑 모드&lt;color value=@@clr_txt@@&gt;를 소개합니다, 이 모드는 전체 게임 내 키 바인딩 구성과 더 나은 버튼 힌트를 지원합니다. 이것은 권장되는 모드입니다.&lt;br&gt;&lt;br&gt;스팀 클라이언트를 통해 게임패드 레이아웃을 사용자 지정한 경우 &lt;color value=@@clr_sel@@&gt;스팀 클라이언트 매핑 모드&lt;color value=@@clr_txt@@&gt;를 유지하십시오.&lt;br&gt;&lt;br&gt;입력 마법사를 사용하여 옵션에서 언제든지 모드를 변경할 수 있습니다.</target>
@@ -2507,13 +2496,13 @@ Text shown in a message box.
 Group: Steam Input mapping mode introduction message box.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="587625" resname="overlay_det_trailer">
-        <source>Detach trailer</source>
-        <target state="translated">트레일러 분리</target>
+      <trans-unit id="587623" resname="overlay_att_trailer">
+        <source>Attach trailer</source>
+        <target state="translated">트레일러 연결</target>
         <context-group purpose="information">
-          <context context-type="source">overlay_det_trailer
+          <context context-type="source">overlay_att_trailer
 
-Id: overlay_det_trailer
+Id: overlay_att_trailer
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
@@ -2527,6 +2516,17 @@ Allows to add or remove various accessories.</context>
 Id: decide_steam_input_mode_keep_advanced
 Button keeping the old advanced mode of Steam Input.
 Group: Steam Input mapping mode introduction message box.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="587625" resname="overlay_det_trailer">
+        <source>Detach trailer</source>
+        <target state="translated">트레일러 분리</target>
+        <context-group purpose="information">
+          <context context-type="source">overlay_det_trailer
+
+Id: overlay_det_trailer
+Group: Truck upgrade/configuration screen.
+Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555179" resname="steam_decide_steam_input_mode_setup_simple">
@@ -2552,17 +2552,6 @@ Allows to add or remove various accessories.</context>
         </context-group>
         <note from="krmarci" priority="4">Scroll, like with a computer mouse?</note>
       </trans-unit>
-      <trans-unit id="587629" resname="overlay_pick_color_slot">
-        <source>Switch colour</source>
-        <target state="translated">색상 전환</target>
-        <context-group purpose="information">
-          <context context-type="source">overlay_pick_color_slot
-
-Id: overlay_pick_color_slot
-Group: Truck upgrade/configuration screen.
-Allows to add or remove various accessories.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="402026" resname="steam_input_mode">
         <source>Steam Input mapping mode</source>
         <target state="translated">스팀 입력 매핑 모드</target>
@@ -2576,13 +2565,13 @@ Group: Options/Control
 Screen used to configure input related to game controllers (axes, force feedback,..)</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="587631" resname="overlay_select_color">
-        <source>Adjust colour</source>
-        <target state="translated">색상 조정</target>
+      <trans-unit id="587629" resname="overlay_pick_color_slot">
+        <source>Switch colour</source>
+        <target state="translated">색상 전환</target>
         <context-group purpose="information">
-          <context context-type="source">overlay_select_color
+          <context context-type="source">overlay_pick_color_slot
 
-Id: overlay_select_color
+Id: overlay_pick_color_slot
 Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
@@ -2598,6 +2587,17 @@ Default simple in-game layout.
 Group: Selection of the Steam Input Mapping Mode
 Group: Options/Control
 Screen used to configure input related to game controllers (axes, force feedback,..)</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="587631" resname="overlay_select_color">
+        <source>Adjust colour</source>
+        <target state="translated">색상 조정</target>
+        <context-group purpose="information">
+          <context context-type="source">overlay_select_color
+
+Id: overlay_select_color
+Group: Truck upgrade/configuration screen.
+Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="587633" resname="tooltip_apply_color_to_compatible">
@@ -2624,6 +2624,17 @@ Group: Options/Control
 Screen used to configure input related to game controllers (axes, force feedback,..)</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="587635" resname="tc_confirm_order">
+        <source>Do you want to proceed with the current configuration?&lt;br&gt;The total price will be &lt;color value=@@clr_sel@@&gt;$CART_PRICE$&lt;color value=@@clr_txt@@&gt;.</source>
+        <target state="translated">현재 설정을 그대로 진행하시겠습니까?&lt;br&gt;총 가격은 &lt;color value=@@clr_sel@@&gt;$CART_PRICE$&lt;color value=@@clr_txt@@&gt;입니다.</target>
+        <context-group purpose="information">
+          <context context-type="source">tc_confirm_order
+
+Id: tc_confirm_order
+Group: Truck upgrade/configuration screen.
+Allows to add or remove various accessories.</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="402032" resname="steam_input_mode_op_tooltip">
         <source>Selects mode for gamepads like @@controller_ps5@@, @@controller_xbox_one@@ or @@controller_steam_deck@@ opted into the Steam Input interface:&lt;br&gt;- &quot;Steam Client Mapping&quot; - Using standalone layouts configured through the Steam Client. Limited support for in-game button hints and no in-game binding configurations.&lt;br&gt;- &quot;In-game Mapping&quot; - Using universal simple layout. Supports full in-game key binding configurations and better button hints. It's recommended to run Input Wizard when switching to this mode. This is the recommended mode.</source>
         <target state="translated">@@controller_ps5@@, @@controller_xbox_one@@ 또는 @@controller_steam_deck@@와(과) 같은 게임패드에 대한 모드를 선택하여 스팀 입력 인터페이스를 선택합니다:&lt;br&gt;- &quot;스팀 클라이언트 매핑&quot; - 스팀 클라이언트를 통해 구성된 독립형 레이아웃을 사용합니다. 게임 내 버튼 힌트에 대한 지원이 제한적이며 게임 내 바인딩 구성이 없습니다.&lt;br&gt;_ &quot;게임 내 매핑&quot; - 범용 단순 레이아웃을 사용합니다. 전체 게임 내 키 바인딩 구성과 더 나은 버튼 힌트를 지원합니다. 이 모드로 전환할 때 입력 마법사를 실행하는 것이 좋습니다. 이것이 권장되는 모드입니다.</target>
@@ -2634,17 +2645,6 @@ Id: steam_input_mode_op_tooltip
 Group: Tooltips.
 Group: Options/Control
 Screen used to configure input related to game controllers (axes, force feedback,..)</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="587635" resname="tc_confirm_order">
-        <source>Do you want to proceed with the current configuration?&lt;br&gt;The total price will be &lt;color value=@@clr_sel@@&gt;$CART_PRICE$&lt;color value=@@clr_txt@@&gt;.</source>
-        <target state="translated">현재 설정을 그대로 진행하시겠습니까?&lt;br&gt;총 가격은 &lt;color value=@@clr_sel@@&gt;$CART_PRICE$&lt;color value=@@clr_txt@@&gt;입니다.</target>
-        <context-group purpose="information">
-          <context context-type="source">tc_confirm_order
-
-Id: tc_confirm_order
-Group: Truck upgrade/configuration screen.
-Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555181" resname="steam_controller_steam">
@@ -2668,6 +2668,16 @@ Group: Truck upgrade/configuration screen.
 Allows to add or remove various accessories.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="555183" resname="steam_controller_steam_deck">
+        <source>Steam Deck</source>
+        <target state="translated">스팀덱</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_controller_steam_deck
+
+Id: controller_steam_deck
+Group: Supported controller names.</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="370124" resname="truck_diag_t" translate="no">
         <source>VEHICLE DIAGNOSTICS</source>
         <target state="translated">차량 진단</target>
@@ -2680,26 +2690,6 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555183" resname="steam_controller_steam_deck">
-        <source>Steam Deck</source>
-        <target state="translated">스팀덱</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_controller_steam_deck
-
-Id: controller_steam_deck
-Group: Supported controller names.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="555185" resname="steam_controller_steam_fusion">
-        <source>Steam Input Controller</source>
-        <target state="translated">스팀 입력 컨트롤러</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_controller_steam_fusion
-
-Id: controller_steam_fusion
-Group: Supported controller names.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="370126" resname="truck_diag" translate="no">
         <source>Vehicle Diagnostics</source>
         <target state="translated">차량 진단</target>
@@ -2710,6 +2700,16 @@ Id: truck_diag
 Icon allowing player to show damage on the truck.
 Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555185" resname="steam_controller_steam_fusion">
+        <source>Steam Input Controller</source>
+        <target state="translated">스팀 입력 컨트롤러</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_controller_steam_fusion
+
+Id: controller_steam_fusion
+Group: Supported controller names.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="132998" resname="steam_cloud_synchronization">
@@ -2734,16 +2734,6 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555187" resname="steam_new_version_available_steam">
-        <source>You are using an older version of the game.&lt;br&gt;Steam will automatically update the game unless automatic updates are disabled.</source>
-        <target state="translated">이전 버전의 게임을 사용하고 있습니다.&lt;br&gt;자동 업데이트를 끄지 않으셨다면 스팀이 자동으로 게임을 업데이트합니다.</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_new_version_available_steam
-
-Id: new_version_available_steam
-Group: News.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="347512" resname="truck_diag_warning">
         <source>Your vehicle is in poor condition. Service it as soon as possible.</source>
         <target state="translated">차량 상태가 좋지 않습니다. 가능한 빨리 서비스를 받으십시오.</target>
@@ -2756,6 +2746,16 @@ Shows damage of individual components of the truck while on the road.</context>
         </context-group>
         <note from="JohnnyW" priority="4">Missing a point . sign at the end of the string?</note>
         <note from="Mads Teland (mads1153)" priority="4">@JohnnyW Good point, refer to his comment.</note>
+      </trans-unit>
+      <trans-unit id="555187" resname="steam_new_version_available_steam">
+        <source>You are using an older version of the game.&lt;br&gt;Steam will automatically update the game unless automatic updates are disabled.</source>
+        <target state="translated">이전 버전의 게임을 사용하고 있습니다.&lt;br&gt;자동 업데이트를 끄지 않으셨다면 스팀이 자동으로 게임을 업데이트합니다.</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_new_version_available_steam
+
+Id: new_version_available_steam
+Group: News.</context>
+        </context-group>
       </trans-unit>
       <trans-unit id="1300" resname="steam_demo">
         <source>If you like the demo of Euro Truck Simulator 2, please buy the full version on &lt;LINK URL=@@steam_buy_url@@ COLOR=@@clr_link@@&gt;Steam&lt;/LINK&gt;!</source>
@@ -2778,6 +2778,18 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="461359" resname="truck_diag_tooltip_integrity_wear" translate="no">
+        <source>Maintenance:</source>
+        <target state="translated">유지 보수:</target>
+        <context-group purpose="information">
+          <context context-type="source">truck_diag_tooltip_integrity_wear
+
+Id: truck_diag_tooltip_integrity_wear
+Label of integrity wear in tooltip.
+Group: Truck diagnostics screen.
+Shows damage of individual components of the truck while on the road.</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="555189" resname="steam_sys_no_steam">
         <source>Euro Truck Simulator 2 can not access Steam client. Suggested steps:
 
@@ -2795,18 +2807,6 @@ Shows damage of individual components of the truck while on the road.</context>
 Id: sys_no_steam
 Error message shown when the game version distributed over Steam can not communicate with the Steam client.
 Group: Networking errors</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="461359" resname="truck_diag_tooltip_integrity_wear" translate="no">
-        <source>Maintenance:</source>
-        <target state="translated">유지 보수:</target>
-        <context-group purpose="information">
-          <context context-type="source">truck_diag_tooltip_integrity_wear
-
-Id: truck_diag_tooltip_integrity_wear
-Label of integrity wear in tooltip.
-Group: Truck diagnostics screen.
-Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555191" resname="steam_incompatible_dlc_steam">
@@ -2831,18 +2831,6 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="461363" resname="truck_diag_tooltip_wear_unfixable" translate="no">
-        <source>Average wear:</source>
-        <target state="translated">평균 마모:</target>
-        <context-group purpose="information">
-          <context context-type="source">truck_diag_tooltip_wear_unfixable
-
-Id: truck_diag_tooltip_wear_unfixable
-Label of unfixable wear in tooltip.
-Group: Truck diagnostics screen.
-Shows damage of individual components of the truck while on the road.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="52796" resname="steam_profile_already_exists">
         <source>Cannot create Steam profile with the given name because there is already Steam profile with that name.</source>
         <target state="translated">동일한 이름의 스팀 프로필이 이미 있으므로 스팀 프로필을 만들 수 없습니다.</target>
@@ -2861,14 +2849,14 @@ Group: Steam cloud.</context>
         <note from="idiaz037" priority="4">Yep, it's still written as steam the second time. Also, maybe it would sound better as &quot;there is already a Steam profile...&quot;?</note>
         <note from="QL Localization (crowdin.loca)" priority="4">@Nettle This can be marked as &quot;Solved&quot; as it is now solved in the source.</note>
       </trans-unit>
-      <trans-unit id="347520" resname="truck_diag_tooltip_wear_unfixable_note">
-        <source>Fixed by part replacement.</source>
-        <target state="translated">부품 교체를 통해 수리.</target>
+      <trans-unit id="461363" resname="truck_diag_tooltip_wear_unfixable" translate="no">
+        <source>Average wear:</source>
+        <target state="translated">평균 마모:</target>
         <context-group purpose="information">
-          <context context-type="source">truck_diag_tooltip_wear_unfixable_note
+          <context context-type="source">truck_diag_tooltip_wear_unfixable
 
-Id: truck_diag_tooltip_wear_unfixable_note
-Explanation of unfixable wear in tooltip.
+Id: truck_diag_tooltip_wear_unfixable
+Label of unfixable wear in tooltip.
 Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
@@ -2882,6 +2870,18 @@ Shows damage of individual components of the truck while on the road.</context>
 Id: migration_target_profile_already_exists
 Edit screen, cannot migrate profile from/to steam because of name conflict.
 Group: Steam cloud.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="347520" resname="truck_diag_tooltip_wear_unfixable_note">
+        <source>Fixed by part replacement.</source>
+        <target state="translated">부품 교체를 통해 수리.</target>
+        <context-group purpose="information">
+          <context context-type="source">truck_diag_tooltip_wear_unfixable_note
+
+Id: truck_diag_tooltip_wear_unfixable_note
+Explanation of unfixable wear in tooltip.
+Group: Truck diagnostics screen.
+Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="348116" resname="truck_diag_tooltip_wear" translate="no">
@@ -2907,18 +2907,6 @@ Edit screen, cannot migrate profile because of some internal error.
 Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="347524" resname="truck_diag_tooltip_wear_note">
-        <source>Fixed by repair or part replacement.</source>
-        <target state="translated">수리 또는 부품 교체를 통해 수리.</target>
-        <context-group purpose="information">
-          <context context-type="source">truck_diag_tooltip_wear_note
-
-Id: truck_diag_tooltip_wear_note
-Explanation of damage in tooltip.
-Group: Truck diagnostics screen.
-Shows damage of individual components of the truck while on the road.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="524605" resname="steam_cloud_settings_label" translate="no">
         <source>Steam cloud synchronisation</source>
         <target state="translated">스팀 클라우드 동기화</target>
@@ -2930,15 +2918,16 @@ Edit or create screen checkbox.
 Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555195" resname="steam_load_msg_out_of_steam_intro_has_space">
-        <source>Your Steam Cloud has enough space for your save files.</source>
-        <target state="translated">스팀 클라우드는 저장하기 위한 공간이 충분히 있습니다.</target>
+      <trans-unit id="347524" resname="truck_diag_tooltip_wear_note">
+        <source>Fixed by repair or part replacement.</source>
+        <target state="translated">수리 또는 부품 교체를 통해 수리.</target>
         <context-group purpose="information">
-          <context context-type="source">steam_load_msg_out_of_steam_intro_has_space
+          <context context-type="source">truck_diag_tooltip_wear_note
 
-Id: load_msg_out_of_steam_intro_has_space
-Load screen with out of steam warning when player removed enough save.
-Group: Steam cloud.</context>
+Id: truck_diag_tooltip_wear_note
+Explanation of damage in tooltip.
+Group: Truck diagnostics screen.
+Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="347526" resname="truck_diag_recommend_repairs">
@@ -2953,16 +2942,15 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="347528" resname="truck_diag_request_restoration">
-        <source>Request total restoration</source>
-        <target state="translated">전체 복원 요청</target>
+      <trans-unit id="555195" resname="steam_load_msg_out_of_steam_intro_has_space">
+        <source>Your Steam Cloud has enough space for your save files.</source>
+        <target state="translated">스팀 클라우드는 저장하기 위한 공간이 충분히 있습니다.</target>
         <context-group purpose="information">
-          <context context-type="source">truck_diag_request_restoration
+          <context context-type="source">steam_load_msg_out_of_steam_intro_has_space
 
-Id: truck_diag_request_restoration
-Label of button that performs vehicle total restoration.
-Group: Truck diagnostics screen.
-Shows damage of individual components of the truck while on the road.</context>
+Id: load_msg_out_of_steam_intro_has_space
+Load screen with out of steam warning when player removed enough save.
+Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555197" resname="steam_load_msg_out_of_steam_intro_no_space">
@@ -2976,15 +2964,16 @@ Load scrren with out of steam warning when player does not yet removed enough sa
 Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555199" resname="steam_load_msg_out_of_steam_to_free_bytes">
-        <source>Exceeded space: &lt;color value=@@clr_red@@&gt;$BYTES$ MB&lt;color value=@@clr_txt@@&gt;</source>
-        <target state="translated">공간 초과: &lt;color value=@@clr_red@@&gt;$BYTES$ MB&lt;color value=@@clr_txt@@&gt;</target>
+      <trans-unit id="347528" resname="truck_diag_request_restoration">
+        <source>Request total restoration</source>
+        <target state="translated">전체 복원 요청</target>
         <context-group purpose="information">
-          <context context-type="source">steam_load_msg_out_of_steam_to_free_bytes
+          <context context-type="source">truck_diag_request_restoration
 
-Id: load_msg_out_of_steam_to_free_bytes
-Number of Megabytes player has to remove.
-Group: Steam cloud.</context>
+Id: truck_diag_request_restoration
+Label of button that performs vehicle total restoration.
+Group: Truck diagnostics screen.
+Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="347530" resname="wear_unfixable">
@@ -2999,16 +2988,15 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="347532" resname="wear">
-        <source>Damage</source>
-        <target state="translated">대미지</target>
+      <trans-unit id="555199" resname="steam_load_msg_out_of_steam_to_free_bytes">
+        <source>Exceeded space: &lt;color value=@@clr_red@@&gt;$BYTES$ MB&lt;color value=@@clr_txt@@&gt;</source>
+        <target state="translated">공간 초과: &lt;color value=@@clr_red@@&gt;$BYTES$ MB&lt;color value=@@clr_txt@@&gt;</target>
         <context-group purpose="information">
-          <context context-type="source">wear
+          <context context-type="source">steam_load_msg_out_of_steam_to_free_bytes
 
-Id: wear
-Accesory damage column table header.
-Group: Truck diagnostics screen.
-Shows damage of individual components of the truck while on the road.</context>
+Id: load_msg_out_of_steam_to_free_bytes
+Number of Megabytes player has to remove.
+Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555201" resname="steam_load_msg_out_of_steam_to_free_files">
@@ -3020,6 +3008,18 @@ Shows damage of individual components of the truck while on the road.</context>
 Id: load_msg_out_of_steam_to_free_files
 Number of files player has to remove.
 Group: Steam cloud.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="347532" resname="wear">
+        <source>Damage</source>
+        <target state="translated">대미지</target>
+        <context-group purpose="information">
+          <context context-type="source">wear
+
+Id: wear
+Accesory damage column table header.
+Group: Truck diagnostics screen.
+Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555203" resname="steam_load_msg_out_of_steam_used_bytes">
@@ -3045,18 +3045,6 @@ Group: Truck diagnostics screen.
 Shows damage of individual components of the truck while on the road.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="347536" resname="truck_diag_cost">
-        <source>Cost</source>
-        <target state="translated">비용</target>
-        <context-group purpose="information">
-          <context context-type="source">truck_diag_cost
-
-Id: truck_diag_cost
-Accesory action cost column table header.
-Group: Truck diagnostics screen.
-Shows damage of individual components of the truck while on the road.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="555205" resname="steam_load_msg_out_of_steam_used_files">
         <source>Files on Steam Cloud: &lt;color value=@@clr_sel@@&gt;$FILES$&lt;color value=@@clr_txt@@&gt;</source>
         <target state="translated">스팀 클라우드의 파일: &lt;color value=@@clr_sel@@&gt;$FILES$&lt;color value=@@clr_txt@@&gt;</target>
@@ -3068,6 +3056,18 @@ Number of files player has in the cloud.
 Group: Steam cloud.</context>
         </context-group>
         <note from="JohnnyW" priority="4">The variable $FILES$ in this context returns an integer numerical value? And if so, from what lower values to high values a user should expect it to be?</note>
+      </trans-unit>
+      <trans-unit id="347536" resname="truck_diag_cost">
+        <source>Cost</source>
+        <target state="translated">비용</target>
+        <context-group purpose="information">
+          <context context-type="source">truck_diag_cost
+
+Id: truck_diag_cost
+Accesory action cost column table header.
+Group: Truck diagnostics screen.
+Shows damage of individual components of the truck while on the road.</context>
+        </context-group>
       </trans-unit>
       <trans-unit id="614" resname="truck_repair_quick">
         <source>Repairs are covered by your employer.</source>
@@ -3111,17 +3111,6 @@ Id: your_money
 Followed by balance on players bank account.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="72100" resname="steam_profile_migration_to_local_warning">
-        <source>By migrating to the local profile type, this profile will be available from now only on this computer, regardless the logged Steam account. </source>
-        <target state="translated">프로필을 로컬 프로필 형태로 전환하면 해당 프로필은 접속한 스팀 계정과 관계없이 이 컴퓨터에서만 사용할 수 있습니다.</target>
-        <context-group purpose="information">
-          <context context-type="source">steam_profile_migration_to_local_warning
-
-Id: steam_profile_migration_to_local_warning
-Popup warning when player unchecks the steam cloud checkbox in the profile edit screen.
-Group: Steam cloud.</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="618" resname="coinsurance">
         <source>Coinsurance:</source>
         <target state="translated">공동보험:</target>
@@ -3135,14 +3124,14 @@ Followed by to limits of current insurance.</context>
         <note from="haimlvov10" priority="4">Please provide some UI example</note>
         <note from="Mads Teland (mads1153)" priority="4">Sorry for late answer, but best example is shown how much you have to pay with your own money with currency/valuta and percent of the total amount that rest will be covered by insurance or something like that on hovering on Question icon when you are on Service screen to service your truck. It looks like this &quot;Coinsurance: $ 3,076 / 36%&quot;. Also this happens only in American Truck Simulator.</note>
       </trans-unit>
-      <trans-unit id="555211" resname="steam_migration_failed">
-        <source>Profile migration failed. No data was transferred, and the system has kept the original profile intact. Please try again.</source>
-        <target state="translated">프로필 마이그레이션에 실패했습니다. 데이터가 전송되지 않았으며, 시스템은 원본 프로필을 그대로 유지했습니다. 다시 시도해 주십시오.</target>
+      <trans-unit id="72100" resname="steam_profile_migration_to_local_warning">
+        <source>By migrating to the local profile type, this profile will be available from now only on this computer, regardless the logged Steam account. </source>
+        <target state="translated">프로필을 로컬 프로필 형태로 전환하면 해당 프로필은 접속한 스팀 계정과 관계없이 이 컴퓨터에서만 사용할 수 있습니다.</target>
         <context-group purpose="information">
-          <context context-type="source">steam_migration_failed
+          <context context-type="source">steam_profile_migration_to_local_warning
 
-Id: migration_failed
-shown during profile type switching (e.g., Steam ↔ non-Steam) if moving save files fails
+Id: steam_profile_migration_to_local_warning
+Popup warning when player unchecks the steam cloud checkbox in the profile edit screen.
 Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
@@ -3154,6 +3143,17 @@ Group: Steam cloud.</context>
 
 Id: total
 Followed by to total price for the currently selected upgrades or repairs.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="555211" resname="steam_migration_failed">
+        <source>Profile migration failed. No data was transferred, and the system has kept the original profile intact. Please try again.</source>
+        <target state="translated">프로필 마이그레이션에 실패했습니다. 데이터가 전송되지 않았으며, 시스템은 원본 프로필을 그대로 유지했습니다. 다시 시도해 주십시오.</target>
+        <context-group purpose="information">
+          <context context-type="source">steam_migration_failed
+
+Id: migration_failed
+shown during profile type switching (e.g., Steam ↔ non-Steam) if moving save files fails
+Group: Steam cloud.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="622" resname="basket">
@@ -14108,6 +14108,65 @@ Group: Options/Accessibility
 Screen used to configure interface related options.</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="902712" resname="short_press_duration" translate="no">
+        <source>Hold duration</source>
+        <target state="translated">보유 기간</target>
+        <context-group purpose="information">
+          <context context-type="source">short_press_duration
+
+Id: short_press_duration
+Change threshold when holding a button goes from short press to long press.
+Group: Options/Accessibility
+Screen used to configure interface related options.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902714" resname="short_press_duration_op_tooltip" translate="no">
+        <source>Minimal time you have to hold a button for a long press.</source>
+        <target state="translated">버튼을 길게 누르기 위해 유지해야 하는 최소 시간.</target>
+        <context-group purpose="information">
+          <context context-type="source">short_press_duration_op_tooltip
+
+Id: short_press_duration_op_tooltip
+Group: Options/Accessibility
+Screen used to configure interface related options.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902716" resname="short_press_duration_short" translate="no">
+        <source>Short</source>
+        <target state="translated">숏</target>
+        <context-group purpose="information">
+          <context context-type="source">short_press_duration_short
+
+Id: short_press_duration_short
+Short/long press small threshold.
+Group: Options/Accessibility
+Screen used to configure interface related options.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902718" resname="short_press_duration_normal" translate="no">
+        <source>Normal</source>
+        <target state="translated">일반</target>
+        <context-group purpose="information">
+          <context context-type="source">short_press_duration_normal
+
+Id: short_press_duration_normal
+Short/long press normal threshold.
+Group: Options/Accessibility
+Screen used to configure interface related options.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902720" resname="short_press_duration_long" translate="no">
+        <source>Long</source>
+        <target state="translated">롱</target>
+        <context-group purpose="information">
+          <context context-type="source">short_press_duration_long
+
+Id: short_press_duration_long
+Short/long press long threshold.
+Group: Options/Accessibility
+Screen used to configure interface related options.</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="555223" resname="ui_controller_selection">
         <source>Reset cursor controllers</source>
         <target state="translated">컨트롤러 커서 초기화</target>
@@ -15157,6 +15216,7 @@ Group: Names of various functionalities.
 Group: Options/Keyboard
 Screen used to configure keyboard related options.</context>
         </context-group>
+        <note from="André Ventura (Andre_AW)" priority="4">@QL_BR_P Your translation is incorrect, it should be High Beam Light (Sinal de luz Alta)</note>
       </trans-unit>
       <trans-unit id="1690" resname="o_im_horn">
         <source>Horn</source>
@@ -15367,6 +15427,7 @@ Group: Names of various functionalities.
 Group: Options/Keyboard
 Screen used to configure keyboard related options.</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">I think the term Driving Academy here should also be replaced with @@driving_academy@@.</note>
       </trans-unit>
       <trans-unit id="1708" resname="o_im_radio">
         <source>Audio Player</source>
@@ -15659,7 +15720,7 @@ Group: Options/Keyboard
 Screen used to configure keyboard related options.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
-        <note from="André Ventura (Andre_AW)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+        <note from="André Ventura (Andre_AW)" priority="4">@QL_BR_P The currently approved translation is not correct. Please review my suggestion:
 &quot;Abaixar para-sol direito&quot;it should be right, not left</note>
       </trans-unit>
       <trans-unit id="829492" resname="o_im_entrance_doors">
@@ -16152,6 +16213,32 @@ Screen used to configure keyboard related options.</context>
 
 Id: o_im_cam_zoom
 When hold zoom interior camera in current direction.
+Group: Names of various functionalities.
+Group: Options/Keyboard
+Screen used to configure keyboard related options.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902722" resname="o_im_cam_zoom_in" translate="no">
+        <source>Camera Zoom In</source>
+        <target state="translated">카메라 줌 인</target>
+        <context-group purpose="information">
+          <context context-type="source">o_im_cam_zoom_in
+
+Id: o_im_cam_zoom_in
+Change camera zoom level (to closer).
+Group: Names of various functionalities.
+Group: Options/Keyboard
+Screen used to configure keyboard related options.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902724" resname="o_im_cam_zoom_out" translate="no">
+        <source>Camera Zoom Out</source>
+        <target state="translated">카메라 줌 아웃</target>
+        <context-group purpose="information">
+          <context context-type="source">o_im_cam_zoom_out
+
+Id: o_im_cam_zoom_out
+Change camera zoom level (to further).
 Group: Names of various functionalities.
 Group: Options/Keyboard
 Screen used to configure keyboard related options.</context>
@@ -18036,6 +18123,7 @@ Group: Tooltips.
 Group: Options/Keyboard
 Screen used to configure keyboard related options.</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">I think the term Driving Academy here should also be replaced with @@driving_academy@@.</note>
       </trans-unit>
       <trans-unit id="395732" resname="o_im_radio_op_tooltip" translate="no">
         <source>Assigns button for opening the audio player.</source>
@@ -26811,6 +26899,8 @@ Group: blke weights, borders, x_rays, tolls</context>
 Id: xray_control_passed
 Group: blke weights, borders, x_rays, tolls</context>
         </context-group>
+        <note from="Diego Tavares (DTavares2112)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;Inspeção por raio-X concluída sem problemas. &lt;br&gt;Você pode continuar.&quot;</note>
       </trans-unit>
       <trans-unit id="102343" resname="control_passed">
         <source>Everything is all right.&lt;br&gt;You may continue.</source>
@@ -29385,7 +29475,7 @@ Group: Names of individual cargos.</context>
       </trans-unit>
       <trans-unit id="3392" resname="cn_concr_beams">
         <source>Concrete Beams</source>
-        <target state="translated">콘크리트 보</target>
+        <target state="translated">콘크리트 빔</target>
         <context-group purpose="information">
           <context context-type="source">cn_concr_beams
 
@@ -30940,7 +31030,7 @@ Group: Names of individual cargos.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3034" resname="cn_roadroller">
-        <source>Road roller</source>
+        <source>Road Roller</source>
         <target state="translated">로드 롤러</target>
         <context-group purpose="information">
           <context context-type="source">cn_roadroller
@@ -46642,7 +46732,7 @@ Suggested steps:
 Id: sys_no_graphics
 Group: System error message - the game will close gracefully with this msg if graphics cannot start - keep the '\n' intact!</context>
         </context-group>
-        <note from="Vojta Hrdina (Nehigienix)" priority="4">Hello, please respect the number of special chains &quot;Euro Truck Simulator 2&quot;. The translated text has to contain the same number of special strings &quot;Euro Truck Simulator 2&quot; as the original language.
+        <note from="Vojtech Hrdina (Nehigienix)" priority="4">Hello, please respect the number of special chains &quot;Euro Truck Simulator 2&quot;. The translated text has to contain the same number of special strings &quot;Euro Truck Simulator 2&quot; as the original language.
 thanks for help (-:</note>
       </trans-unit>
       <trans-unit id="4624" resname="sys_no_graphics_simple">
@@ -53466,6 +53556,16 @@ Id: dynamic_cargo_load_next_trailer
 Group: Trailer ownership</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="902726" resname="dynamic_cargo_load_next_compartment" translate="no">
+        <source>The current compartment is full. Please move an empty compartment under the loader. &lt;br $OFFSET$&gt;To skip loading the trailer, press:&lt;br&gt;</source>
+        <target state="translated">현재 적재함이 가득 찼습니다. 빈 적재함을 적재기 아래로 이동해 주십시오. &lt;br $OFFSET$&gt;트레일러 적재를 건너뛰려면 다음을 누르십시오:&lt;br&gt;</target>
+        <context-group purpose="information">
+          <context context-type="source">dynamic_cargo_load_next_compartment
+
+Id: dynamic_cargo_load_next_compartment
+Group: Trailer ownership</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="369960" resname="dynamic_cargo_job_unload_title">
         <source>Trailer cargo unloading</source>
         <target state="translated">트레일러 화물 하역</target>
@@ -53486,13 +53586,23 @@ Id: dynamic_cargo_unload_progress
 Group: Trailer ownership</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="555323" resname="dynamic_cargo_unload_next_trailer">
-        <source>The current trailer is empty. Please move a non-empty trailer under the loader. &lt;br $OFFSET$&gt;To skip unloading the trailer, press:&lt;br&gt;</source>
-        <target state="translated">현재 트레일러가 비어 있습니다. &lt;br&gt;비어 있지 않은 트레일러를 로더 아래로 이동해 주세요. &lt;br $OFFSET$&gt;트레일러 하역을 건너뛰려면 다음을 누르십시오:&lt;br&gt;</target>
+      <trans-unit id="902728" resname="dynamic_cargo_unload_next_trailer" translate="no">
+        <source>The current trailer is empty. Please move a non-empty trailer onto the unloading point. &lt;br $OFFSET$&gt;To skip unloading the trailer, press:&lt;br&gt;</source>
+        <target state="translated">현재 트레일러가 비어 있습니다. 비어 있지 않은 트레일러를 하역 지점으로 옮겨 주십시오. &lt;br $OFFSET$&gt;트레일러 하역을 건너뛰려면 다음을 누르십시오:&lt;br&gt;</target>
         <context-group purpose="information">
           <context context-type="source">dynamic_cargo_unload_next_trailer
 
 Id: dynamic_cargo_unload_next_trailer
+Group: Trailer ownership</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902730" resname="dynamic_cargo_unload_next_compartment" translate="no">
+        <source>The current compartment is empty. Please move a non-empty compartment onto the unloading point. &lt;br $OFFSET$&gt;To skip unloading the trailer, press:&lt;br&gt;</source>
+        <target state="translated">현재 적재함이 비어 있습니다. 비어 있지 않은 적재함을 하역 지점으로 옮겨 주십시오. &lt;br $OFFSET$&gt;트레일러 하역을 건너뛰려면 다음을 누르십시오:&lt;br&gt;</target>
+        <context-group purpose="information">
+          <context context-type="source">dynamic_cargo_unload_next_compartment
+
+Id: dynamic_cargo_unload_next_compartment
 Group: Trailer ownership</context>
         </context-group>
       </trans-unit>
@@ -55461,6 +55571,16 @@ Id: body_cargo_types_gastank
 Group: Trailer body types usage in tooltips</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="913552" resname="body_cargo_types_inloader">
+        <source>Construction panels and high cargo</source>
+        <target state="translated">건설용 패널 및 높이가 높은 화물</target>
+        <context-group purpose="information">
+          <context context-type="source">body_cargo_types_inloader
+
+Id: body_cargo_types_inloader
+Group: Trailer body types usage in tooltips</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="16922" resname="body_cargo_types_insulated">
         <source>Chilled goods</source>
         <target state="translated">냉장식품</target>
@@ -55483,7 +55603,7 @@ Group: Trailer body types usage in tooltips</context>
       </trans-unit>
       <trans-unit id="59072" resname="body_cargo_types_log">
         <source>Logs, beams or tubes</source>
-        <target state="translated">통나무, 보 또는 튜브</target>
+        <target state="translated">통나무, 빔 또는 튜브</target>
         <context-group purpose="information">
           <context context-type="source">body_cargo_types_log
 
@@ -64450,31 +64570,20 @@ Controller Bindings options screen column header for the currently bound button.
 Group: Controller overview and Compatible controllers Options screens.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="629527" resname="hint_controller_changed_gamepad" translate="no">
-        <source>Controller connected</source>
-        <target state="translated">컨트롤러 연결</target>
+      <trans-unit id="902732" resname="hint_controller_changed" translate="no">
+        <source>$CONTROLLER$ connected</source>
+        <target state="translated">$CONTROLLER$ 연결됨</target>
         <context-group purpose="information">
-          <context context-type="source">hint_controller_changed_gamepad
+          <context context-type="source">hint_controller_changed
 
-Id: hint_controller_changed_gamepad
-Hint when game controls was switched to a controller.
+Id: hint_controller_changed
+Hint when game controls was switched to a different controller.
 Group: Controller changed, connected and disconnected popups.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="629533" resname="hint_controller_changed_wheel" translate="no">
-        <source>Steering wheel connected</source>
-        <target state="translated">스티어링 휠 연결</target>
-        <context-group purpose="information">
-          <context context-type="source">hint_controller_changed_wheel
-
-Id: hint_controller_changed_wheel
-Hint when game controls was switched to a steering wheel.
-Group: Controller changed, connected and disconnected popups.</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="629539" resname="controller_disconnected_message" translate="no">
-        <source>Controller connection lost!&lt;br&gt;Please reconnect the controller to continue.</source>
-        <target state="translated">컨트롤러 연결이 끊겼습니다!&lt;br&gt;계속하려면 컨트롤러를 다시 연결해 주십시오.</target>
+      <trans-unit id="902734" resname="controller_disconnected_message" translate="no">
+        <source>$CONTROLLER$ connection lost!&lt;br&gt;Please reconnect the controller to continue.</source>
+        <target state="translated">$CONTROLLER$ 연결이 끊겼습니다!&lt;br&gt;계속하려면 컨트롤러를 다시 연결해 주세요.</target>
         <context-group purpose="information">
           <context context-type="source">controller_disconnected_message
 
@@ -64483,9 +64592,9 @@ Popup message when a controller was disconnected.
 Group: Controller changed, connected and disconnected popups.</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="629545" resname="controller_connected_message" translate="no">
-        <source>Your controller is now connected.</source>
-        <target state="translated">컨트롤러가 연결되었습니다.</target>
+      <trans-unit id="902736" resname="controller_connected_message" translate="no">
+        <source>$CONTROLLER$ connected.</source>
+        <target state="translated">$CONTROLLER$ 연결됨.</target>
         <context-group purpose="information">
           <context context-type="source">controller_connected_message
 
@@ -65917,6 +66026,8 @@ Source stop label.
 Group: Bus job status screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;始发站&quot;</note>
       </trans-unit>
       <trans-unit id="827506" resname="bus_job_current_target_stop">
         <source>Arrival</source>
@@ -65929,6 +66040,8 @@ Target stop label.
 Group: Bus job status screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;终点站&quot;</note>
       </trans-unit>
       <trans-unit id="827508" resname="bus_job_on_time">
         <source>on time</source>
@@ -66064,6 +66177,8 @@ Label of button that resume the current job.
 Group: Bus job status screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;继续任务&quot;</note>
       </trans-unit>
       <trans-unit id="827530" resname="bus_job_header_stop">
         <source>Destination</source>
@@ -66100,6 +66215,8 @@ Header of actual arrival column.
 Group: Bus job status screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;到达状态&quot;</note>
       </trans-unit>
       <trans-unit id="827536" resname="bus_job_header_planned_departure">
         <source>Scheduled departure</source>
@@ -66112,6 +66229,8 @@ Header of planned departure column.
 Group: Bus job status screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;预计发车时间&quot;</note>
       </trans-unit>
       <trans-unit id="827538" resname="bus_job_header_departure">
         <source>Departure</source>
@@ -66124,6 +66243,8 @@ Header of actual departure column.
 Group: Bus job status screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;发车状态&quot;</note>
       </trans-unit>
       <trans-unit id="827540" resname="bus_job_header_satisfaction">
         <source>Satisfaction</source>
@@ -66363,6 +66484,16 @@ Group: Bus job stop cutscene screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="913554" resname="bus_satisfaction_new_passengers_on_time" translate="no">
+        <source>Departing on time</source>
+        <target state="translated">정시 출발</target>
+        <context-group purpose="information">
+          <context context-type="source">bus_satisfaction_new_passengers_on_time
+
+Id: bus_satisfaction_new_passengers_on_time
+Group: Bus job stop cutscene screen.</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="827582" resname="bus_satisfaction_late">
         <source>Arriving late</source>
         <target state="translated">늦게 도착함</target>
@@ -66372,6 +66503,16 @@ Group: Bus job stop cutscene screen.</context>
 Id: bus_satisfaction_late
 Group: Bus job stop cutscene screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913556" resname="bus_satisfaction_new_passengers_late" translate="no">
+        <source>Departing late</source>
+        <target state="translated">늦은 출발</target>
+        <context-group purpose="information">
+          <context context-type="source">bus_satisfaction_new_passengers_late
+
+Id: bus_satisfaction_new_passengers_late
+Group: Bus job stop cutscene screen.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="827584" resname="bus_satisfaction_leaving_passengers">
@@ -66451,6 +66592,8 @@ Group: Bus job stop cutscene screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
         <note from="JohnnyW" priority="4">Is this string about an attribute of the passengers, ie. number of passengers that are dropped-off? Or it is an action that the driver is instructed to do, like it should've been &lt;Dropping-off passengers&gt;?</note>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;下客&quot;</note>
       </trans-unit>
       <trans-unit id="827596" resname="bus_enter_passengers">
         <source>Pick up passengers</source>
@@ -66462,6 +66605,8 @@ Id: bus_enter_passengers
 Group: Bus job stop cutscene screen.</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
+        <note from="Lydia Cheung (lydiach)" priority="4">The currently approved translation is not correct. Please review my suggestion:
+&quot;上客&quot;</note>
       </trans-unit>
       <trans-unit id="829628" resname="bus_satisfaction_core_vehicle_wear_reward">
         <source>Coach in top condition</source>
@@ -66499,7 +66644,7 @@ Group: Bus job final stop screen.</context>
       </trans-unit>
       <trans-unit id="827602" resname="bus_job_final_satisfaction">
         <source>Final Satisfaction</source>
-        <target state="translated">최종적인 만족</target>
+        <target state="translated">최종 만족</target>
         <context-group purpose="information">
           <context context-type="source">bus_job_final_satisfaction
 
@@ -68019,7 +68164,7 @@ Group: Bus skills.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="827864" resname="skill_low_acceleration_info">
-        <source>Your Cushioned Journey skill reflects how smooth and comfortable your driving is, passengers are willing to pay more for comfortable ride, as a driver you get more experience driving it. Unlocks jobs with lower tolerance for sudden movements, offering higher money and XP rewards.</source>
+        <source>Your Cushioned Journey skill reflects how smooth and comfortable your driving is, passengers are willing to pay more for a comfortable ride, as a driver you get more experience driving it. Unlocks jobs with lower tolerance for sudden movements, offering higher money and XP rewards.</source>
         <target state="translated">부드러운 여정 스킬은 운전이 얼마나 부드럽고 편안한지를 보여줍니다. 승객들은 편안한 승차감을 위해 더 많은 비용을 지불할 의향이 있으며, 운전자는 이 스킬을 통해 더 많은 경험치를 얻을 수 있습니다. 또한, 갑작스러운 움직임에 대한 허용치가 높은 임무를 수행할 수 있게 되며, 더 높은 수입과 경험치 보상을 제공합니다.</target>
         <context-group purpose="information">
           <context context-type="source">skill_low_acceleration_info
@@ -68596,7 +68741,7 @@ Group: Adviser info - notification</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="829382" resname="description_man_lions_2024">
+      <trans-unit id="829382" resname="description_man_lions_2024" size-unit="char" maxwidth="200">
         <source>Coach with an aerodynamic profile and angular body, made for intercity and motorway routes. Responsive handling, comfortable ride and well-tuned suspension.</source>
         <target state="translated">공기역학적 디자인과 각진 차체를 갖춘 이 코치는 도시 간 및 고속도로 주행에 최적화되어 있습니다. 민첩한 핸들링과 편안한 승차감, 그리고 정교하게 세팅된 서스펜션을 자랑합니다.</target>
         <context-group purpose="information">
@@ -68607,7 +68752,7 @@ Group: Garage bus descriptions</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="829384" resname="description_scania_touring_2023">
+      <trans-unit id="829384" resname="description_scania_touring_2023" size-unit="char" maxwidth="200">
         <source>Touring coach with stable, predictable handling, built for intercity and tour routes. High fuel efficiency, low noise levels and strong safety performance.</source>
         <target state="translated">도시 간 운행 및 관광 노선에 최적화된 투어링 코치로, 안정적이고 예측 가능한 주행 성능을 갖췄습니다. 뛰어난 연비와 저소음, 그리고 강력한 안전 성능을 자랑합니다.</target>
         <context-group purpose="information">
@@ -68621,8 +68766,10 @@ Group: Garage bus descriptions</context>
 &quot;Ônibus com dirigibilidade estável e previsível, projetado para rotas intermunicipais e turísticas. Com alta eficiência no consumo de combustível, baixos níveis de ruído e um excelente desempenho em termos de segurança.&quot;
 
 Adaptation made to the translation due to a lack of space in the text presentation.</note>
+        <note from="Viktor Dobrovolný (Nettle)" priority="4">@DTavares2112 Thanks for the check and the adaptation! I set a 200-character limit as per the designer's request for the string. For now I removed the approval on the first version so your suggestions should get into the game—I'll also try to check in-game to see if this new version is short enough for the system to show it whole.</note>
+        <note from="Diego Tavares (DTavares2112)" priority="4">@Nettle you’re welcome! I’m here to help</note>
       </trans-unit>
-      <trans-unit id="829386" resname="description_volvo_9700_2023">
+      <trans-unit id="829386" resname="description_volvo_9700_2023" size-unit="char" maxwidth="200">
         <source>Double-decker with high passenger capacity, made for long-distance routes. Praised for its smooth ride and quiet interior.</source>
         <target state="translated">장거리 노선용으로 제작된 대용량 2층 버스로, 부드러운 승차감과 정숙한 실내로 호평받고 있습니다.</target>
         <context-group purpose="information">
@@ -68631,6 +68778,39 @@ Adaptation made to the translation due to a lack of space in the text presentati
 Id: description_volvo_9700_2023
 Group: Garage bus descriptions</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913558" resname="vehicle_trailer_limit" translate="no">
+        <source>Unable to complete the purchase.&lt;br&gt;&lt;br&gt;You have reached the maximum number of trailers you can own ($LIMIT$). Sell some to make room for new ones.</source>
+        <target state="translated">구매를 완료할 수 없습니다.&lt;br&gt;&lt;br&gt;보유 가능한 최대 트레일러 수량($LIMIT$)에 도달했습니다. 새로운 차량을 추가할 공간을 확보하려면 기존 차량을 일부 판매하세요.</target>
+        <context-group purpose="information">
+          <context context-type="source">vehicle_trailer_limit
+
+Id: vehicle_trailer_limit
+Consoles only limit
+Group: Vehicle limits - consoles only.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913560" resname="vehicle_car_limit" translate="no">
+        <source>Unable to complete the purchase.&lt;br&gt;&lt;br&gt;You have reached the maximum number of cars you can own ($LIMIT$). Sell some to make room for new ones.</source>
+        <target state="translated">구매를 완료할 수 없습니다.&lt;br&gt;&lt;br&gt;보유 가능한 최대 차량 수량($LIMIT$)에 도달했습니다. 새로운 차량을 추가할 공간을 확보하려면 기존 차량을 일부 판매하세요.</target>
+        <context-group purpose="information">
+          <context context-type="source">vehicle_car_limit
+
+Id: vehicle_car_limit
+Consoles only limit
+Group: Vehicle limits - consoles only.</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913562" resname="vehicle_bus_limit" translate="no">
+        <source>Unable to complete the purchase.&lt;br&gt;&lt;br&gt;You have reached the maximum number of coaches you can own ($LIMIT$). Sell some to make room for new ones.</source>
+        <target state="translated">구매를 완료할 수 없습니다.&lt;br&gt;&lt;br&gt;보유 가능한 최대 코치 수량($LIMIT$)에 도달했습니다. 새로운 차량을 추가할 공간을 확보하려면 기존 차량을 일부 판매하세요.</target>
+        <context-group purpose="information">
+          <context context-type="source">vehicle_bus_limit
+
+Id: vehicle_bus_limit
+Consoles only limit
+Group: Vehicle limits - consoles only.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5624" resname="mailtext.test1.from">
@@ -69752,7 +69932,7 @@ Group: Names of viewpoint cutscenes</context>
         </context-group>
       </trans-unit>
       <trans-unit id="630127" resname="be_cut_ardennes">
-        <source>La Roche-en-Ardennes</source>
+        <source>La Roche-en-Ardenne</source>
         <target state="translated">라 로셰 앤 아르덴</target>
         <context-group purpose="information">
           <context context-type="source">be_cut_ardennes
@@ -70267,14 +70447,13 @@ Id: ibe_cut_barcelona
 Group: Names of viewpoint cutscenes</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="262720" resname="ibe_cut_ejido">
-        <source>Greenhouses of&lt;br&gt;El Ejido</source>
-        <target state="translated">엘에히도의 온실</target>
+      <trans-unit id="902738" resname="ibe_cut_ejido">
+        <source>Greenhouses of El Ejido</source>
+        <target state="translated">엘 에히도의 온실</target>
         <context-group purpose="information">
           <context context-type="source">ibe_cut_ejido
 
 Id: ibe_cut_ejido
-BR keeps &quot;El Ejido&quot; together on one line, use properly for your language
 Group: Names of viewpoint cutscenes</context>
         </context-group>
       </trans-unit>
@@ -70715,7 +70894,7 @@ Group: Names of viewpoint cutscenes</context>
         </context-group>
       </trans-unit>
       <trans-unit id="555335" resname="poc_cut_bodo">
-        <source>Bodo</source>
+        <source>Bodø</source>
         <target state="translated">보되</target>
         <context-group purpose="information">
           <context context-type="source">poc_cut_bodo
@@ -75047,7 +75226,7 @@ Group: Book 1 Scenario 1_01</context>
       </trans-unit>
       <trans-unit id="397504" resname="adj_tut_set_seat_and_back_adj">
         <source>@@adj_tut_set_seat_and_back_adj_img@@&lt;br&gt;Adjust the seat so that you have a clear view of your surroundings as well as the mirrors, and so that you can reach all controls.&lt;br&gt;&lt;br&gt;Adjust the steering wheel so that it is in a comfortable position and doesn't block your view of any instruments.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;When you are satisfied with your adjustments, press @@imv_nrm_back@@ to return to the configuration menu. &lt;/font&gt;</source>
-        <target state="translated">@@adj_tut_set_seat_and_back_adj_img@@&lt;br&gt;좌석을 조정하여 주변 환경과 미러를 선명하게 볼 수 있고 모든 제어 장치에 손이 닿을 수 있도록 하세요.&lt;br&gt;&lt;br&gt;스티어링 휠을 조정하여 편안한 위치에 두고 계기판을 가리지 않도록 하세요.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;조정이 만족스럽다면 @@imv_nrm_back@@을(를) 눌러 구성 메뉴로 돌아가십시오. &lt;/font&gt;</target>
+        <target state="translated">@@adj_tut_set_seat_and_back_adj_img@@&lt;br&gt;좌석을 조정하여 주변과 미러를 선명하게 볼 수 있고 모든 제어 장치에 손이 닿을 수 있도록 하세요.&lt;br&gt;&lt;br&gt;스티어링 휠을 조정하여 편안한 위치에 두고 계기판을 가리지 않도록 하세요.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;조정이 만족스럽다면 @@imv_nrm_back@@을(를) 눌러 구성 메뉴로 돌아가십시오. &lt;/font&gt;</target>
         <context-group purpose="information">
           <context context-type="source">adj_tut_set_seat_and_back_adj
 
@@ -75305,21 +75484,19 @@ Id: aca_msg_book1_1_02_seat
 Group: Book 1 Scenario 1_02</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="397566" resname="aca_msg_book1_1_02_look_back">
-        <source>When reversing, your mirrors don't always offer a clear view. It may be necessary to look out the window behind you to get a better view.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;Turn your camera all the way to the driver's side to look outside the window towards the rear of the trailer.&lt;/font&gt;@@aca_goal_tip@@ You have to be inside the vehicle.</source>
-        <target state="translated">후진할 때 미러가 항상 깨끗한 시야를 제공하지는 않습니다. 더 나은 시야를 확보하기 위해 뒤의 창밖을 내다볼 필요가 있을 수 있습니다.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;카메라를 운전석 쪽으로 완전히 돌려 트레일러 뒤쪽을 향해 창밖을 보세요.&lt;/font&gt;@@aca_goal_tip@@ 차량 안에 있어야 합니다.</target>
+      <trans-unit id="902740" resname="aca_msg_book1_1_02_look_back" translate="no">
+        <source>When reversing, your mirrors don't always offer a clear view. It may be necessary to look out the window behind you to get a better view.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;Turn the camera all the way to the driver's side with $LOOK_LEFT$ to look out the window toward the rear of the trailer.&lt;/font&gt;@@aca_goal_tip@@ You have to be inside the vehicle.</source>
+        <target state="translated">후진할 때 사이드미러만으로는 시야가 충분히 확보되지 않을 수 있습니다. 더 정확한 상황 파악을 위해 창밖으로 직접 뒤쪽을 확인해야 할 수도 있습니다.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;$LOOK_LEFT$ 키를 사용하여 카메라를 운전석 쪽으로 완전히 돌리면, 창밖을 통해 트레일러 뒤쪽을 살펴볼 수 있습니다.&lt;/font&gt;@@aca_goal_tip@@ 차량 내부에 탑승한 상태여야 합니다.</target>
         <context-group purpose="information">
           <context context-type="source">aca_msg_book1_1_02_look_back
 
 Id: aca_msg_book1_1_02_look_back
 Group: Book 1 Scenario 1_02</context>
         </context-group>
-        <note from="Diego Tavares (DTavares2112)" priority="4">The currently approved translation is not correct. Please review my suggestion:
-&quot;Ao dar ré, os espelhos retrovisores nem sempre oferecem uma visão clara. Pode ser necessário olhar através da janela para ter uma melhor visão.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;Vire a câmera completamente para o lado do motorista para olhar pela janela em direção à parte traseira do reboque.&lt;/font&gt;@@aca_goal_tip@@ Você precisa estar dentro do veículo.&quot;</note>
       </trans-unit>
-      <trans-unit id="397568" resname="aca_msg_book1_1_02_mirrors">
-        <source>Use this view to check on the trailer during reversing manoeuvres with a trailer. It's always better to reverse to the driver's side so that you can utilize this view. When reversing to the passenger side, you have a much more limited view of what is going on behind you.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;Look towards the passenger's side. &lt;/font&gt;</source>
-        <target state="translated">이 뷰를 사용하여 트레일러로 후진 조작하는 동안 트레일러를 확인합니다. 이 뷰를 활용할 수 있도록 항상 운전석 쪽으로 후진하는 것이 좋습니다. 조수석 쪽으로 후진할 때 뒤에서 무슨 일이 일어나고 있는지 훨씬 더 제한적으로 볼 수 있습니다.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;조수석 쪽을 바라보십시오. &lt;/font&gt;</target>
+      <trans-unit id="902742" resname="aca_msg_book1_1_02_mirrors" translate="no">
+        <source>Use this view to check on the trailer during reversing manoeuvres with a trailer. It's always better to reverse to the driver's side so that you can utilize this view. When reversing to the passenger side, you have a much more limited view of what is going on behind you.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;Look towards the passenger's side with $LOOK_RIGHT$. &lt;/font&gt;</source>
+        <target state="translated">트레일러를 연결한 상태에서 후진할 때는 이 시야를 활용하여 트레일러의 상태를 확인하십시오. 이 시야를 확보할 수 있도록 항상 운전석 쪽으로 후진하는 것이 좋습니다. 조수석 쪽으로 후진할 경우, 차량 뒤쪽 상황을 확인할 수 있는 시야가 훨씬 제한적입니다.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;$LOOK_RIGHT$ 키를 사용하여 조수석 쪽을 살펴보십시오.&lt;/font&gt;</target>
         <context-group purpose="information">
           <context context-type="source">aca_msg_book1_1_02_mirrors
 
@@ -75439,7 +75616,7 @@ Group: Book 1 Scenario 1_03</context>
       </trans-unit>
       <trans-unit id="397592" resname="aca_goal_book1_1_03_look_mirror">
         <source>Checking Surroundings</source>
-        <target state="translated">주변 환경 확인</target>
+        <target state="translated">주변 확인</target>
         <context-group purpose="information">
           <context context-type="source">aca_goal_book1_1_03_look_mirror
 
@@ -76356,7 +76533,7 @@ Group: Book 1 Scenario 1_05</context>
       </trans-unit>
       <trans-unit id="397778" resname="aca_msg_book1_1_05_high_beam_off">
         <source>@@aca_msg_book1_1_05_high_beam_off_img@@&lt;br&gt;High beam headlights allow you to see further down the road in poor lighting conditions.&lt;br&gt;&lt;br&gt;Be mindful when using them, though, as they can dazzle other road users, especially those in oncoming traffic. Be sure to turn your high beams off as you approach other drivers.&lt;font face=/font/big_bold.font&gt;&lt;br&gt;&lt;br&gt;Use @@imv_nrm_hblight@@ to turn the high beam headlights off. &lt;/font&gt;</source>
-        <target state="translated">@@aca_msg_book1_1_05_high_beam_off_img@@&lt;br&gt;상향 전조등은 조명이 어두울 때 도로를 더 멀리 볼 수 있게 해줍니다.&lt;br&gt;&lt;br&gt;하지만 다른 도로 이용자, 특히 반대편에서 오는 차량의 눈부심을 유발할 수 있으므로 사용할 때는 주의하세요. 다른 운전자에게 다가갈 때는 반드시 상향등을 끄십시오.&lt;font face=/font/big_bold.font&gt;&lt;br&gt;&lt;br&gt;@@imv_nrm_hblight@@를 사용하여 상향 전조등을 끕니다. &lt;/font&gt;</target>
+        <target state="translated">@@aca_msg_book1_1_05_high_beam_off_img@@&lt;br&gt;상향등은 조명이 어두울 때 도로를 더 멀리 볼 수 있게 해줍니다.&lt;br&gt;&lt;br&gt;하지만 다른 도로 이용자, 특히 반대편에서 오는 차량의 눈부심을 유발할 수 있으므로 사용할 때는 주의하세요. 다른 운전자에게 다가갈 때는 반드시 상향등을 끄십시오.&lt;font face=/font/big_bold.font&gt;&lt;br&gt;&lt;br&gt;@@imv_nrm_hblight@@를 사용하여 상향등을 끕니다. &lt;/font&gt;</target>
         <context-group purpose="information">
           <context context-type="source">aca_msg_book1_1_05_high_beam_off
 
@@ -77276,7 +77453,7 @@ Group: Book 1 Scenario 2_05</context>
       </trans-unit>
       <trans-unit id="397986" resname="aca_msg_book1_2_05_cutscene2">
         <source>Reverse towards the kerb.&lt;br&gt;You must be aware of your surroundings when reversing, so use your mirrors.</source>
-        <target state="translated">연석 쪽으로 후진합니다.&lt;br&gt;후진할 때는 주변 상황을 주의해서 살펴야 하므로 미러를 사용하십시오.</target>
+        <target state="translated">연석 쪽으로 후진합니다.&lt;br&gt;후진할 때는 주변을 주의해서 살펴야 하므로 미러를 사용하십시오.</target>
         <context-group purpose="information">
           <context context-type="source">aca_msg_book1_2_05_cutscene2
 
@@ -77326,7 +77503,7 @@ Group: Book 1 Scenario 2_05</context>
       </trans-unit>
       <trans-unit id="397996" resname="aca_msg_book1_2_05_stop">
         <source>Continue to monitor your surroundings as you reverse into the parking spot.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;Stop at the designated spot. &lt;/font&gt;</source>
-        <target state="translated">주차 공간으로 후진할 때 주변 환경을 계속 주의 깊게 살펴봅니다.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;지정된 구역에서 정지하세요. &lt;/font&gt;</target>
+        <target state="translated">주차 공간으로 후진할 때 주변을 계속 주의 깊게 살펴봅니다.&lt;br&gt;&lt;br&gt;&lt;font face=/font/big_bold.font&gt;지정된 구역에서 정지하세요. &lt;/font&gt;</target>
         <context-group purpose="information">
           <context context-type="source">aca_msg_book1_2_05_stop
 
@@ -78178,7 +78355,7 @@ Group: Book 1 Scenario 2_09</context>
       </trans-unit>
       <trans-unit id="398196" resname="aca_msg_book1_2_09_cutscene2">
         <source>Drive towards the parking spot.&lt;br&gt;Pay attention to your surroundings.</source>
-        <target state="translated">주차 공간을 향해 운전합니다.&lt;br&gt;주변 환경에 주의하십시오.</target>
+        <target state="translated">주차 공간을 향해 운전합니다.&lt;br&gt;주변 상황에 주의하십시오.</target>
         <context-group purpose="information">
           <context context-type="source">aca_msg_book1_2_09_cutscene2
 
@@ -84526,6 +84703,7 @@ Group: double_90</context>
 Id: aca_goal_book3_double_90_check2
 Group: double_90</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you please tell the description for this achievement?</note>
       </trans-unit>
       <trans-unit id="588205" resname="aca_goal_book3_double_90_check3">
         <source>Set It Up</source>
@@ -87157,6 +87335,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="829980" resname="badge_carbon_lit">
+        <source>Carbon, Lit</source>
+        <target state="translated">카본, 라이트</target>
+        <context-group purpose="information">
+          <context context-type="source">badge_carbon_lit
+
+Id: badge_carbon_lit
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="630257" resname="badge_chromed">
         <source>Chromed</source>
         <target state="translated">크롬</target>
@@ -88690,6 +88878,26 @@ Id: body_gas_tank
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="913564" resname="body_inloader_closed">
+        <source>Inloader, Closed</source>
+        <target state="translated">내부적재, 닫힘</target>
+        <context-group purpose="information">
+          <context context-type="source">body_inloader_closed
+
+Id: body_inloader_closed
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913566" resname="body_inloader_open">
+        <source>Inloader, Open</source>
+        <target state="translated">내부적재, 열림</target>
+        <context-group purpose="information">
+          <context context-type="source">body_inloader_open
+
+Id: body_inloader_open
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="630523" resname="body_insulated" translate="no">
         <source>Insulated</source>
         <target state="translated">단열</target>
@@ -89905,6 +90113,36 @@ Heavy duty truck accesory
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="829982" resname="bumper_heavy_duty_fully_painted">
+        <source>Heavy Duty, Fully Painted</source>
+        <target state="translated">헤비 듀티, 전체 도색</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_heavy_duty_fully_painted
+
+Id: bumper_heavy_duty_fully_painted
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="829984" resname="bumper_heavy_duty_man">
+        <source>Heavy Duty, MAN</source>
+        <target state="translated">헤비 듀티, MAN</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_heavy_duty_man
+
+Id: bumper_heavy_duty_man
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="829986" resname="bumper_heavy_duty_painted">
+        <source>Heavy Duty, Painted</source>
+        <target state="translated">헤비 듀티, 페인트</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_heavy_duty_painted
+
+Id: bumper_heavy_duty_painted
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="630731" resname="bumper_high_40mm_painted">
         <source>High 40mm Painted</source>
         <target state="translated">하이 40mm 페인트</target>
@@ -90047,7 +90285,7 @@ Group: Accessory Names</context>
           <context context-type="source">bumper_low_40mm_painted
 
 Id: bumper_low_40mm_painted
-&quot;Name specification of low bumper&quot;, &quot;Painted mirror, doorhandle or other accessory&quot; (AutoMerged)
+&quot;Name specification of low bumper&quot;
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
@@ -90059,7 +90297,7 @@ Group: Accessory Names</context>
           <context context-type="source">bumper_low_40mm_plastic
 
 Id: bumper_low_40mm_plastic
-&quot;Name specification of low bumper&quot;, &quot;Plastic mirror, doorhandle or other accessory&quot; (AutoMerged)
+&quot;Name specification of low bumper&quot;
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
@@ -90071,9 +90309,39 @@ Group: Accessory Names</context>
           <context context-type="source">bumper_low_40mm_plastic_gray
 
 Id: bumper_low_40mm_plastic_gray
-&quot;Name specification of low bumper&quot;, &quot;Plastic mirror, doorhandle or other accessory&quot; (AutoMerged)
+&quot;Name specification of low bumper&quot;
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902744" resname="bumper_low_50mm_painted">
+        <source>Low 50mm Painted</source>
+        <target state="translated">로우 50mm 페인트</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_low_50mm_painted
+
+Id: bumper_low_50mm_painted
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902746" resname="bumper_low_50mm_plastic">
+        <source>Low 50mm Plastic</source>
+        <target state="translated">로우 50mm 플라스틱</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_low_50mm_plastic
+
+Id: bumper_low_50mm_plastic
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902748" resname="bumper_low_50mm_plastic_gray">
+        <source>Low 50mm Plastic Gray</source>
+        <target state="translated">로우 50mm 플라스틱 그레이</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_low_50mm_plastic_gray
+
+Id: bumper_low_50mm_plastic_gray
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="630761" resname="bumper_low_led">
@@ -90095,7 +90363,7 @@ Group: Accessory Names</context>
           <context context-type="source">bumper_low_painted
 
 Id: bumper_low_painted
-&quot;Name specification of low bumper&quot;, &quot;Painted mirror, doorhandle or other accessory&quot; (AutoMerged)
+&quot;Name specification of low bumper&quot;
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
@@ -90107,7 +90375,7 @@ Group: Accessory Names</context>
           <context context-type="source">bumper_low_plastic
 
 Id: bumper_low_plastic
-&quot;Name specification of low bumper&quot;, &quot;Plastic mirror, doorhandle or other accessory&quot; (AutoMerged)
+&quot;Name specification of low bumper&quot;
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
@@ -90119,7 +90387,7 @@ Group: Accessory Names</context>
           <context context-type="source">bumper_low_plastic_gray
 
 Id: bumper_low_plastic_gray
-&quot;Name specification of low bumper&quot;, &quot;Plastic mirror, doorhandle or other accessory&quot; (AutoMerged)
+&quot;Name specification of low bumper&quot;
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
@@ -90474,6 +90742,16 @@ Id: bumper_standard_led
 Standard version of the interior or accesory
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="829988" resname="bumper_standard_man">
+        <source>Standard, MAN</source>
+        <target state="translated">일반형, MAN</target>
+        <context-group purpose="information">
+          <context context-type="source">bumper_standard_man
+
+Id: bumper_standard_man
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="828742" resname="bumper_standard_painted" translate="no">
@@ -95344,6 +95622,16 @@ Group: Accessory Names</context>
 Id: doorstep_crossroad
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902750" resname="doorstep_duty" translate="no">
+        <source>Duty</source>
+        <target state="translated">듀티</target>
+        <context-group purpose="information">
+          <context context-type="source">doorstep_duty
+
+Id: doorstep_duty
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="631635" resname="doorstep_hs_stainless_steel">
@@ -101157,6 +101445,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="902752" resname="f_inlay_cab_spacegray">
+        <source>Spacegray</source>
+        <target state="translated">스페이스그레이</target>
+        <context-group purpose="information">
+          <context context-type="source">f_inlay_cab_spacegray
+
+Id: f_inlay_cab_spacegray
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="632639" resname="f_inlay_cab_stock">
         <source>Stock</source>
         <target state="translated">순정</target>
@@ -101263,7 +101561,7 @@ Group: Accessory Names</context>
       </trans-unit>
       <trans-unit id="707092" resname="f_inlay_chs_lit_2024">
         <source>Lit 2024</source>
-        <target state="translated">Lit 2024</target>
+        <target state="translated">라이트 2024</target>
         <context-group purpose="information">
           <context context-type="source">f_inlay_chs_lit_2024
 
@@ -101532,6 +101830,16 @@ Stock truck accesory
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="829990" resname="f_intake_bar_carbon_matte">
+        <source>Carbon &amp; Matte</source>
+        <target state="translated">카본 &amp; 매트</target>
+        <context-group purpose="information">
+          <context context-type="source">f_intake_bar_carbon_matte
+
+Id: f_intake_bar_carbon_matte
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="632701" resname="f_intake_bar_chromed">
         <source>Chromed</source>
         <target state="translated">크롬</target>
@@ -101576,6 +101884,16 @@ Group: Accessory Names</context>
 Id: f_intake_bar_glossy
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="829992" resname="f_intake_cab_glossy_carbon">
+        <source>Glossy &amp; Carbon</source>
+        <target state="translated">광택 &amp; 카본</target>
+        <context-group purpose="information">
+          <context context-type="source">f_intake_cab_glossy_carbon
+
+Id: f_intake_cab_glossy_carbon
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="731554" resname="f_intake_bar_lit">
@@ -102500,6 +102818,26 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="902754" resname="f_intk_b_chs_chromed">
+        <source>Chromed</source>
+        <target state="translated">크롬</target>
+        <context-group purpose="information">
+          <context context-type="source">f_intk_b_chs_chromed
+
+Id: f_intk_b_chs_chromed
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902756" resname="f_intk_b_chs_standard">
+        <source>Standard</source>
+        <target state="translated">일반형</target>
+        <context-group purpose="information">
+          <context context-type="source">f_intk_b_chs_standard
+
+Id: f_intk_b_chs_standard
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="632853" resname="f_light_bmp_modern">
         <source>Modern</source>
         <target state="translated">모던</target>
@@ -102938,6 +103276,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="829994" resname="f_logo_carbon_lit">
+        <source>Carbon, Lit</source>
+        <target state="translated">카본, 라이트</target>
+        <context-group purpose="information">
+          <context context-type="source">f_logo_carbon_lit
+
+Id: f_logo_carbon_lit
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="632923" resname="f_logo_chromed">
         <source>Chromed</source>
         <target state="translated">크롬</target>
@@ -103005,6 +103353,7 @@ Id: f_logo_lit
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you define &quot;Lit&quot; please?</note>
       </trans-unit>
       <trans-unit id="632933" resname="f_logo_painted">
         <source>Painted</source>
@@ -103465,6 +103814,16 @@ Group: Accessory Names</context>
 Id: fcover_scania_pacific
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902758" resname="fcover_scania_special_2026">
+        <source>Scania Special 2026</source>
+        <target state="translated">Scania 스패셜 2026</target>
+        <context-group purpose="information">
+          <context context-type="source">fcover_scania_special_2026
+
+Id: fcover_scania_special_2026
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="632995" resname="fcover_titan">
@@ -105827,6 +106186,7 @@ Id: flag_guatemala
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
+        <note from="mitsumatayariuo" priority="4">The approved translation is incorrect. It should be either “グアテマラ” or “グアテマラ共和国.” For consistency with other terms, I propose “グアテマラ.”</note>
       </trans-unit>
       <trans-unit id="633387" resname="flag_guernsey">
         <source>Guernsey</source>
@@ -108532,6 +108892,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="829996" resname="horn_blackberry">
+        <source>Blackberry</source>
+        <target state="translated">블랙베리</target>
+        <context-group purpose="information">
+          <context context-type="source">horn_blackberry
+
+Id: horn_blackberry
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="633873" resname="horn_boom">
         <source>Boom</source>
         <target state="translated">Boom</target>
@@ -110306,6 +110676,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="902760" resname="intlight_bgr_amber">
+        <source>Amber</source>
+        <target state="translated">앰버</target>
+        <context-group purpose="information">
+          <context context-type="source">intlight_bgr_amber
+
+Id: intlight_bgr_amber
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="828826" resname="intlight_bgr_blue">
         <source>Blue</source>
         <target state="translated">파랑</target>
@@ -110350,6 +110730,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="902762" resname="intlight_bgr_purple">
+        <source>Purple</source>
+        <target state="translated">퍼플</target>
+        <context-group purpose="information">
+          <context context-type="source">intlight_bgr_purple
+
+Id: intlight_bgr_purple
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="732274" resname="intlight_bgr_red">
         <source>Red</source>
         <target state="translated">빨강</target>
@@ -110368,6 +110758,16 @@ Group: Accessory Names</context>
           <context context-type="source">intlight_bgr_stock
 
 Id: intlight_bgr_stock
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902764" resname="intlight_bgr_teal">
+        <source>Teal</source>
+        <target state="translated">물오리</target>
+        <context-group purpose="information">
+          <context context-type="source">intlight_bgr_teal
+
+Id: intlight_bgr_teal
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
@@ -111105,6 +111505,16 @@ Group: Accessory Names</context>
 Id: mirror_individual_lion_s
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="829998" resname="mirror_individual_lion_s_blackberry">
+        <source>Individual Lion S, Blackberry</source>
+        <target state="translated">Individual Lion S, 블랙베리</target>
+        <context-group purpose="information">
+          <context context-type="source">mirror_individual_lion_s_blackberry
+
+Id: mirror_individual_lion_s_blackberry
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="634201" resname="mirror_individual_lion_s_sensor">
@@ -112476,6 +112886,16 @@ Specific name of accessory (eg ch.cover or sideskirt for Renault T)
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="830000" resname="r_chs_cover_standard">
+        <source>Standard</source>
+        <target state="translated">일반형</target>
+        <context-group purpose="information">
+          <context context-type="source">r_chs_cover_standard
+
+Id: r_chs_cover_standard
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="634393" resname="r_chs_cover_stock" translate="no">
         <source>Stock</source>
         <target state="translated">순정</target>
@@ -112543,6 +112963,96 @@ Id: r_deflector_painted
 Painted mirror, doorhandle or other accessory
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902766" resname="r_deflector_painted_25cm">
+        <source>Painted, 25cm</source>
+        <target state="translated">페인트, 25cm</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_25cm
+
+Id: r_deflector_painted_25cm
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902768" resname="r_deflector_painted_25cm_aero">
+        <source>Painted, 25cm Aero</source>
+        <target state="translated">페인트, 25cm 에어로</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_25cm_aero
+
+Id: r_deflector_painted_25cm_aero
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902770" resname="r_deflector_painted_25cm_chrome_strip">
+        <source>Painted, 25cm Chrome Strip</source>
+        <target state="translated">페인트, 25cm 크롬 스트립</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_25cm_chrome_strip
+
+Id: r_deflector_painted_25cm_chrome_strip
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902772" resname="r_deflector_painted_25cm_long">
+        <source>Painted, 25cm Long</source>
+        <target state="translated">페인트, 25cm 롱</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_25cm_long
+
+Id: r_deflector_painted_25cm_long
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902774" resname="r_deflector_painted_5cm">
+        <source>Painted, 5cm</source>
+        <target state="translated">페인트, 5cm</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_5cm
+
+Id: r_deflector_painted_5cm
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902776" resname="r_deflector_painted_5cm_aero">
+        <source>Painted, 5cm Aero</source>
+        <target state="translated">페인트, 5cm 에어로</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_5cm_aero
+
+Id: r_deflector_painted_5cm_aero
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902778" resname="r_deflector_painted_5cm_chrome_strip">
+        <source>Painted, 5cm Chrome Strip</source>
+        <target state="translated">페인트, 5cm 크롬 스트립</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_5cm_chrome_strip
+
+Id: r_deflector_painted_5cm_chrome_strip
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902780" resname="r_deflector_painted_5cm_long">
+        <source>Painted, 5cm Long</source>
+        <target state="translated">페인트, 5cm 롱</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_5cm_long
+
+Id: r_deflector_painted_5cm_long
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902782" resname="r_deflector_painted_5cm_short">
+        <source>Painted, 5cm Short</source>
+        <target state="translated">페인트, 5cm 숏</target>
+        <context-group purpose="information">
+          <context context-type="source">r_deflector_painted_5cm_short
+
+Id: r_deflector_painted_5cm_short
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="634405" resname="r_deflector_painted_ii">
@@ -112718,6 +113228,36 @@ Id: r_grill_chromed
 Chromed mirror, doorhandle or other accessory
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830002" resname="r_grill_hs_crossbar_blackberry_basic">
+        <source>HS CROSSBAR Blackberry Basic</source>
+        <target state="translated">HS 크로스바 블랙베리 기본</target>
+        <context-group purpose="information">
+          <context context-type="source">r_grill_hs_crossbar_blackberry_basic
+
+Id: r_grill_hs_crossbar_blackberry_basic
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830004" resname="r_grill_hs_crossbar_blackberry_lightbox">
+        <source>HS CROSSBAR Blackberry Lightbox</source>
+        <target state="translated">HS 크로스바 블랙베리 라이트박스</target>
+        <context-group purpose="information">
+          <context context-type="source">r_grill_hs_crossbar_blackberry_lightbox
+
+Id: r_grill_hs_crossbar_blackberry_lightbox
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830006" resname="r_grill_hs_crossbar_blackberry_lightbox_led">
+        <source>HS CROSSBAR Blackberry Lightbox, LED</source>
+        <target state="translated">HS 크로스바 블랙베리 라이트박스, LED</target>
+        <context-group purpose="information">
+          <context context-type="source">r_grill_hs_crossbar_blackberry_lightbox_led
+
+Id: r_grill_hs_crossbar_blackberry_lightbox_led
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="634435" resname="r_grill_david">
@@ -114397,6 +114937,16 @@ Group: Accessory Names</context>
 Id: rcover_scania_chromed
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902784" resname="rcover_scania_special_2026">
+        <source>Scania Special 2026</source>
+        <target state="translated">Scania 스패셜 2026</target>
+        <context-group purpose="information">
+          <context context-type="source">rcover_scania_special_2026
+
+Id: rcover_scania_special_2026
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="634695" resname="rcover_sirius">
@@ -116171,6 +116721,16 @@ Id: s_deflector_aero
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="830008" resname="s_deflector_heavy_duty_painted">
+        <source>Heavy Duty, Painted</source>
+        <target state="translated">헤비 듀티, 페인트</target>
+        <context-group purpose="information">
+          <context context-type="source">s_deflector_heavy_duty_painted
+
+Id: s_deflector_heavy_duty_painted
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="635013" resname="s_deflector_painted">
         <source>Painted</source>
         <target state="translated">페인트</target>
@@ -116181,6 +116741,56 @@ Id: s_deflector_painted
 Painted mirror, doorhandle or other accessory
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902786" resname="s_deflector_painted_12cm">
+        <source>Painted, 12cm</source>
+        <target state="translated">페인트, 12cm</target>
+        <context-group purpose="information">
+          <context context-type="source">s_deflector_painted_12cm
+
+Id: s_deflector_painted_12cm
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902788" resname="s_deflector_painted_45cm">
+        <source>Painted, 45cm</source>
+        <target state="translated">페인트, 45cm</target>
+        <context-group purpose="information">
+          <context context-type="source">s_deflector_painted_45cm
+
+Id: s_deflector_painted_45cm
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902790" resname="s_deflector_painted_53cm">
+        <source>Painted, 53cm</source>
+        <target state="translated">페인트, 53cm</target>
+        <context-group purpose="information">
+          <context context-type="source">s_deflector_painted_53cm
+
+Id: s_deflector_painted_53cm
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902792" resname="s_deflector_painted_53cm_chrome_strip">
+        <source>Painted, 53cm Chrome Strip</source>
+        <target state="translated">페인트, 53cm 크롬 스트립</target>
+        <context-group purpose="information">
+          <context context-type="source">s_deflector_painted_53cm_chrome_strip
+
+Id: s_deflector_painted_53cm_chrome_strip
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902794" resname="s_deflector_painted_66cm">
+        <source>Painted, 66cm</source>
+        <target state="translated">페인트, 66cm</target>
+        <context-group purpose="information">
+          <context context-type="source">s_deflector_painted_66cm
+
+Id: s_deflector_painted_66cm
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="635015" resname="s_deflector_painted_aero">
@@ -117181,6 +117791,16 @@ Id: sideskirt_painted_aero
 &quot;Painted mirror, doorhandle or other accessory&quot;, &quot;Aerodynamic version of sideskirt, fender or other accessory&quot; (AutoMerged)
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902796" resname="sideskirt_painted_aero_ii">
+        <source>Painted, Aero II</source>
+        <target state="translated">페인트, 에어로 II</target>
+        <context-group purpose="information">
+          <context context-type="source">sideskirt_painted_aero_ii
+
+Id: sideskirt_painted_aero_ii
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="635189" resname="sideskirt_painted_chromed" translate="no">
@@ -118214,6 +118834,16 @@ Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="830010" resname="sunshield_carbon">
+        <source>Carbon</source>
+        <target state="translated">카본</target>
+        <context-group purpose="information">
+          <context context-type="source">sunshield_carbon
+
+Id: sunshield_carbon
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="635323" resname="sunshield_individual_lion_s">
         <source>Individual Lion S</source>
         <target state="translated">Individual Lion S</target>
@@ -118256,6 +118886,16 @@ Group: Accessory Names</context>
 Id: sunshield_painted_glossy
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902798" resname="sunshield_painted_ii">
+        <source>Painted II</source>
+        <target state="translated">페인트 II</target>
+        <context-group purpose="information">
+          <context context-type="source">sunshield_painted_ii
+
+Id: sunshield_painted_ii
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="635329" resname="sunshield_standard" translate="no">
@@ -118802,6 +119442,7 @@ Group: Accessory Names</context>
           <context context-type="source">tank_2x205_l
 
 Id: tank_2x205_l
+Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
@@ -118863,6 +119504,7 @@ Group: Accessory Names</context>
           <context context-type="source">tank_3x205_l
 
 Id: tank_3x205_l
+Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
@@ -118984,6 +119626,7 @@ Group: Accessory Names</context>
           <context context-type="source">tank_4x205_l
 
 Id: tank_4x205_l
+Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
@@ -119033,6 +119676,7 @@ Group: Accessory Names</context>
           <context context-type="source">tank_525_l
 
 Id: tank_525_l
+Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
@@ -119046,6 +119690,7 @@ Group: Accessory Names</context>
           <context context-type="source">tank_525_l_185_l
 
 Id: tank_525_l_185_l
+Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">1.62 Addition</context>
         </context-group>
@@ -119110,6 +119755,17 @@ Id: tank_650_420_l
 Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="902800" resname="tank_700_355_l">
+        <source>700 + 355 l</source>
+        <target state="translated">355 + 700 l</target>
+        <context-group purpose="information">
+          <context context-type="source">tank_700_355_l
+
+Id: tank_700_355_l
+Litre
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="635465" resname="tank_710_290_l">
@@ -119230,6 +119886,39 @@ Id: tank_940_l
 Litre
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830012" resname="tank_960_l">
+        <source>960 l</source>
+        <target state="translated">960 l</target>
+        <context-group purpose="information">
+          <context context-type="source">tank_960_l
+
+Id: tank_960_l
+Litre
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830014" resname="tank_960_l_pressure_assembly">
+        <source>960 l + Pressure Assembly</source>
+        <target state="translated">960 l + 압력 어셈블리</target>
+        <context-group purpose="information">
+          <context context-type="source">tank_960_l_pressure_assembly
+
+Id: tank_960_l_pressure_assembly
+Litre
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830016" resname="tank_960_l_pressure_assembly_ii">
+        <source>960 l + Pressure Assembly II</source>
+        <target state="translated">960 l + 압력 어셈블리 II</target>
+        <context-group purpose="information">
+          <context context-type="source">tank_960_l_pressure_assembly_ii
+
+Id: tank_960_l_pressure_assembly_ii
+Litre
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="635485" resname="tank_965_l">
@@ -119634,6 +120323,16 @@ Group: Accessory Names</context>
           <context context-type="source">toy_chihuahua_bobblehead
 
 Id: toy_chihuahua_bobblehead
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913568" resname="toy_chocolate_hand_bell" translate="no">
+        <source>Chocolate Hand Bell</source>
+        <target state="translated">초콜릿 핸드 벨</target>
+        <context-group purpose="information">
+          <context context-type="source">toy_chocolate_hand_bell
+
+Id: toy_chocolate_hand_bell
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
@@ -120464,6 +121163,16 @@ Group: Accessory Names</context>
           <context context-type="source">toy_fire_extinguisher
 
 Id: toy_fire_extinguisher
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913570" resname="toy_first_skier_snowman" translate="no">
+        <source>First Skier Snowman</source>
+        <target state="translated">퍼스트 스키어 스노우맨</target>
+        <context-group purpose="information">
+          <context context-type="source">toy_first_skier_snowman
+
+Id: toy_first_skier_snowman
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
@@ -121401,6 +122110,7 @@ Id: toy_legend_mini_scarf
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Can we have visual for this? Will &quot;Legend&quot; will be written in EN on the scarf? @Nettle</note>
       </trans-unit>
       <trans-unit id="637917" resname="toy_leprechauns_hat">
         <source>Leprechaun's Hat</source>
@@ -121847,6 +122557,16 @@ Id: toy_old_oak_steam_train
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="913572" resname="toy_opening_night_drum" translate="no">
+        <source>Opening-Night Drum</source>
+        <target state="translated">개벽 드럼</target>
+        <context-group purpose="information">
+          <context context-type="source">toy_opening_night_drum
+
+Id: toy_opening_night_drum
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="635867" resname="toy_pace_pete_bobblehead">
         <source>Pace Pete Bobblehead</source>
         <target state="translated">페이스 피트 보블헤드</target>
@@ -122045,6 +122765,16 @@ Group: Accessory Names</context>
 Id: toy_portugal_pennant
 Group: Accessory Names</context>
           <context context-type="x-crowdin-label">Accessory</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="913574" resname="toy_postbox_mug" translate="no">
+        <source>Postbox Mug</source>
+        <target state="translated">우체통 머그잔</target>
+        <context-group purpose="information">
+          <context context-type="source">toy_postbox_mug
+
+Id: toy_postbox_mug
+Group: Accessory Names</context>
         </context-group>
       </trans-unit>
       <trans-unit id="635899" resname="toy_pot_of_gold">
@@ -123455,6 +124185,16 @@ Id: toy_yesteryear_teddy_bear
 Group: Accessory Names</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="913576" resname="toy_yule_goat_marionette" translate="no">
+        <source>Yule Goat Marionette</source>
+        <target state="translated">율 염소 마리오네트</target>
+        <context-group purpose="information">
+          <context context-type="source">toy_yule_goat_marionette
+
+Id: toy_yule_goat_marionette
+Group: Accessory Names</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="636109" resname="toy_zzz_pillow" translate="no">
         <source>ZZZ Pillow</source>
         <target state="translated">ZZZ 베개</target>
@@ -124801,7 +125541,7 @@ Group: Names of paintjob accessories.</context>
       </trans-unit>
       <trans-unit id="636333" resname="pj_amber_orange">
         <source>Amber Orange</source>
-        <target state="translated">Amber 오렌지</target>
+        <target state="translated">앰버 오렌지</target>
         <context-group purpose="information">
           <context context-type="source">pj_amber_orange
 
@@ -124812,7 +125552,7 @@ Group: Names of paintjob accessories.</context>
       </trans-unit>
       <trans-unit id="636335" resname="pj_amber_yellow">
         <source>Amber Yellow</source>
-        <target state="translated">Amber 노랑</target>
+        <target state="translated">앰버 노랑</target>
         <context-group purpose="information">
           <context context-type="source">pj_amber_yellow
 
@@ -127123,6 +127863,7 @@ Id: pj_goodyear_dash
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you please provide visual or description? What &quot;dash&quot; means here? @Nettle</note>
       </trans-unit>
       <trans-unit id="636733" resname="pj_goodyear_origins" translate="no">
         <source>Goodyear Origins</source>
@@ -127221,7 +127962,7 @@ Group: Names of paintjob accessories.</context>
       </trans-unit>
       <trans-unit id="636751" resname="pj_grey_blue">
         <source>Grey Blue</source>
-        <target state="translated">Grey Blue</target>
+        <target state="translated">그레이 블루</target>
         <context-group purpose="information">
           <context context-type="source">pj_grey_blue
 
@@ -127261,6 +128002,16 @@ Group: Names of paintjob accessories.</context>
 Id: pj_halloween_pumpkin
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830018" resname="pj_halo_grey">
+        <source>Halo Grey</source>
+        <target state="translated">헤일로 그레이</target>
+        <context-group purpose="information">
+          <context context-type="source">pj_halo_grey
+
+Id: pj_halo_grey
+Group: Names of paintjob accessories.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="636759" resname="pj_happy_snowman">
@@ -127339,6 +128090,7 @@ Id: pj_heavy_duty_surge
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual for this please? @Nettle</note>
       </trans-unit>
       <trans-unit id="636773" resname="pj_heavy_duty_universal">
         <source>Heavy Duty Universal</source>
@@ -128552,6 +129304,7 @@ Id: pj_metec_sentinel
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="636979" resname="pj_meteor">
         <source>Meteor</source>
@@ -129025,6 +129778,7 @@ Id: pj_orc_marauder
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637059" resname="pj_organic_blue_metallic">
         <source>Organic Blue Metallic</source>
@@ -129232,6 +129986,9 @@ Id: pj_pirate_shipreck
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_FR_T" priority="4">I think there is a typo in Shipreck -&gt; Shipwreck.
+If it's the case, is it the same string as &quot;Pirate Shipwreck&quot;?</note>
+        <note from="QL_TR_T" priority="4">@Nettle Same question as above :)</note>
       </trans-unit>
       <trans-unit id="637091" resname="pj_pirate_shipwreck">
         <source>Pirate Shipwreck</source>
@@ -129364,6 +130121,7 @@ Id: pj_pop_dots
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visuals please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637115" resname="pj_portugal_flag_decal">
         <source>Portugal Flag Decal</source>
@@ -129454,7 +130212,7 @@ Group: Names of paintjob accessories.</context>
       </trans-unit>
       <trans-unit id="637129" resname="pj_pure_grey">
         <source>Pure Grey</source>
-        <target state="translated">Pure Grey</target>
+        <target state="translated">퓨어 그레이</target>
         <context-group purpose="information">
           <context context-type="source">pj_pure_grey
 
@@ -129778,6 +130536,7 @@ Id: pj_sade
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you please explain the meaning ere? Also, please provide visual if possible. @Nettle</note>
       </trans-unit>
       <trans-unit id="637187" resname="pj_sage_brush">
         <source>Sage Brush</source>
@@ -130096,6 +130855,7 @@ Id: pj_shifting_phase
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637241" resname="pj_signal_white">
         <source>Signal White</source>
@@ -130120,7 +130880,7 @@ Group: Names of paintjob accessories.</context>
       </trans-unit>
       <trans-unit id="637245" resname="pj_silver_grey">
         <source>Silver Grey</source>
-        <target state="translated">Silver Grey</target>
+        <target state="translated">실버 그레이</target>
         <context-group purpose="information">
           <context context-type="source">pj_silver_grey
 
@@ -130432,6 +131192,7 @@ Id: pj_spurs_of_fire
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637297" resname="pj_square_root">
         <source>Square Root</source>
@@ -130497,7 +131258,7 @@ Group: Names of paintjob accessories.</context>
       </trans-unit>
       <trans-unit id="637301" resname="pj_stone_grey">
         <source>Stone Grey</source>
-        <target state="translated">Stone Grey</target>
+        <target state="translated">스톤 그레이</target>
         <context-group purpose="information">
           <context context-type="source">pj_stone_grey
 
@@ -130527,6 +131288,7 @@ Id: pj_strapped
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637307" resname="pj_stratify">
         <source>Stratify</source>
@@ -130689,6 +131451,7 @@ Id: pj_swing
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637337" resname="pj_swiss_flag_decal">
         <source>Swiss Flag Decal</source>
@@ -130831,6 +131594,7 @@ Group: Names of paintjob accessories.</context>
 Id: pj_the_divider
 Group: Names of paintjob accessories.</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637359" resname="pj_the_white_reindeer">
         <source>The White Reindeer</source>
@@ -130996,6 +131760,7 @@ Id: pj_tracer
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="684704" resname="pj_track_edge">
         <source>Track Edge</source>
@@ -131006,6 +131771,7 @@ Group: Names of paintjob accessories.</context>
 Id: pj_track_edge
 Group: Names of paintjob accessories.</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637389" resname="pj_track_to_success">
         <source>Track To Success</source>
@@ -131290,6 +132056,7 @@ Id: pj_unity_edition_austria
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you clarify what does &quot;unity edition&quot; refer to? @Nettle</note>
       </trans-unit>
       <trans-unit id="637439" resname="pj_unity_edition_belgium">
         <source>Unity Edition Belgium</source>
@@ -131696,6 +132463,7 @@ Id: pj_whirl
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637511" resname="pj_white" translate="no">
         <source>White</source>
@@ -131915,6 +132683,7 @@ Id: pj_wild
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you please provide visual? @Nettle</note>
       </trans-unit>
       <trans-unit id="684708" resname="pj_wind_cut">
         <source>Wind Cut</source>
@@ -131925,6 +132694,7 @@ Group: Names of paintjob accessories.</context>
 Id: pj_wind_cut
 Group: Names of paintjob accessories.</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637551" resname="pj_winding_road">
         <source>Winding Road</source>
@@ -132237,6 +133007,7 @@ Id: pj_zap
 Group: Names of paintjob accessories.</context>
           <context context-type="x-crowdin-label">Paint Job</context>
         </context-group>
+        <note from="QL_TR_T" priority="4">Could you provide visual please? @Nettle</note>
       </trans-unit>
       <trans-unit id="637605" resname="pj_zarathustra">
         <source>Zarathustra</source>
@@ -132776,7 +133547,7 @@ Id: ls_dn73_bran_romania</context>
       </trans-unit>
       <trans-unit id="637709" resname="ls_dn73_e574_carpathian_mountains_romania">
         <source>DN73/E574 (Carpathian Mountains), Romania</source>
-        <target state="translated">DN73/E574 (Carpathian Mountains), Romania</target>
+        <target state="translated">DN73/E574 (카르파티아 산맥), 루마니아</target>
         <context-group purpose="information">
           <context context-type="source">ls_dn73_e574_carpathian_mountains_romania
 
@@ -134111,6 +134882,16 @@ Group: Viewpoint descriptions for Tourist Jobs photo album</context>
         </context-group>
         <note from="QL_FR_T" priority="4">In the previous batch, &quot;Guiness&quot; was removed from string. Should it be here too?</note>
       </trans-unit>
+      <trans-unit id="830020" resname="blke_cut_istanbul_desc">
+        <source>Istanbul is the only city in the world situated on two continents, split by the Bosphorus Strait between the Black Sea and the Sea of Marmara.&lt;br&gt;&lt;br&gt;To local Greek speakers in the Byzantine era, Constantinople was simply the city (Polis), so people living around it would say they were going &quot;stim polin&quot; – &quot;to the city&quot;.</source>
+        <target state="translated">이스탄불은 흑해와 마르마라해 사이에 위치한 보스포루스 해협을 경계로 두 대륙에 걸쳐 있는, 세계에서 유일한 도시입니다.&lt;br&gt;&lt;br&gt;비잔틴 시대에 그리스어를 사용하던 현지인들에게 콘스탄티노플은 그저 도시(폴리스, Polis) 그 자체였기에, 그 주변에 사는 사람들은 자신들이 &quot;스티미 폴린&quot;, 즉 &quot;도시로 간다&quot;고 말했을 거예요.</target>
+        <context-group purpose="information">
+          <context context-type="source">blke_cut_istanbul_desc
+
+Id: blke_cut_istanbul_desc
+Group: Viewpoint descriptions for Tourist Jobs photo album</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="829748" resname="blke_cut_orsova_desc">
         <source>Orșova is a Danube river town in southwestern Romania situated just above the Iron Gates gorge, near where the Cerna River meets the Danube.&lt;br&gt;&lt;br&gt;Construction of the Iron Gates I dam raised the Danube by roughly 30 metres, submerging old Orșova in 1970. Its residents were relocated to an entirely new town constructed on higher ground between 1966 and 1971.</source>
         <target state="translated">오르쇼바는 루마니아 남서부에 위치한 다뉴브 강의 마을로, 체르나 강이 다뉴브 강과 만나는 지점 근처의 철문 협곡 바로 위에 자리잡고 있습니다.&lt;br&gt;&lt;br&gt;철문 I 댐 건설로 다뉴브 강 수위가 약 30미터 상승하면서 1970년에 옛 오르쇼바 강이 물에 잠겼습니다. 주민들은 1966년부터 1971년 사이에 더 높은 지대에 새로 조성된 완전히 새로운 마을로 이주했습니다.</target>
@@ -134677,7 +135458,7 @@ Group: Viewpoint descriptions for Tourist Jobs photo album</context>
         </context-group>
       </trans-unit>
       <trans-unit id="829848" resname="is_cut_lagoon_desc">
-        <source>This geothermal lagoon spa sits in a lava field on the Reykjanes Peninsula, where bathers relax in milky-blue water averaging 37–39°C.&lt;br&gt;&lt;br&gt;The lagoon is man-made: the spa was founded to hatness warm runoff water from the nearby geothermal power station which opened in 1976.</source>
+        <source>This geothermal lagoon spa sits in a lava field on the Reykjanes Peninsula, where bathers relax in milky-blue water averaging 37–39°C.&lt;br&gt;&lt;br&gt;The lagoon is man-made: the spa was founded to harness warm runoff water from the nearby geothermal power station which opened in 1976.</source>
         <target state="translated">레이캬네스 반도의 용암 지대에 자리한 이 지열 라군 스파에서는 평균 37~39°C의 우윳빛 푸른 물속에서 휴식을 즐길 수 있습니다.&lt;br&gt;&lt;br&gt;이 라군은 인공적으로 조성된 곳으로, 1976년에 가동을 시작한 인근 지열 발전소에서 배출되는 따뜻한 물을 활용하기 위해 만들어졌습니다.</target>
         <context-group purpose="information">
           <context context-type="source">is_cut_lagoon_desc

@@ -1,19 +1,19 @@
 {
-	"steam_controller": {
-		"message": "스팀 컨트롤러",
-		"description": "Id: steam_controller\nName of Steam Controller input device. It is followed by ID number (e.g. `Steam Controller 000000123456789A`).\nGroup: Steam Controller UI localization in game"
-	},
 	"lang_name": {
 		"message": "한국어",
 		"description": "Id: lang_name\nName of currently selected language, please do not translate, put your native language name here in your native language."
 	},
-	"steam_emulated_controller": {
-		"message": "스팀 호환 컨트롤러",
-		"description": "Id: steam_emulated_controller\nName of input device which is emulated by Steam Controler API. It is followed by ID number (e.g. `Steam Emulated Controller 000000123456789A`).\nGroup: Steam Controller UI localization in game"
+	"steam_controller": {
+		"message": "스팀 컨트롤러",
+		"description": "Id: steam_controller\nName of Steam Controller input device. It is followed by ID number (e.g. `Steam Controller 000000123456789A`).\nGroup: Steam Controller UI localization in game"
 	},
 	"moded_game": {
 		"message": "무단으로 변경된 데이터가 게임에 포함되어있습니다. 수정된 게임은 지원 대상이 아닙니다. 문제 또는 충돌이 발생할 경우 MOD를 제거하시기 바랍니다!",
 		"description": "Id: moded_game"
+	},
+	"steam_emulated_controller": {
+		"message": "스팀 호환 컨트롤러",
+		"description": "Id: steam_emulated_controller\nName of input device which is emulated by Steam Controler API. It is followed by ID number (e.g. `Steam Emulated Controller 000000123456789A`).\nGroup: Steam Controller UI localization in game"
 	},
 	"europe.mbd": {
 		"message": "유럽",
@@ -39,13 +39,13 @@
 		"message": "기본값",
 		"description": "Id: sctrl_action_set_layer_default\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"loading_location_country": {
-		"message": "$COUNTRY$ 어딘가에",
-		"description": "Id: loading_location_country\nMessage shown on loading screen when player location is inside specific country."
-	},
 	"steam_sctrl_action_set_layer_map": {
 		"message": "지도",
 		"description": "Id: sctrl_action_set_layer_map\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"loading_location_country": {
+		"message": "$COUNTRY$ 어딘가에",
+		"description": "Id: loading_location_country\nMessage shown on loading screen when player location is inside specific country."
 	},
 	"steam_sctrl_action_set_layer_truck_config": {
 		"message": "트럭 구성",
@@ -63,21 +63,21 @@
 		"message": "현재 배차",
 		"description": "Id: current_job_title"
 	},
-	"desktop": {
-		"message": "바탕화면",
-		"description": "Id: desktop\nIcon label under \"Back to desktop\" button"
-	},
 	"steam_sctrl_action_set_driving": {
 		"message": "주행",
 		"description": "Id: sctrl_action_set_driving\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"engine_t": {
-		"message": "엔진",
-		"description": "Id: engine_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"desktop": {
+		"message": "바탕화면",
+		"description": "Id: desktop\nIcon label under \"Back to desktop\" button"
 	},
 	"steam_sctrl_action_set_layer_photo_mode": {
 		"message": "포토 모드",
 		"description": "Id: sctrl_action_set_layer_photo_mode\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"engine_t": {
+		"message": "엔진",
+		"description": "Id: engine_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_set_layer_photo_walk": {
 		"message": "포토 모드 보행",
@@ -95,21 +95,21 @@
 		"message": "마우스 보기",
 		"description": "Id: sctrl_action_mouse_look\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"transmission": {
-		"message": "변속기",
-		"description": "Id: transmission\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_mouse_rel_position": {
 		"message": "마우스 이동",
 		"description": "Id: sctrl_action_mouse_rel_position\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"chassis_t": {
-		"message": "샤시",
-		"description": "Id: chassis_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"transmission": {
+		"message": "변속기",
+		"description": "Id: transmission\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_mouse_button_left": {
 		"message": "마우스 왼쪽",
 		"description": "Id: sctrl_action_mouse_button_left\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"chassis_t": {
+		"message": "샤시",
+		"description": "Id: chassis_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"chassis": {
 		"message": "샤시",
@@ -119,21 +119,21 @@
 		"message": "마우스 오른쪽",
 		"description": "Id: sctrl_action_mouse_button_right\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_pause": {
-		"message": "일시 정지",
-		"description": "Id: sctrl_action_pause\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"cabin_t": {
 		"message": "캐빈",
 		"description": "Id: cabin_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"steam_sctrl_action_back": {
-		"message": "이전",
-		"description": "Id: sctrl_action_back\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	"steam_sctrl_action_pause": {
+		"message": "일시 정지",
+		"description": "Id: sctrl_action_pause\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"cabin": {
 		"message": "캐빈",
 		"description": "Id: cabin\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	},
+	"steam_sctrl_action_back": {
+		"message": "이전",
+		"description": "Id: sctrl_action_back\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"wheels_t": {
 		"message": "휠",
@@ -143,45 +143,45 @@
 		"message": "조향",
 		"description": "Id: sctrl_action_steering\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"wheels": {
-		"message": "휠",
-		"description": "Id: wheels\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_aforward": {
 		"message": "가속/전진",
 		"description": "Id: sctrl_action_aforward\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"interior_t": {
-		"message": "인테리어",
-		"description": "Id: interior_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"wheels": {
+		"message": "휠",
+		"description": "Id: wheels\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_abackward": {
 		"message": "브레이크/후진",
 		"description": "Id: sctrl_action_abackward\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"interior": {
+	"interior_t": {
 		"message": "인테리어",
-		"description": "Id: interior\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+		"description": "Id: interior_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_clutch": {
 		"message": "클러치",
 		"description": "Id: sctrl_action_clutch\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_scrol_up": {
-		"message": "스크롤 업",
-		"description": "Id: sctrl_action_scrol_up\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	"interior": {
+		"message": "인테리어",
+		"description": "Id: interior\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"accessory_t": {
 		"message": "액세서리",
 		"description": "Id: accessory_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"accessory": {
-		"message": "액세서리",
-		"description": "Id: accessory\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"steam_sctrl_action_scrol_up": {
+		"message": "스크롤 업",
+		"description": "Id: sctrl_action_scrol_up\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_scrol_dwn": {
 		"message": "스크롤 다운",
 		"description": "Id: sctrl_action_scrol_dwn\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"accessory": {
+		"message": "액세서리",
+		"description": "Id: accessory\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"in_accessory_t": {
 		"message": "인테리어 액세서리",
@@ -191,13 +191,13 @@
 		"message": "지도 확대",
 		"description": "Id: sctrl_action_mapzoom_in\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_mapzoom_out": {
-		"message": "지도 축소",
-		"description": "Id: sctrl_action_mapzoom_out\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"in_accessory": {
 		"message": "인테리어 액세서리",
 		"description": "Id: in_accessory\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	},
+	"steam_sctrl_action_mapzoom_out": {
+		"message": "지도 축소",
+		"description": "Id: sctrl_action_mapzoom_out\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"paint_job_t": {
 		"message": "순정 색상",
@@ -207,13 +207,13 @@
 		"message": "선택",
 		"description": "Id: sctrl_action_selectfcs\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"paint_job": {
-		"message": "순정 색상",
-		"description": "Id: paint_job\nHeader of list containing stock colors.\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_skip": {
 		"message": "건너뛰기",
 		"description": "Id: sctrl_action_skip\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"paint_job": {
+		"message": "순정 색상",
+		"description": "Id: paint_job\nHeader of list containing stock colors.\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"every_paint_job_t": {
 		"message": "도색",
@@ -231,13 +231,13 @@
 		"message": "오른쪽",
 		"description": "Id: sctrl_action_j_right\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"brand_t": {
-		"message": "차량 디자인",
-		"description": "Id: brand_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_j_up": {
 		"message": "위",
 		"description": "Id: sctrl_action_j_up\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"brand_t": {
+		"message": "차량 디자인",
+		"description": "Id: brand_t\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"brand": {
 		"message": "차량 디자인",
@@ -247,37 +247,37 @@
 		"message": "아래",
 		"description": "Id: sctrl_action_j_down\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"basket_t": {
-		"message": "주문",
-		"description": "Id: basket_t\nContent of the basket.\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_joy_nav_prv": {
 		"message": "이전 화면",
 		"description": "Id: sctrl_action_joy_nav_prv\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"vehicle_analysis_t": {
-		"message": "차량 분석",
-		"description": "Id: vehicle_analysis_t\nHeader of the widget in vehicle configurator\nTruck analysis feature - truck konfigurator and pop-up\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"basket_t": {
+		"message": "주문",
+		"description": "Id: basket_t\nContent of the basket.\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_joy_nav_nxt": {
 		"message": "다음 화면",
 		"description": "Id: sctrl_action_joy_nav_nxt\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"vehicle_analysis_popup_t": {
+	"vehicle_analysis_t": {
 		"message": "차량 분석",
-		"description": "Id: vehicle_analysis_popup_t\nHeader of the pop-up when taking heavy cargo\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+		"description": "Id: vehicle_analysis_t\nHeader of the widget in vehicle configurator\nTruck analysis feature - truck konfigurator and pop-up\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_joy_sec_prv": {
 		"message": "이전 탭",
 		"description": "Id: sctrl_action_joy_sec_prv\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_joy_sec_nxt": {
-		"message": "다음 탭",
-		"description": "Id: sctrl_action_joy_sec_nxt\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	"vehicle_analysis_popup_t": {
+		"message": "차량 분석",
+		"description": "Id: vehicle_analysis_popup_t\nHeader of the pop-up when taking heavy cargo\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"current_vehicle_params": {
 		"message": "차량 구성",
 		"description": "Id: current_vehicle_params\nHeader inside the vehicle analysis widget for vehicle parameters\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	},
+	"steam_sctrl_action_joy_sec_nxt": {
+		"message": "다음 탭",
+		"description": "Id: sctrl_action_joy_sec_nxt\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"current_vehicle_parameters": {
 		"message": "차량 구성",
@@ -327,29 +327,29 @@
 		"message": "비포장도로",
 		"description": "Id: uneven_terrain\nname of the bar for truck's performance to take up on broken / uneven terrain / grassy terrain\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"engine_torque": {
-		"message": "토크",
-		"description": "Id: engine_torque\ntruck's engine torque value in Nm / newton-meters\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_shortcut_4": {
 		"message": "바로가기 4",
 		"description": "Id: sctrl_action_shortcut_4\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"first_gear_ratio": {
-		"message": "최초 기어비",
-		"description": "Id: first_gear_ratio\nFirst Gear Ratio of the gearbox\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"engine_torque": {
+		"message": "토크",
+		"description": "Id: engine_torque\ntruck's engine torque value in Nm / newton-meters\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_shortcut_4h": {
 		"message": "바로가기 4 홀드",
 		"description": "Id: sctrl_action_shortcut_4h\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"last_gear_ratio": {
-		"message": "최종 기어비",
-		"description": "Id: last_gear_ratio\nLast Gear Ratio of the gearbox\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"first_gear_ratio": {
+		"message": "최초 기어비",
+		"description": "Id: first_gear_ratio\nFirst Gear Ratio of the gearbox\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_j_cam_lk": {
 		"message": "트럭 장면 카메라 보기",
 		"description": "Id: sctrl_action_j_cam_lk\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"last_gear_ratio": {
+		"message": "최종 기어비",
+		"description": "Id: last_gear_ratio\nLast Gear Ratio of the gearbox\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_j_cam_mv": {
 		"message": "트럭 장면 카메라 이동",
@@ -359,13 +359,13 @@
 		"message": "차동 기어비",
 		"description": "Id: differential_ratio\nDifferential Ratio of the gearbox\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"effective_wheel_base": {
-		"message": "유효 축간거리",
-		"description": "Id: effective_wheel_base\ntruck's wheelbase in meters, m\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_j_trzoom_in": {
 		"message": "트럭 장면 확대",
 		"description": "Id: sctrl_action_j_trzoom_in\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"effective_wheel_base": {
+		"message": "유효 축간거리",
+		"description": "Id: effective_wheel_base\ntruck's wheelbase in meters, m\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steer_angle": {
 		"message": "조향각도",
@@ -375,13 +375,13 @@
 		"message": "트럭 장면 축소",
 		"description": "Id: sctrl_action_j_trzoom_out\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"retarder_analysis": {
-		"message": "리타더",
-		"description": "Id: retarder_analysis\nretarder presense value yes / no\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_j_mapzom_in": {
 		"message": "지도 확대",
 		"description": "Id: sctrl_action_j_mapzom_in\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"retarder_analysis": {
+		"message": "리타더",
+		"description": "Id: retarder_analysis\nretarder presense value yes / no\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"powered_axles": {
 		"message": "구동 축",
@@ -415,21 +415,21 @@
 		"message": "포토 모드 확대",
 		"description": "Id: sctrl_action_phot_z_j_in\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_phot_z_j_out": {
-		"message": "포토 모드 축소",
-		"description": "Id: sctrl_action_phot_z_j_out\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"power": {
 		"message": "엔진 마력",
 		"description": "Id: power\ntruck's engine power\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"truck_analysis_heavy_introduction": {
-		"message": "중량화물을 운송하려고 합니다. 현재 트럭 구성을 검토하여 문제가 없는지 확인하십시오.",
-		"description": "Id: truck_analysis_heavy_introduction\nDescription in the truck analysis pop-up window when taking heavy cargo job\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	"steam_sctrl_action_phot_z_j_out": {
+		"message": "포토 모드 축소",
+		"description": "Id: sctrl_action_phot_z_j_out\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_photoup": {
 		"message": "포토 모드 카메라 업",
 		"description": "Id: sctrl_action_photoup\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"truck_analysis_heavy_introduction": {
+		"message": "중량화물을 운송하려고 합니다. 현재 트럭 구성을 검토하여 문제가 없는지 확인하십시오.",
+		"description": "Id: truck_analysis_heavy_introduction\nDescription in the truck analysis pop-up window when taking heavy cargo job\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"vehicle_analysis_info_tooltip": {
 		"message": "예상되는 운송 수단을 감안할 때, 운전기술 및 법적 제한사항을 고려하여 차량을 조정하십시오.",
@@ -447,13 +447,13 @@
 		"message": "경량화물 및 중형화물 운송 업무에 최적화 됨",
 		"description": "Id: normal_cargo_tooltip\nTooltip description for the Normal Cargo bar in Truck Analysis\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"steam_sctrl_action_photosman": {
-		"message": "포토 모드 갤러리 열기",
-		"description": "Id: sctrl_action_photosman\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"heavy_cargo_tooltip": {
 		"message": "중량화물 및 특수화물 운송 업무에 최적화 됨",
 		"description": "Id: heavy_cargo_tooltip\nTooltip description for the Heavy Cargo bar in Truck Analysis\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
+	},
+	"steam_sctrl_action_photosman": {
+		"message": "포토 모드 갤러리 열기",
+		"description": "Id: sctrl_action_photosman\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_photonames": {
 		"message": "포토 모드 플레이어 네임 토글",
@@ -463,13 +463,13 @@
 		"message": "좁은 공간에서 차량이 움직일 수 있는 능력",
 		"description": "Id: maneuverability_tooltip\nTooltip description for the Maneuverability bar in Vehicle Analysis\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"hill_climbing_tooltip": {
-		"message": "오르막과 내리막을 더욱 부드럽게 주행하기 위해 최적화된 차량 파워트레인",
-		"description": "Id: hill_climbing_tooltip\nTooltip description for the Hill Traversal bar in Vehicle Analysis\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
-	},
 	"steam_sctrl_action_photo_hctrl": {
 		"message": "포토 모드 컨트롤 윈도우 토글",
 		"description": "Id: sctrl_action_photo_hctrl\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"hill_climbing_tooltip": {
+		"message": "오르막과 내리막을 더욱 부드럽게 주행하기 위해 최적화된 차량 파워트레인",
+		"description": "Id: hill_climbing_tooltip\nTooltip description for the Hill Traversal bar in Vehicle Analysis\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
 	"steam_sctrl_action_photo_opts": {
 		"message": "포토 모드 설정 토글",
@@ -479,29 +479,29 @@
 		"message": "평탄하지 않고 거친 표면을 지나갈 수 있는 능력",
 		"description": "Id: uneven_terrain_tooltip\nTooltip description for the Uneven Terrain bar in Truck Analysis\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"steam_sctrl_action_photores": {
-		"message": "포토 모드 설정 초기화",
-		"description": "Id: sctrl_action_photores\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"analysis_popup_heavy_tooltip": {
 		"message": "이 항목은 중량화물 수송에 필수적임",
 		"description": "Id: analysis_popup_heavy_tooltip\nTooltip note for the Heavy Cargo bar in job popup\nGroup: Names of list categories which might be shown in various shopping screens.\nKeep the uppercased strings in upper case where possible."
 	},
-	"personal_t": {
-		"message": "내 현재 상태",
-		"description": "Id: personal_t\nTitle of window containing information about the player's avatar. Please keep in upper case where possible."
+	"steam_sctrl_action_photores": {
+		"message": "포토 모드 설정 초기화",
+		"description": "Id: sctrl_action_photores\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_accept": {
 		"message": "수락 버튼",
 		"description": "Id: sctrl_action_simple_accept\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"company_t": {
-		"message": "회사 현황",
-		"description": "Id: company_t\nTitle of window containing information about player's company. Please keep in upper case where possible."
+	"personal_t": {
+		"message": "내 현재 상태",
+		"description": "Id: personal_t\nTitle of window containing information about the player's avatar. Please keep in upper case where possible."
 	},
 	"steam_sctrl_action_simple_cancel": {
 		"message": "취소 버튼",
 		"description": "Id: sctrl_action_simple_cancel\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"company_t": {
+		"message": "회사 현황",
+		"description": "Id: company_t\nTitle of window containing information about player's company. Please keep in upper case where possible."
 	},
 	"steam_sctrl_action_simple_context1": {
 		"message": "상황별 1 버튼",
@@ -543,29 +543,29 @@
 		"message": "트레일러 업그레이드",
 		"description": "Id: trailer_upgrades_t\nTitle of the screen. Please keep in upper case where possible.\"\nGroup: Screen showing list of the upgrades."
 	},
-	"truck_upgrades": {
-		"message": "트럭 업그레이드",
-		"description": "Id: truck_upgrades\nThe name of the screen containing truck upgrades.\nGroup: Screen showing list of the upgrades."
-	},
 	"steam_sctrl_action_simple_pov1_right": {
 		"message": "Dpad 오른쪽 버튼",
 		"description": "Id: sctrl_action_simple_pov1_right\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"trailer_upgrades": {
-		"message": "트레일러 업그레이드",
-		"description": "Id: trailer_upgrades\nThe name of the screen containing trailer upgrades.\nGroup: Screen showing list of the upgrades."
+	"truck_upgrades": {
+		"message": "트럭 업그레이드",
+		"description": "Id: truck_upgrades\nThe name of the screen containing truck upgrades.\nGroup: Screen showing list of the upgrades."
 	},
 	"steam_sctrl_action_simple_pov1_down": {
 		"message": "Dpad 아래쪽 버튼",
 		"description": "Id: sctrl_action_simple_pov1_down\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"new_upgrades_about": {
-		"message": "사용할 수 있는 새로운 업그레이드를 확인하십시오.",
-		"description": "Id: new_upgrades_about\nHelp message associated with new upgrades icon.\nGroup: Screen showing list of the upgrades."
+	"trailer_upgrades": {
+		"message": "트레일러 업그레이드",
+		"description": "Id: trailer_upgrades\nThe name of the screen containing trailer upgrades.\nGroup: Screen showing list of the upgrades."
 	},
 	"steam_sctrl_action_simple_pov1_left": {
 		"message": "Dpad 왼쪽 버튼",
 		"description": "Id: sctrl_action_simple_pov1_left\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"new_upgrades_about": {
+		"message": "사용할 수 있는 새로운 업그레이드를 확인하십시오.",
+		"description": "Id: new_upgrades_about\nHelp message associated with new upgrades icon.\nGroup: Screen showing list of the upgrades."
 	},
 	"steam_sctrl_action_simple_lb": {
 		"message": "왼쪽 숄더 버튼",
@@ -583,13 +583,13 @@
 		"message": "오른쪽 숄더 버튼",
 		"description": "Id: sctrl_action_simple_rb\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_simple_menu1": {
-		"message": "메뉴 1 버튼",
-		"description": "Id: sctrl_action_simple_menu1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"new_upgrades_notice": {
 		"message": "새 업그레이드가 존재합니다!",
 		"description": "Id: new_upgrades_notice\nShown as icon in corner of screen when new upgrades are available.\nGroup: Screen showing list of the upgrades."
+	},
+	"steam_sctrl_action_simple_menu1": {
+		"message": "메뉴 1 버튼",
+		"description": "Id: sctrl_action_simple_menu1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_menu2": {
 		"message": "메뉴 2 버튼",
@@ -607,13 +607,13 @@
 		"message": "공유 버튼",
 		"description": "Id: sctrl_action_simple_share\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"truck_service_t": {
-		"message": "서비스",
-		"description": "Id: truck_service_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Truck service screen.\nAllows to repair damaged components of the truck."
-	},
 	"steam_sctrl_action_simple_x": {
 		"message": "왼쪽 스틱 X",
 		"description": "Id: sctrl_action_simple_x\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"truck_service_t": {
+		"message": "서비스",
+		"description": "Id: truck_service_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Truck service screen.\nAllows to repair damaged components of the truck."
 	},
 	"steam_sctrl_action_simple_y": {
 		"message": "왼쪽 스틱 Y",
@@ -631,13 +631,13 @@
 		"message": "차량을 정비 또는 수리합니다. 훌륭한 운전자는 자신의 차량을 항상 최상의 상태로 유지합니다.",
 		"description": "Id: vehicle_service_about\nHelp message associated with service icon.\nGroup: Truck service screen.\nAllows to repair damaged components of the truck."
 	},
-	"steam_sctrl_action_simple_rx": {
-		"message": "오른쪽 스틱 X",
-		"description": "Id: sctrl_action_simple_rx\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"damage_t": {
 		"message": "대미지 리포트",
 		"description": "Id: damage_t\nHeader of section displaying status of individual components of the vehicle (engine, transmission, ....). Please keep in upper case where possible. Please keep in upper case where possible.\nGroup: Truck service screen.\nAllows to repair damaged components of the truck."
+	},
+	"steam_sctrl_action_simple_rx": {
+		"message": "오른쪽 스틱 X",
+		"description": "Id: sctrl_action_simple_rx\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_ry": {
 		"message": "오른쪽 스틱 Y",
@@ -671,13 +671,13 @@
 		"message": "축 1 Y",
 		"description": "Id: sctrl_action_simple_v1y\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_simple_v1": {
-		"message": "축 1",
-		"description": "Id: sctrl_action_simple_v1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"repair": {
 		"message": "확인",
 		"description": "Id: repair\nButton which confirms selected actions.\nGroup: Truck service screen.\nAllows to repair damaged components of the truck."
+	},
+	"steam_sctrl_action_simple_v1": {
+		"message": "축 1",
+		"description": "Id: sctrl_action_simple_v1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_v2x": {
 		"message": "축 2 X",
@@ -687,21 +687,21 @@
 		"message": "차량 대미지",
 		"description": "Id: vehicle_damage\nPrice for the vehicle damage\nGroup: Truck service screen.\nAllows to repair damaged components of the truck."
 	},
-	"vehicle_config_t": {
-		"message": "차량 구성",
-		"description": "Id: vehicle_config_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
-	},
 	"steam_sctrl_action_simple_v2y": {
 		"message": "축 2 Y",
 		"description": "Id: sctrl_action_simple_v2y\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"vehicle_config": {
+	"vehicle_config_t": {
 		"message": "차량 구성",
-		"description": "Id: vehicle_config\nIcon allowing player to upgrade the vehicle.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+		"description": "Id: vehicle_config_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_sctrl_action_simple_v2": {
 		"message": "축 2",
 		"description": "Id: sctrl_action_simple_v2\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"vehicle_config": {
+		"message": "차량 구성",
+		"description": "Id: vehicle_config\nIcon allowing player to upgrade the vehicle.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_sctrl_action_simple_v3x": {
 		"message": "축 3 X",
@@ -711,29 +711,29 @@
 		"message": "아시다시피, 당신은 차량을 튜닝 및 페인트를 칠하여 좀 더 만족할 수 있을겁니다.",
 		"description": "Id: vehicle_config_about\nHelp message associated with upgrade icon.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"price": {
-		"message": "가격",
-		"description": "Id: price\nLabel of line with combined price of all new parts in basket.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
-	},
 	"steam_sctrl_action_simple_v3y": {
 		"message": "축 3 Y",
 		"description": "Id: sctrl_action_simple_v3y\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"steam_sctrl_action_simple_v3": {
-		"message": "축 3",
-		"description": "Id: sctrl_action_simple_v3\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	"price": {
+		"message": "가격",
+		"description": "Id: price\nLabel of line with combined price of all new parts in basket.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"refund": {
 		"message": "환불",
 		"description": "Id: refund\nLabel of line with combine price of all parts sold as part of the upgrade.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"steam_sctrl_action_simple_v4x": {
-		"message": "축 4 X",
-		"description": "Id: sctrl_action_simple_v4x\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	"steam_sctrl_action_simple_v3": {
+		"message": "축 3",
+		"description": "Id: sctrl_action_simple_v3\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"select_cat": {
 		"message": "상단 메뉴에서 업그레이드 범주를 선택하십시오.",
 		"description": "Id: select_cat\nText shown if user did not select any component category.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	},
+	"steam_sctrl_action_simple_v4x": {
+		"message": "축 4 X",
+		"description": "Id: sctrl_action_simple_v4x\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_v4y": {
 		"message": "축 4 Y",
@@ -751,13 +751,13 @@
 		"message": "원래 가격:",
 		"description": "Id: tc_orig_price\nFollowed by the price of the original configuration of the new truck.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"steam_sctrl_action_simple_lt": {
-		"message": "왼쪽 트리거",
-		"description": "Id: sctrl_action_simple_lt\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"tc_extra_price": {
 		"message": "추가 가격:",
 		"description": "Id: tc_extra_price\nFollowed by difference between the new price with all the modifications and the price of the original configuration.\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	},
+	"steam_sctrl_action_simple_lt": {
+		"message": "왼쪽 트리거",
+		"description": "Id: sctrl_action_simple_lt\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"tc_new_total": {
 		"message": "새로운 합계:",
@@ -775,13 +775,13 @@
 		"message": "트리거 1",
 		"description": "Id: sctrl_action_simple_a1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
-	"refund_t": {
-		"message": "환불",
-		"description": "Id: refund_t\nTitle of dialog box with missing parts refundation\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
-	},
 	"steam_sctrl_action_simple_a2": {
 		"message": "트리거 2",
 		"description": "Id: sctrl_action_simple_a2\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"refund_t": {
+		"message": "환불",
+		"description": "Id: refund_t\nTitle of dialog box with missing parts refundation\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_sctrl_action_simple_a3": {
 		"message": "트리거 3",
@@ -791,21 +791,21 @@
 		"message": "누락된 MOD가 감지되었습니다. 영향을 받는 차량 부품을 환불받을 수 있습니다.<br offset=35>'주문 확인'을 클릭하면 환불받을 수 있습니다.<br><color value=@@clr_sel@@>또는<color value=@@clr_txt@@><br>누락된 MOD를 나중에 다시 설치하려면 변경하지 말고 종료하십시오.",
 		"description": "Id: refund_spare_parts_msg\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"steam_sctrl_action_simple_a4": {
-		"message": "트리거 4",
-		"description": "Id: sctrl_action_simple_a4\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"part_type_aftermarket": {
 		"message": "애프터마켓 부품",
 		"description": "Id: part_type_aftermarket\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"steam_sctrl_action_simple_b1": {
-		"message": "버튼 1",
-		"description": "Id: sctrl_action_simple_b1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	"steam_sctrl_action_simple_a4": {
+		"message": "트리거 4",
+		"description": "Id: sctrl_action_simple_a4\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"part_type_factory": {
 		"message": "공장 부품",
 		"description": "Id: part_type_factory\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	},
+	"steam_sctrl_action_simple_b1": {
+		"message": "버튼 1",
+		"description": "Id: sctrl_action_simple_b1\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_b2": {
 		"message": "버튼 2",
@@ -815,13 +815,13 @@
 		"message": "라이센스 부품",
 		"description": "Id: part_type_licensed\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"steam_sctrl_action_simple_b3": {
-		"message": "버튼 3",
-		"description": "Id: sctrl_action_simple_b3\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"overlay_reset_cam": {
 		"message": "카메라 재설정",
 		"description": "Id: overlay_reset_cam\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	},
+	"steam_sctrl_action_simple_b3": {
+		"message": "버튼 3",
+		"description": "Id: sctrl_action_simple_b3\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"steam_sctrl_action_simple_b4": {
 		"message": "버튼 4",
@@ -831,13 +831,13 @@
 		"message": "라이트",
 		"description": "Id: overlay_lights\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"overlay_fullscreen_activate": {
-		"message": "전체화면",
-		"description": "Id: overlay_fullscreen_activate\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
-	},
 	"steam_sctrl_action_simple_b5": {
 		"message": "버튼 5",
 		"description": "Id: sctrl_action_simple_b5\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
+	},
+	"overlay_fullscreen_activate": {
+		"message": "전체화면",
+		"description": "Id: overlay_fullscreen_activate\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_sctrl_action_simple_b6": {
 		"message": "버튼 6",
@@ -847,13 +847,13 @@
 		"message": "전체화면 종료",
 		"description": "Id: overlay_fullscreen_deactivate\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"steam_sctrl_action_simple_b7": {
-		"message": "버튼 7",
-		"description": "Id: sctrl_action_simple_b7\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
-	},
 	"overlay_screenshot": {
 		"message": "스크린샷",
 		"description": "Id: overlay_screenshot\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	},
+	"steam_sctrl_action_simple_b7": {
+		"message": "버튼 7",
+		"description": "Id: sctrl_action_simple_b7\nGroup: Individual bindable actions\nGroup: Steam Controller UI localizations in Steam client"
 	},
 	"overlay_att_truck": {
 		"message": "트럭 연결",
@@ -871,21 +871,21 @@
 		"message": "스팀 입력 매핑 모드 선택",
 		"description": "Id: decide_steam_input_mode_t\nTitle of the message box.\nGroup: Steam Input mapping mode introduction message box."
 	},
-	"overlay_att_trailer": {
-		"message": "트레일러 연결",
-		"description": "Id: overlay_att_trailer\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
-	},
 	"steam_decide_steam_input_mode": {
 		"message": "새로운 <color value=@@clr_sel@@>게임 내 매핑 모드<color value=@@clr_txt@@>를 소개합니다, 이 모드는 전체 게임 내 키 바인딩 구성과 더 나은 버튼 힌트를 지원합니다. 이것은 권장되는 모드입니다.<br><br>스팀 클라이언트를 통해 게임패드 레이아웃을 사용자 지정한 경우 <color value=@@clr_sel@@>스팀 클라이언트 매핑 모드<color value=@@clr_txt@@>를 유지하십시오.<br><br>입력 마법사를 사용하여 옵션에서 언제든지 모드를 변경할 수 있습니다.",
 		"description": "Id: decide_steam_input_mode\nText shown in a message box.\nGroup: Steam Input mapping mode introduction message box."
 	},
-	"overlay_det_trailer": {
-		"message": "트레일러 분리",
-		"description": "Id: overlay_det_trailer\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	"overlay_att_trailer": {
+		"message": "트레일러 연결",
+		"description": "Id: overlay_att_trailer\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_decide_steam_input_mode_keep_advanced": {
 		"message": "스팀 클라이언트 모드 계속하기",
 		"description": "Id: decide_steam_input_mode_keep_advanced\nButton keeping the old advanced mode of Steam Input.\nGroup: Steam Input mapping mode introduction message box."
+	},
+	"overlay_det_trailer": {
+		"message": "트레일러 분리",
+		"description": "Id: overlay_det_trailer\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_decide_steam_input_mode_setup_simple": {
 		"message": "입력 마법사 열기",
@@ -895,21 +895,21 @@
 		"message": "Scroll",
 		"description": "Id: overlay_scroll\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"overlay_pick_color_slot": {
-		"message": "색상 전환",
-		"description": "Id: overlay_pick_color_slot\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
-	},
 	"steam_input_mode": {
 		"message": "스팀 입력 매핑 모드",
 		"description": "Id: steam_input_mode\nLabel of the line.\nGroup: Selection of the Steam Input Mapping Mode\nGroup: Options/Control\nScreen used to configure input related to game controllers (axes, force feedback,..)"
 	},
-	"overlay_select_color": {
-		"message": "색상 조정",
-		"description": "Id: overlay_select_color\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	"overlay_pick_color_slot": {
+		"message": "색상 전환",
+		"description": "Id: overlay_pick_color_slot\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"steam_input_mode_simple": {
 		"message": "게임 내 매핑",
 		"description": "Id: steam_input_mode_simple\nDefault simple in-game layout.\nGroup: Selection of the Steam Input Mapping Mode\nGroup: Options/Control\nScreen used to configure input related to game controllers (axes, force feedback,..)"
+	},
+	"overlay_select_color": {
+		"message": "색상 조정",
+		"description": "Id: overlay_select_color\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
 	"tooltip_apply_color_to_compatible": {
 		"message": "호환되는 모든 항목에 적용",
@@ -919,13 +919,13 @@
 		"message": "스팀 클라이언트 매핑",
 		"description": "Id: steam_input_mode_advanced\nAdvanced external layout configured in Steam Client.\nGroup: Selection of the Steam Input Mapping Mode\nGroup: Options/Control\nScreen used to configure input related to game controllers (axes, force feedback,..)"
 	},
-	"steam_input_mode_op_tooltip": {
-		"message": "@@controller_ps5@@, @@controller_xbox_one@@ 또는 @@controller_steam_deck@@와(과) 같은 게임패드에 대한 모드를 선택하여 스팀 입력 인터페이스를 선택합니다:<br>- \"스팀 클라이언트 매핑\" - 스팀 클라이언트를 통해 구성된 독립형 레이아웃을 사용합니다. 게임 내 버튼 힌트에 대한 지원이 제한적이며 게임 내 바인딩 구성이 없습니다.<br>_ \"게임 내 매핑\" - 범용 단순 레이아웃을 사용합니다. 전체 게임 내 키 바인딩 구성과 더 나은 버튼 힌트를 지원합니다. 이 모드로 전환할 때 입력 마법사를 실행하는 것이 좋습니다. 이것이 권장되는 모드입니다.",
-		"description": "Id: steam_input_mode_op_tooltip\nGroup: Tooltips.\nGroup: Options/Control\nScreen used to configure input related to game controllers (axes, force feedback,..)"
-	},
 	"tc_confirm_order": {
 		"message": "현재 설정을 그대로 진행하시겠습니까?<br>총 가격은 <color value=@@clr_sel@@>$CART_PRICE$<color value=@@clr_txt@@>입니다.",
 		"description": "Id: tc_confirm_order\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
+	},
+	"steam_input_mode_op_tooltip": {
+		"message": "@@controller_ps5@@, @@controller_xbox_one@@ 또는 @@controller_steam_deck@@와(과) 같은 게임패드에 대한 모드를 선택하여 스팀 입력 인터페이스를 선택합니다:<br>- \"스팀 클라이언트 매핑\" - 스팀 클라이언트를 통해 구성된 독립형 레이아웃을 사용합니다. 게임 내 버튼 힌트에 대한 지원이 제한적이며 게임 내 바인딩 구성이 없습니다.<br>_ \"게임 내 매핑\" - 범용 단순 레이아웃을 사용합니다. 전체 게임 내 키 바인딩 구성과 더 나은 버튼 힌트를 지원합니다. 이 모드로 전환할 때 입력 마법사를 실행하는 것이 좋습니다. 이것이 권장되는 모드입니다.",
+		"description": "Id: steam_input_mode_op_tooltip\nGroup: Tooltips.\nGroup: Options/Control\nScreen used to configure input related to game controllers (axes, force feedback,..)"
 	},
 	"steam_controller_steam": {
 		"message": "스팀 컨트롤러",
@@ -935,21 +935,21 @@
 		"message": "현재 설정을 그대로 진행하시겠습니까?",
 		"description": "Id: td_confirm\nGroup: Truck upgrade/configuration screen.\nAllows to add or remove various accessories."
 	},
-	"truck_diag_t": {
-		"message": "차량 진단",
-		"description": "Id: truck_diag_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
-	},
 	"steam_controller_steam_deck": {
 		"message": "스팀덱",
 		"description": "Id: controller_steam_deck\nGroup: Supported controller names."
 	},
-	"steam_controller_steam_fusion": {
-		"message": "스팀 입력 컨트롤러",
-		"description": "Id: controller_steam_fusion\nGroup: Supported controller names."
+	"truck_diag_t": {
+		"message": "차량 진단",
+		"description": "Id: truck_diag_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"truck_diag": {
 		"message": "차량 진단",
 		"description": "Id: truck_diag\nIcon allowing player to show damage on the truck.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
+	},
+	"steam_controller_steam_fusion": {
+		"message": "스팀 입력 컨트롤러",
+		"description": "Id: controller_steam_fusion\nGroup: Supported controller names."
 	},
 	"steam_cloud_synchronization": {
 		"message": "스팀 클라우드 동기화:",
@@ -959,13 +959,13 @@
 		"message": "차량 및 현재 상태에 대한 정보를 볼 수 있습니다.",
 		"description": "Id: vehicle_diag_about\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
-	"steam_new_version_available_steam": {
-		"message": "이전 버전의 게임을 사용하고 있습니다.<br>자동 업데이트를 끄지 않으셨다면 스팀이 자동으로 게임을 업데이트합니다.",
-		"description": "Id: new_version_available_steam\nGroup: News."
-	},
 	"truck_diag_warning": {
 		"message": "차량 상태가 좋지 않습니다. 가능한 빨리 서비스를 받으십시오.",
 		"description": "Id: truck_diag_warning\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
+	},
+	"steam_new_version_available_steam": {
+		"message": "이전 버전의 게임을 사용하고 있습니다.<br>자동 업데이트를 끄지 않으셨다면 스팀이 자동으로 게임을 업데이트합니다.",
+		"description": "Id: new_version_available_steam\nGroup: News."
 	},
 	"steam_demo": {
 		"message": "Euro Truck Simulator 2 무료 평가판이 마음에 드셨다면 <LINK URL=@@steam_buy_url@@ COLOR=@@clr_link@@>스팀</LINK>에서 정식 버전을 구입해 주시기 바랍니다!",
@@ -975,13 +975,13 @@
 		"message": "가까운 서비스 센터에서 차량을 수리할 수 있습니다.",
 		"description": "Id: truck_diag_warning_minor_dmg\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
-	"steam_sys_no_steam": {
-		"message": "Euro Truck Simulator 2가 스팀 클라이언트에 접근할 수 없습니다. 문제 해결을 위한 제안입니다:\n\n1. 스팀 클라이언트가 실행 중인지 확인하십시오.\n2. 스팀 클라이언트의 버전을 업데이트했는지 확인하십시오.\n3. 자동 업데이트가 활성화되어 있고 게임이 최신 버전으로 업데이트되어 있는지 확인합니다.",
-		"description": "Id: sys_no_steam\nError message shown when the game version distributed over Steam can not communicate with the Steam client.\nGroup: Networking errors"
-	},
 	"truck_diag_tooltip_integrity_wear": {
 		"message": "유지 보수:",
 		"description": "Id: truck_diag_tooltip_integrity_wear\nLabel of integrity wear in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
+	},
+	"steam_sys_no_steam": {
+		"message": "Euro Truck Simulator 2가 스팀 클라이언트에 접근할 수 없습니다. 문제 해결을 위한 제안입니다:\n\n1. 스팀 클라이언트가 실행 중인지 확인하십시오.\n2. 스팀 클라이언트의 버전을 업데이트했는지 확인하십시오.\n3. 자동 업데이트가 활성화되어 있고 게임이 최신 버전으로 업데이트되어 있는지 확인합니다.",
+		"description": "Id: sys_no_steam\nError message shown when the game version distributed over Steam can not communicate with the Steam client.\nGroup: Networking errors"
 	},
 	"steam_incompatible_dlc_steam": {
 		"message": "현재 설치된 DLC (다운로드 가능한 콘텐츠) 중 일부는 현재 게임 버전과 호환되지 않으므로 사용할 수 없습니다. 스팀 게임 캐시의 무결성을 확인하십시오.<br><br>호환되지 않는 콘텐츠는 다음과 같습니다:",
@@ -991,21 +991,21 @@
 		"message": "차량 전체에 걸친 체계적 노화와 지속적인 마모 증가를 나타냅니다. 전체 복구로 수정되었습니다.",
 		"description": "Id: truck_diag_tooltip_integrity_wear_note\nExplanation of integrity wear in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
-	"truck_diag_tooltip_wear_unfixable": {
-		"message": "평균 마모:",
-		"description": "Id: truck_diag_tooltip_wear_unfixable\nLabel of unfixable wear in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
-	},
 	"steam_profile_already_exists": {
 		"message": "동일한 이름의 스팀 프로필이 이미 있으므로 스팀 프로필을 만들 수 없습니다.",
 		"description": "Id: steam_profile_already_exists\nCreate profile screen, cannot create steam profile because of name conflict.\nGroup: Steam cloud."
 	},
-	"truck_diag_tooltip_wear_unfixable_note": {
-		"message": "부품 교체를 통해 수리.",
-		"description": "Id: truck_diag_tooltip_wear_unfixable_note\nExplanation of unfixable wear in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
+	"truck_diag_tooltip_wear_unfixable": {
+		"message": "평균 마모:",
+		"description": "Id: truck_diag_tooltip_wear_unfixable\nLabel of unfixable wear in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"steam_migration_target_profile_already_exists": {
 		"message": "프로필을 이전할 수 없습니다. 이미 다른 프로필에 동일한 이름이 존재합니다.",
 		"description": "Id: migration_target_profile_already_exists\nEdit screen, cannot migrate profile from/to steam because of name conflict.\nGroup: Steam cloud."
+	},
+	"truck_diag_tooltip_wear_unfixable_note": {
+		"message": "부품 교체를 통해 수리.",
+		"description": "Id: truck_diag_tooltip_wear_unfixable_note\nExplanation of unfixable wear in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"truck_diag_tooltip_wear": {
 		"message": "평균 대미지:",
@@ -1015,45 +1015,45 @@
 		"message": "프로필 이전에 실패하였습니다",
 		"description": "Id: steam_profile_migration_error\nEdit screen, cannot migrate profile because of some internal error.\nGroup: Steam cloud."
 	},
-	"truck_diag_tooltip_wear_note": {
-		"message": "수리 또는 부품 교체를 통해 수리.",
-		"description": "Id: truck_diag_tooltip_wear_note\nExplanation of damage in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
-	},
 	"steam_cloud_settings_label": {
 		"message": "스팀 클라우드 동기화",
 		"description": "Id: steam_cloud_settings_label\nEdit or create screen checkbox.\nGroup: Steam cloud."
 	},
-	"steam_load_msg_out_of_steam_intro_has_space": {
-		"message": "스팀 클라우드는 저장하기 위한 공간이 충분히 있습니다.",
-		"description": "Id: load_msg_out_of_steam_intro_has_space\nLoad screen with out of steam warning when player removed enough save.\nGroup: Steam cloud."
+	"truck_diag_tooltip_wear_note": {
+		"message": "수리 또는 부품 교체를 통해 수리.",
+		"description": "Id: truck_diag_tooltip_wear_note\nExplanation of damage in tooltip.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"truck_diag_recommend_repairs": {
 		"message": "수리 제안",
 		"description": "Id: truck_diag_recommend_repairs\nLabel of button that offers actions (no action, repair or replace) recommended by service.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
-	"truck_diag_request_restoration": {
-		"message": "전체 복원 요청",
-		"description": "Id: truck_diag_request_restoration\nLabel of button that performs vehicle total restoration.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
+	"steam_load_msg_out_of_steam_intro_has_space": {
+		"message": "스팀 클라우드는 저장하기 위한 공간이 충분히 있습니다.",
+		"description": "Id: load_msg_out_of_steam_intro_has_space\nLoad screen with out of steam warning when player removed enough save.\nGroup: Steam cloud."
 	},
 	"steam_load_msg_out_of_steam_intro_no_space": {
 		"message": "<color value=@@clr_red@@>스팀 클라우드의 용량이 부족합니다!<color value=@@clr_txt@@><br><br>계속하려면 일부 세이브 파일을 삭제하십시오. 다음은 플레이어를 돕기 위한 정보입니다:",
 		"description": "Id: load_msg_out_of_steam_intro_no_space\nLoad scrren with out of steam warning when player does not yet removed enough save.\nGroup: Steam cloud."
 	},
-	"steam_load_msg_out_of_steam_to_free_bytes": {
-		"message": "공간 초과: <color value=@@clr_red@@>$BYTES$ MB<color value=@@clr_txt@@>",
-		"description": "Id: load_msg_out_of_steam_to_free_bytes\nNumber of Megabytes player has to remove.\nGroup: Steam cloud."
+	"truck_diag_request_restoration": {
+		"message": "전체 복원 요청",
+		"description": "Id: truck_diag_request_restoration\nLabel of button that performs vehicle total restoration.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"wear_unfixable": {
 		"message": "마모",
 		"description": "Id: wear_unfixable\nAccesory unfixable wear column table header.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
-	"wear": {
-		"message": "대미지",
-		"description": "Id: wear\nAccesory damage column table header.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
+	"steam_load_msg_out_of_steam_to_free_bytes": {
+		"message": "공간 초과: <color value=@@clr_red@@>$BYTES$ MB<color value=@@clr_txt@@>",
+		"description": "Id: load_msg_out_of_steam_to_free_bytes\nNumber of Megabytes player has to remove.\nGroup: Steam cloud."
 	},
 	"steam_load_msg_out_of_steam_to_free_files": {
 		"message": "초과된 파일: <color value=@@clr_red@@>$FILES$<color value=@@clr_txt@@>",
 		"description": "Id: load_msg_out_of_steam_to_free_files\nNumber of files player has to remove.\nGroup: Steam cloud."
+	},
+	"wear": {
+		"message": "대미지",
+		"description": "Id: wear\nAccesory damage column table header.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"steam_load_msg_out_of_steam_used_bytes": {
 		"message": "스팀 클라우드 공간 사용: <color value=@@clr_sel@@>$BYTES$ MB<color value=@@clr_txt@@>",
@@ -1063,13 +1063,13 @@
 		"message": "행동",
 		"description": "Id: truck_diag_action\nAccesory action column table header.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
-	"truck_diag_cost": {
-		"message": "비용",
-		"description": "Id: truck_diag_cost\nAccesory action cost column table header.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
-	},
 	"steam_load_msg_out_of_steam_used_files": {
 		"message": "스팀 클라우드의 파일: <color value=@@clr_sel@@>$FILES$<color value=@@clr_txt@@>",
 		"description": "Id: load_msg_out_of_steam_used_files\nNumber of files player has in the cloud.\nGroup: Steam cloud."
+	},
+	"truck_diag_cost": {
+		"message": "비용",
+		"description": "Id: truck_diag_cost\nAccesory action cost column table header.\nGroup: Truck diagnostics screen.\nShows damage of individual components of the truck while on the road."
 	},
 	"truck_repair_quick": {
 		"message": "수리 비용은 당신의 고용주가 부담할 것입니다.",
@@ -1087,21 +1087,21 @@
 		"message": "소지금:",
 		"description": "Id: your_money\nFollowed by balance on players bank account."
 	},
-	"steam_profile_migration_to_local_warning": {
-		"message": "프로필을 로컬 프로필 형태로 전환하면 해당 프로필은 접속한 스팀 계정과 관계없이 이 컴퓨터에서만 사용할 수 있습니다.",
-		"description": "Id: steam_profile_migration_to_local_warning\nPopup warning when player unchecks the steam cloud checkbox in the profile edit screen.\nGroup: Steam cloud."
-	},
 	"coinsurance": {
 		"message": "공동보험:",
 		"description": "Id: coinsurance\nFollowed by to limits of current insurance."
 	},
-	"steam_migration_failed": {
-		"message": "프로필 마이그레이션에 실패했습니다. 데이터가 전송되지 않았으며, 시스템은 원본 프로필을 그대로 유지했습니다. 다시 시도해 주십시오.",
-		"description": "Id: migration_failed\nshown during profile type switching (e.g., Steam ↔ non-Steam) if moving save files fails\nGroup: Steam cloud."
+	"steam_profile_migration_to_local_warning": {
+		"message": "프로필을 로컬 프로필 형태로 전환하면 해당 프로필은 접속한 스팀 계정과 관계없이 이 컴퓨터에서만 사용할 수 있습니다.",
+		"description": "Id: steam_profile_migration_to_local_warning\nPopup warning when player unchecks the steam cloud checkbox in the profile edit screen.\nGroup: Steam cloud."
 	},
 	"total": {
 		"message": "총 결제 금액:",
 		"description": "Id: total\nFollowed by to total price for the currently selected upgrades or repairs."
+	},
+	"steam_migration_failed": {
+		"message": "프로필 마이그레이션에 실패했습니다. 데이터가 전송되지 않았으며, 시스템은 원본 프로필을 그대로 유지했습니다. 다시 시도해 주십시오.",
+		"description": "Id: migration_failed\nshown during profile type switching (e.g., Steam ↔ non-Steam) if moving save files fails\nGroup: Steam cloud."
 	},
 	"basket": {
 		"message": "주문 보기",
@@ -4883,6 +4883,26 @@
 		"message": "컨트롤러 커서",
 		"description": "Id: alternate_mouse_cursor_controller\nTitle of the 'Controller cursor' settings section. Please keep in upper case where possible.\nGroup: Options/Accessibility\nScreen used to configure interface related options."
 	},
+	"short_press_duration": {
+		"message": "보유 기간",
+		"description": "Id: short_press_duration\nChange threshold when holding a button goes from short press to long press.\nGroup: Options/Accessibility\nScreen used to configure interface related options."
+	},
+	"short_press_duration_op_tooltip": {
+		"message": "버튼을 길게 누르기 위해 유지해야 하는 최소 시간.",
+		"description": "Id: short_press_duration_op_tooltip\nGroup: Options/Accessibility\nScreen used to configure interface related options."
+	},
+	"short_press_duration_short": {
+		"message": "숏",
+		"description": "Id: short_press_duration_short\nShort/long press small threshold.\nGroup: Options/Accessibility\nScreen used to configure interface related options."
+	},
+	"short_press_duration_normal": {
+		"message": "일반",
+		"description": "Id: short_press_duration_normal\nShort/long press normal threshold.\nGroup: Options/Accessibility\nScreen used to configure interface related options."
+	},
+	"short_press_duration_long": {
+		"message": "롱",
+		"description": "Id: short_press_duration_long\nShort/long press long threshold.\nGroup: Options/Accessibility\nScreen used to configure interface related options."
+	},
 	"ui_controller_selection": {
 		"message": "컨트롤러 커서 초기화",
 		"description": "Id: ui_controller_selection\nLabel of line containing the button which resets current selection of controllers for mouse emulation.\nGroup: Cursor settings\nGroup: Options/Accessibility\nScreen used to configure interface related options."
@@ -5526,6 +5546,14 @@
 	"o_im_cam_zoom": {
 		"message": "인테리어 카메라 줌",
 		"description": "Id: o_im_cam_zoom\nWhen hold zoom interior camera in current direction.\nGroup: Names of various functionalities.\nGroup: Options/Keyboard\nScreen used to configure keyboard related options."
+	},
+	"o_im_cam_zoom_in": {
+		"message": "카메라 줌 인",
+		"description": "Id: o_im_cam_zoom_in\nChange camera zoom level (to closer).\nGroup: Names of various functionalities.\nGroup: Options/Keyboard\nScreen used to configure keyboard related options."
+	},
+	"o_im_cam_zoom_out": {
+		"message": "카메라 줌 아웃",
+		"description": "Id: o_im_cam_zoom_out\nChange camera zoom level (to further).\nGroup: Names of various functionalities.\nGroup: Options/Keyboard\nScreen used to configure keyboard related options."
 	},
 	"o_im_look_steer_mode": {
 		"message": "스티어링을 기반으로 카메라 회전",
@@ -10108,7 +10136,7 @@
 		"description": "Id: cn_computers\nGroup: Names of individual cargos."
 	},
 	"cn_concr_beams": {
-		"message": "콘크리트 보",
+		"message": "콘크리트 빔",
 		"description": "Id: cn_concr_beams\nGroup: Names of individual cargos."
 	},
 	"cn_concr_centering": {
@@ -19043,6 +19071,10 @@
 		"message": "현재 트레일러가 가득 찼습니다. <br>빈 트레일러를 로더 아래로 이동해 주세요. <br $OFFSET$>트레일러 적재를 건너뛰려면 다음을 누르싶시오:<br>",
 		"description": "Id: dynamic_cargo_load_next_trailer\nGroup: Trailer ownership"
 	},
+	"dynamic_cargo_load_next_compartment": {
+		"message": "현재 적재함이 가득 찼습니다. 빈 적재함을 적재기 아래로 이동해 주십시오. <br $OFFSET$>트레일러 적재를 건너뛰려면 다음을 누르십시오:<br>",
+		"description": "Id: dynamic_cargo_load_next_compartment\nGroup: Trailer ownership"
+	},
 	"dynamic_cargo_job_unload_title": {
 		"message": "트레일러 화물 하역",
 		"description": "Id: dynamic_cargo_job_unload_title\nGroup: Trailer ownership"
@@ -19052,8 +19084,12 @@
 		"description": "Id: dynamic_cargo_unload_progress\nGroup: Trailer ownership"
 	},
 	"dynamic_cargo_unload_next_trailer": {
-		"message": "현재 트레일러가 비어 있습니다. <br>비어 있지 않은 트레일러를 로더 아래로 이동해 주세요. <br $OFFSET$>트레일러 하역을 건너뛰려면 다음을 누르십시오:<br>",
+		"message": "현재 트레일러가 비어 있습니다. 비어 있지 않은 트레일러를 하역 지점으로 옮겨 주십시오. <br $OFFSET$>트레일러 하역을 건너뛰려면 다음을 누르십시오:<br>",
 		"description": "Id: dynamic_cargo_unload_next_trailer\nGroup: Trailer ownership"
+	},
+	"dynamic_cargo_unload_next_compartment": {
+		"message": "현재 적재함이 비어 있습니다. 비어 있지 않은 적재함을 하역 지점으로 옮겨 주십시오. <br $OFFSET$>트레일러 하역을 건너뛰려면 다음을 누르십시오:<br>",
+		"description": "Id: dynamic_cargo_unload_next_compartment\nGroup: Trailer ownership"
 	},
 	"dynamic_cargo_job_button_hint": {
 		"message": "(다이나믹)",
@@ -19787,6 +19823,10 @@
 		"message": "액체 상태로 운반되는 가연성 가스",
 		"description": "Id: body_cargo_types_gastank\nGroup: Trailer body types usage in tooltips"
 	},
+	"body_cargo_types_inloader": {
+		"message": "건설용 패널 및 높이가 높은 화물",
+		"description": "Id: body_cargo_types_inloader\nGroup: Trailer body types usage in tooltips"
+	},
 	"body_cargo_types_insulated": {
 		"message": "냉장식품",
 		"description": "Id: body_cargo_types_insulated\nGroup: Trailer body types usage in tooltips"
@@ -19796,7 +19836,7 @@
 		"description": "Id: body_cargo_types_livestock\nGroup: Trailer body types usage in tooltips"
 	},
 	"body_cargo_types_log": {
-		"message": "통나무, 보 또는 튜브",
+		"message": "통나무, 빔 또는 튜브",
 		"description": "Id: body_cargo_types_log\nGroup: Trailer body types usage in tooltips"
 	},
 	"body_cargo_types_lowbed": {
@@ -23295,20 +23335,16 @@
 		"message": "바인딩",
 		"description": "Id: controller_binding_label\nController Bindings options screen column header for the currently bound button.\nGroup: Controller overview and Compatible controllers Options screens."
 	},
-	"hint_controller_changed_gamepad": {
-		"message": "컨트롤러 연결",
-		"description": "Id: hint_controller_changed_gamepad\nHint when game controls was switched to a controller.\nGroup: Controller changed, connected and disconnected popups."
-	},
-	"hint_controller_changed_wheel": {
-		"message": "스티어링 휠 연결",
-		"description": "Id: hint_controller_changed_wheel\nHint when game controls was switched to a steering wheel.\nGroup: Controller changed, connected and disconnected popups."
+	"hint_controller_changed": {
+		"message": "$CONTROLLER$ 연결됨",
+		"description": "Id: hint_controller_changed\nHint when game controls was switched to a different controller.\nGroup: Controller changed, connected and disconnected popups."
 	},
 	"controller_disconnected_message": {
-		"message": "컨트롤러 연결이 끊겼습니다!<br>계속하려면 컨트롤러를 다시 연결해 주십시오.",
+		"message": "$CONTROLLER$ 연결이 끊겼습니다!<br>계속하려면 컨트롤러를 다시 연결해 주세요.",
 		"description": "Id: controller_disconnected_message\nPopup message when a controller was disconnected.\nGroup: Controller changed, connected and disconnected popups."
 	},
 	"controller_connected_message": {
-		"message": "컨트롤러가 연결되었습니다.",
+		"message": "$CONTROLLER$ 연결됨.",
 		"description": "Id: controller_connected_message\nPopup message when a controller was connected.\nGroup: Controller changed, connected and disconnected popups."
 	},
 	"launchpad_whats_new": {
@@ -23983,9 +24019,17 @@
 		"message": "제시간 도착",
 		"description": "Id: bus_satisfaction_on_time\nGroup: Bus job stop cutscene screen."
 	},
+	"bus_satisfaction_new_passengers_on_time": {
+		"message": "정시 출발",
+		"description": "Id: bus_satisfaction_new_passengers_on_time\nGroup: Bus job stop cutscene screen."
+	},
 	"bus_satisfaction_late": {
 		"message": "늦게 도착함",
 		"description": "Id: bus_satisfaction_late\nGroup: Bus job stop cutscene screen."
+	},
+	"bus_satisfaction_new_passengers_late": {
+		"message": "늦은 출발",
+		"description": "Id: bus_satisfaction_new_passengers_late\nGroup: Bus job stop cutscene screen."
 	},
 	"bus_satisfaction_leaving_passengers": {
 		"message": "하차",
@@ -24032,7 +24076,7 @@
 		"description": "Id: bus_job_final_stop_t\nTitle of the screen. Please keep in upper case where possible.\nGroup: Bus job final stop screen."
 	},
 	"bus_job_final_satisfaction": {
-		"message": "최종적인 만족",
+		"message": "최종 만족",
 		"description": "Id: bus_job_final_satisfaction\nGroup: Bus job final stop screen."
 	},
 	"bus_job_done_desc": {
@@ -24771,6 +24815,18 @@
 		"message": "장거리 노선용으로 제작된 대용량 2층 버스로, 부드러운 승차감과 정숙한 실내로 호평받고 있습니다.",
 		"description": "Id: description_volvo_9700_2023\nGroup: Garage bus descriptions"
 	},
+	"vehicle_trailer_limit": {
+		"message": "구매를 완료할 수 없습니다.<br><br>보유 가능한 최대 트레일러 수량($LIMIT$)에 도달했습니다. 새로운 차량을 추가할 공간을 확보하려면 기존 차량을 일부 판매하세요.",
+		"description": "Id: vehicle_trailer_limit\nConsoles only limit\nGroup: Vehicle limits - consoles only."
+	},
+	"vehicle_car_limit": {
+		"message": "구매를 완료할 수 없습니다.<br><br>보유 가능한 최대 차량 수량($LIMIT$)에 도달했습니다. 새로운 차량을 추가할 공간을 확보하려면 기존 차량을 일부 판매하세요.",
+		"description": "Id: vehicle_car_limit\nConsoles only limit\nGroup: Vehicle limits - consoles only."
+	},
+	"vehicle_bus_limit": {
+		"message": "구매를 완료할 수 없습니다.<br><br>보유 가능한 최대 코치 수량($LIMIT$)에 도달했습니다. 새로운 차량을 추가할 공간을 확보하려면 기존 차량을 일부 판매하세요.",
+		"description": "Id: vehicle_bus_limit\nConsoles only limit\nGroup: Vehicle limits - consoles only."
+	},
 	"mailtext.test1.from": {
 		"message": "시스템",
 		"description": "Id: mailtext.test1.from\nMessage sender\nGroup: Mails delivered to the player."
@@ -25364,8 +25420,8 @@
 		"description": "Id: ibe_cut_barcelona\nGroup: Names of viewpoint cutscenes"
 	},
 	"ibe_cut_ejido": {
-		"message": "엘에히도의 온실",
-		"description": "Id: ibe_cut_ejido\nBR keeps \"El Ejido\" together on one line, use properly for your language\nGroup: Names of viewpoint cutscenes"
+		"message": "엘 에히도의 온실",
+		"description": "Id: ibe_cut_ejido\nGroup: Names of viewpoint cutscenes"
 	},
 	"ibe_cut_gemasolar": {
 		"message": "안달루시아의 타워형 태양열 발전소",
@@ -27172,7 +27228,7 @@
 		"description": "Id: adj_tut_open_adj_intro\nGroup: Book 1 Scenario 1_01"
 	},
 	"adj_tut_set_seat_and_back_adj": {
-		"message": "@@adj_tut_set_seat_and_back_adj_img@@<br>좌석을 조정하여 주변 환경과 미러를 선명하게 볼 수 있고 모든 제어 장치에 손이 닿을 수 있도록 하세요.<br><br>스티어링 휠을 조정하여 편안한 위치에 두고 계기판을 가리지 않도록 하세요.<br><br><font face=/font/big_bold.font>조정이 만족스럽다면 @@imv_nrm_back@@을(를) 눌러 구성 메뉴로 돌아가십시오. </font>",
+		"message": "@@adj_tut_set_seat_and_back_adj_img@@<br>좌석을 조정하여 주변과 미러를 선명하게 볼 수 있고 모든 제어 장치에 손이 닿을 수 있도록 하세요.<br><br>스티어링 휠을 조정하여 편안한 위치에 두고 계기판을 가리지 않도록 하세요.<br><br><font face=/font/big_bold.font>조정이 만족스럽다면 @@imv_nrm_back@@을(를) 눌러 구성 메뉴로 돌아가십시오. </font>",
 		"description": "Id: adj_tut_set_seat_and_back_adj\nGroup: Book 1 Scenario 1_01"
 	},
 	"adj_tut_open_mirrors_intro": {
@@ -27276,11 +27332,11 @@
 		"description": "Id: aca_msg_book1_1_02_seat\nGroup: Book 1 Scenario 1_02"
 	},
 	"aca_msg_book1_1_02_look_back": {
-		"message": "후진할 때 미러가 항상 깨끗한 시야를 제공하지는 않습니다. 더 나은 시야를 확보하기 위해 뒤의 창밖을 내다볼 필요가 있을 수 있습니다.<br><br><font face=/font/big_bold.font>카메라를 운전석 쪽으로 완전히 돌려 트레일러 뒤쪽을 향해 창밖을 보세요.</font>@@aca_goal_tip@@ 차량 안에 있어야 합니다.",
+		"message": "후진할 때 사이드미러만으로는 시야가 충분히 확보되지 않을 수 있습니다. 더 정확한 상황 파악을 위해 창밖으로 직접 뒤쪽을 확인해야 할 수도 있습니다.<br><br><font face=/font/big_bold.font>$LOOK_LEFT$ 키를 사용하여 카메라를 운전석 쪽으로 완전히 돌리면, 창밖을 통해 트레일러 뒤쪽을 살펴볼 수 있습니다.</font>@@aca_goal_tip@@ 차량 내부에 탑승한 상태여야 합니다.",
 		"description": "Id: aca_msg_book1_1_02_look_back\nGroup: Book 1 Scenario 1_02"
 	},
 	"aca_msg_book1_1_02_mirrors": {
-		"message": "이 뷰를 사용하여 트레일러로 후진 조작하는 동안 트레일러를 확인합니다. 이 뷰를 활용할 수 있도록 항상 운전석 쪽으로 후진하는 것이 좋습니다. 조수석 쪽으로 후진할 때 뒤에서 무슨 일이 일어나고 있는지 훨씬 더 제한적으로 볼 수 있습니다.<br><br><font face=/font/big_bold.font>조수석 쪽을 바라보십시오. </font>",
+		"message": "트레일러를 연결한 상태에서 후진할 때는 이 시야를 활용하여 트레일러의 상태를 확인하십시오. 이 시야를 확보할 수 있도록 항상 운전석 쪽으로 후진하는 것이 좋습니다. 조수석 쪽으로 후진할 경우, 차량 뒤쪽 상황을 확인할 수 있는 시야가 훨씬 제한적입니다.<br><br><font face=/font/big_bold.font>$LOOK_RIGHT$ 키를 사용하여 조수석 쪽을 살펴보십시오.</font>",
 		"description": "Id: aca_msg_book1_1_02_mirrors\nGroup: Book 1 Scenario 1_02"
 	},
 	"aca_msg_book1_1_02_cam_behind": {
@@ -27328,7 +27384,7 @@
 		"description": "Id: aca_goal_book1_1_03_start\nGroup: Book 1 Scenario 1_03"
 	},
 	"aca_goal_book1_1_03_look_mirror": {
-		"message": "주변 환경 확인",
+		"message": "주변 확인",
 		"description": "Id: aca_goal_book1_1_03_look_mirror\nGroup: Book 1 Scenario 1_03"
 	},
 	"aca_goal_book1_1_03_brake": {
@@ -27688,7 +27744,7 @@
 		"description": "Id: aca_msg_book1_1_05_high_beam_on\nGroup: Book 1 Scenario 1_05"
 	},
 	"aca_msg_book1_1_05_high_beam_off": {
-		"message": "@@aca_msg_book1_1_05_high_beam_off_img@@<br>상향 전조등은 조명이 어두울 때 도로를 더 멀리 볼 수 있게 해줍니다.<br><br>하지만 다른 도로 이용자, 특히 반대편에서 오는 차량의 눈부심을 유발할 수 있으므로 사용할 때는 주의하세요. 다른 운전자에게 다가갈 때는 반드시 상향등을 끄십시오.<font face=/font/big_bold.font><br><br>@@imv_nrm_hblight@@를 사용하여 상향 전조등을 끕니다. </font>",
+		"message": "@@aca_msg_book1_1_05_high_beam_off_img@@<br>상향등은 조명이 어두울 때 도로를 더 멀리 볼 수 있게 해줍니다.<br><br>하지만 다른 도로 이용자, 특히 반대편에서 오는 차량의 눈부심을 유발할 수 있으므로 사용할 때는 주의하세요. 다른 운전자에게 다가갈 때는 반드시 상향등을 끄십시오.<font face=/font/big_bold.font><br><br>@@imv_nrm_hblight@@를 사용하여 상향등을 끕니다. </font>",
 		"description": "Id: aca_msg_book1_1_05_high_beam_off\nGroup: Book 1 Scenario 1_05"
 	},
 	"aca_msg_book1_1_05_lblinker_on": {
@@ -28044,7 +28100,7 @@
 		"description": "Id: aca_msg_book1_2_05_cutscene1\nGroup: Book 1 Scenario 2_05"
 	},
 	"aca_msg_book1_2_05_cutscene2": {
-		"message": "연석 쪽으로 후진합니다.<br>후진할 때는 주변 상황을 주의해서 살펴야 하므로 미러를 사용하십시오.",
+		"message": "연석 쪽으로 후진합니다.<br>후진할 때는 주변을 주의해서 살펴야 하므로 미러를 사용하십시오.",
 		"description": "Id: aca_msg_book1_2_05_cutscene2\nGroup: Book 1 Scenario 2_05"
 	},
 	"aca_msg_book1_2_05_cutscene3": {
@@ -28064,7 +28120,7 @@
 		"description": "Id: aca_msg_book1_2_05_backward\nGroup: Book 1 Scenario 2_05"
 	},
 	"aca_msg_book1_2_05_stop": {
-		"message": "주차 공간으로 후진할 때 주변 환경을 계속 주의 깊게 살펴봅니다.<br><br><font face=/font/big_bold.font>지정된 구역에서 정지하세요. </font>",
+		"message": "주차 공간으로 후진할 때 주변을 계속 주의 깊게 살펴봅니다.<br><br><font face=/font/big_bold.font>지정된 구역에서 정지하세요. </font>",
 		"description": "Id: aca_msg_book1_2_05_stop\nGroup: Book 1 Scenario 2_05"
 	},
 	"aca_scenario_book1_2_06_title": {
@@ -28400,7 +28456,7 @@
 		"description": "Id: aca_msg_book1_2_09_cutscene1\nGroup: Book 1 Scenario 2_09"
 	},
 	"aca_msg_book1_2_09_cutscene2": {
-		"message": "주차 공간을 향해 운전합니다.<br>주변 환경에 주의하십시오.",
+		"message": "주차 공간을 향해 운전합니다.<br>주변 상황에 주의하십시오.",
 		"description": "Id: aca_msg_book1_2_09_cutscene2\nGroup: Book 1 Scenario 2_09"
 	},
 	"aca_msg_book1_2_09_cutscene3": {
@@ -31955,6 +32011,10 @@
 		"message": "검정 530",
 		"description": "Id: badge_black_530\nBlack mirror, doorhandle, badge or other accessory\nGroup: Accessory Names"
 	},
+	"badge_carbon_lit": {
+		"message": "카본, 라이트",
+		"description": "Id: badge_carbon_lit\nGroup: Accessory Names"
+	},
 	"badge_chromed": {
 		"message": "크롬",
 		"description": "Id: badge_chromed\nChromed mirror, doorhandle or other accessory\nGroup: Accessory Names"
@@ -32503,6 +32563,14 @@
 		"message": "가스 탱크",
 		"description": "Id: body_gas_tank\nGroup: Accessory Names"
 	},
+	"body_inloader_closed": {
+		"message": "내부적재, 닫힘",
+		"description": "Id: body_inloader_closed\nGroup: Accessory Names"
+	},
+	"body_inloader_open": {
+		"message": "내부적재, 열림",
+		"description": "Id: body_inloader_open\nGroup: Accessory Names"
+	},
 	"body_insulated": {
 		"message": "단열",
 		"description": "Id: body_insulated\nGroup: Accessory Names"
@@ -32935,6 +33003,18 @@
 		"message": "헤비 듀티",
 		"description": "Id: bumper_heavy_duty\nHeavy duty truck accesory\nGroup: Accessory Names"
 	},
+	"bumper_heavy_duty_fully_painted": {
+		"message": "헤비 듀티, 전체 도색",
+		"description": "Id: bumper_heavy_duty_fully_painted\nGroup: Accessory Names"
+	},
+	"bumper_heavy_duty_man": {
+		"message": "헤비 듀티, MAN",
+		"description": "Id: bumper_heavy_duty_man\nGroup: Accessory Names"
+	},
+	"bumper_heavy_duty_painted": {
+		"message": "헤비 듀티, 페인트",
+		"description": "Id: bumper_heavy_duty_painted\nGroup: Accessory Names"
+	},
 	"bumper_high_40mm_painted": {
 		"message": "하이 40mm 페인트",
 		"description": "Id: bumper_high_40mm_painted\n\"Name specification of high bumper\", \"Painted mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
@@ -32985,15 +33065,27 @@
 	},
 	"bumper_low_40mm_painted": {
 		"message": "로우 40mm 페인트",
-		"description": "Id: bumper_low_40mm_painted\n\"Name specification of low bumper\", \"Painted mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+		"description": "Id: bumper_low_40mm_painted\n\"Name specification of low bumper\"\nGroup: Accessory Names"
 	},
 	"bumper_low_40mm_plastic": {
 		"message": "로우 40mm 플라스틱",
-		"description": "Id: bumper_low_40mm_plastic\n\"Name specification of low bumper\", \"Plastic mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+		"description": "Id: bumper_low_40mm_plastic\n\"Name specification of low bumper\"\nGroup: Accessory Names"
 	},
 	"bumper_low_40mm_plastic_gray": {
 		"message": "로우 40mm 플라스틱 그레이",
-		"description": "Id: bumper_low_40mm_plastic_gray\n\"Name specification of low bumper\", \"Plastic mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+		"description": "Id: bumper_low_40mm_plastic_gray\n\"Name specification of low bumper\"\nGroup: Accessory Names"
+	},
+	"bumper_low_50mm_painted": {
+		"message": "로우 50mm 페인트",
+		"description": "Id: bumper_low_50mm_painted\nGroup: Accessory Names"
+	},
+	"bumper_low_50mm_plastic": {
+		"message": "로우 50mm 플라스틱",
+		"description": "Id: bumper_low_50mm_plastic\nGroup: Accessory Names"
+	},
+	"bumper_low_50mm_plastic_gray": {
+		"message": "로우 50mm 플라스틱 그레이",
+		"description": "Id: bumper_low_50mm_plastic_gray\nGroup: Accessory Names"
 	},
 	"bumper_low_led": {
 		"message": "로우 LED",
@@ -33001,15 +33093,15 @@
 	},
 	"bumper_low_painted": {
 		"message": "로우 페인트",
-		"description": "Id: bumper_low_painted\n\"Name specification of low bumper\", \"Painted mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+		"description": "Id: bumper_low_painted\n\"Name specification of low bumper\"\nGroup: Accessory Names"
 	},
 	"bumper_low_plastic": {
 		"message": "로우 플라스틱",
-		"description": "Id: bumper_low_plastic\n\"Name specification of low bumper\", \"Plastic mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+		"description": "Id: bumper_low_plastic\n\"Name specification of low bumper\"\nGroup: Accessory Names"
 	},
 	"bumper_low_plastic_gray": {
 		"message": "로우 플라스틱 그레이",
-		"description": "Id: bumper_low_plastic_gray\n\"Name specification of low bumper\", \"Plastic mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+		"description": "Id: bumper_low_plastic_gray\n\"Name specification of low bumper\"\nGroup: Accessory Names"
 	},
 	"bumper_painted": {
 		"message": "페인트",
@@ -33130,6 +33222,10 @@
 	"bumper_standard_led": {
 		"message": "일반형 LED",
 		"description": "Id: bumper_standard_led\nStandard version of the interior or accesory\nGroup: Accessory Names"
+	},
+	"bumper_standard_man": {
+		"message": "일반형, MAN",
+		"description": "Id: bumper_standard_man\nGroup: Accessory Names"
 	},
 	"bumper_standard_painted": {
 		"message": "일반형, 페인트",
@@ -34898,6 +34994,10 @@
 	"doorstep_crossroad": {
 		"message": "Crossroad",
 		"description": "Id: doorstep_crossroad\nGroup: Accessory Names"
+	},
+	"doorstep_duty": {
+		"message": "듀티",
+		"description": "Id: doorstep_duty\nGroup: Accessory Names"
 	},
 	"doorstep_hs_stainless_steel": {
 		"message": "HS 스테인리스 스틸",
@@ -36963,6 +37063,10 @@
 		"message": "Razor SUPER",
 		"description": "Id: f_inlay_cab_razor_super\nGroup: Accessory Names"
 	},
+	"f_inlay_cab_spacegray": {
+		"message": "스페이스그레이",
+		"description": "Id: f_inlay_cab_spacegray\nGroup: Accessory Names"
+	},
 	"f_inlay_cab_stock": {
 		"message": "순정",
 		"description": "Id: f_inlay_cab_stock\nStock truck accesory\nGroup: Accessory Names"
@@ -37000,7 +37104,7 @@
 		"description": "Id: f_inlay_chs_individual_lion_s\nGroup: Accessory Names"
 	},
 	"f_inlay_chs_lit_2024": {
-		"message": "Lit 2024",
+		"message": "라이트 2024",
 		"description": "Id: f_inlay_chs_lit_2024\nGroup: Accessory Names"
 	},
 	"f_inlay_chs_painted": {
@@ -37091,6 +37195,10 @@
 		"message": "순정",
 		"description": "Id: f_inlay_chs_stock\nStock truck accesory\nGroup: Accessory Names"
 	},
+	"f_intake_bar_carbon_matte": {
+		"message": "카본 & 매트",
+		"description": "Id: f_intake_bar_carbon_matte\nGroup: Accessory Names"
+	},
 	"f_intake_bar_chromed": {
 		"message": "크롬",
 		"description": "Id: f_intake_bar_chromed\nChromed mirror, doorhandle or other accessory\nGroup: Accessory Names"
@@ -37106,6 +37214,10 @@
 	"f_intake_bar_glossy": {
 		"message": "광택",
 		"description": "Id: f_intake_bar_glossy\nGroup: Accessory Names"
+	},
+	"f_intake_cab_glossy_carbon": {
+		"message": "광택 & 카본",
+		"description": "Id: f_intake_cab_glossy_carbon\nGroup: Accessory Names"
 	},
 	"f_intake_bar_lit": {
 		"message": "라이트",
@@ -37431,6 +37543,14 @@
 		"message": "일반형, 모던",
 		"description": "Id: f_intk_b_cab_standard_modern\n\"Standard version of the interior or accesory\", \"Modernized mirror, doorhandle or other accessory\" (AutoMerged)\nGroup: Accessory Names"
 	},
+	"f_intk_b_chs_chromed": {
+		"message": "크롬",
+		"description": "Id: f_intk_b_chs_chromed\nGroup: Accessory Names"
+	},
+	"f_intk_b_chs_standard": {
+		"message": "일반형",
+		"description": "Id: f_intk_b_chs_standard\nGroup: Accessory Names"
+	},
 	"f_light_bmp_modern": {
 		"message": "모던",
 		"description": "Id: f_light_bmp_modern\nModernized mirror, doorhandle or other accessory\nGroup: Accessory Names"
@@ -37586,6 +37706,10 @@
 	"f_logo_black_lit": {
 		"message": "검정, 라이트",
 		"description": "Id: f_logo_black_lit\nGroup: Accessory Names"
+	},
+	"f_logo_carbon_lit": {
+		"message": "카본, 라이트",
+		"description": "Id: f_logo_carbon_lit\nGroup: Accessory Names"
 	},
 	"f_logo_chromed": {
 		"message": "크롬",
@@ -37774,6 +37898,10 @@
 	"fcover_scania_pacific": {
 		"message": "Scania Pacific",
 		"description": "Id: fcover_scania_pacific\nGroup: Accessory Names"
+	},
+	"fcover_scania_special_2026": {
+		"message": "Scania 스패셜 2026",
+		"description": "Id: fcover_scania_special_2026\nGroup: Accessory Names"
 	},
 	"fcover_titan": {
 		"message": "Titan",
@@ -39611,6 +39739,10 @@
 		"message": "아후가",
 		"description": "Id: horn_ahooga\nGroup: Accessory Names"
 	},
+	"horn_blackberry": {
+		"message": "블랙베리",
+		"description": "Id: horn_blackberry\nGroup: Accessory Names"
+	},
 	"horn_boom": {
 		"message": "Boom",
 		"description": "Id: horn_boom\nGroup: Accessory Names"
@@ -40235,6 +40367,10 @@
 		"message": "Volvo Prism",
 		"description": "Id: intlight_bck_volvo_prism\nGroup: Accessory Names"
 	},
+	"intlight_bgr_amber": {
+		"message": "앰버",
+		"description": "Id: intlight_bgr_amber\nGroup: Accessory Names"
+	},
 	"intlight_bgr_blue": {
 		"message": "파랑",
 		"description": "Id: intlight_bgr_blue\nGroup: Accessory Names"
@@ -40251,6 +40387,10 @@
 		"message": "오렌지",
 		"description": "Id: intlight_bgr_orange\nGroup: Accessory Names"
 	},
+	"intlight_bgr_purple": {
+		"message": "퍼플",
+		"description": "Id: intlight_bgr_purple\nGroup: Accessory Names"
+	},
 	"intlight_bgr_red": {
 		"message": "빨강",
 		"description": "Id: intlight_bgr_red\nGroup: Accessory Names"
@@ -40258,6 +40398,10 @@
 	"intlight_bgr_stock": {
 		"message": "순정",
 		"description": "Id: intlight_bgr_stock\nGroup: Accessory Names"
+	},
+	"intlight_bgr_teal": {
+		"message": "물오리",
+		"description": "Id: intlight_bgr_teal\nGroup: Accessory Names"
 	},
 	"intlight_bgr_violet": {
 		"message": "바이올렛",
@@ -40522,6 +40666,10 @@
 	"mirror_individual_lion_s": {
 		"message": "Individual Lion S",
 		"description": "Id: mirror_individual_lion_s\nGroup: Accessory Names"
+	},
+	"mirror_individual_lion_s_blackberry": {
+		"message": "Individual Lion S, 블랙베리",
+		"description": "Id: mirror_individual_lion_s_blackberry\nGroup: Accessory Names"
 	},
 	"mirror_individual_lion_s_sensor": {
 		"message": "Individual Lion S, 센서",
@@ -41011,6 +41159,10 @@
 		"message": "새틴",
 		"description": "Id: r_chs_cover_satin\nSpecific name of accessory (eg ch.cover or sideskirt for Renault T)\nGroup: Accessory Names"
 	},
+	"r_chs_cover_standard": {
+		"message": "일반형",
+		"description": "Id: r_chs_cover_standard\nGroup: Accessory Names"
+	},
 	"r_chs_cover_stock": {
 		"message": "순정",
 		"description": "Id: r_chs_cover_stock\nStock truck accesory\nGroup: Accessory Names"
@@ -41034,6 +41186,42 @@
 	"r_deflector_painted": {
 		"message": "페인트",
 		"description": "Id: r_deflector_painted\nPainted mirror, doorhandle or other accessory\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_25cm": {
+		"message": "페인트, 25cm",
+		"description": "Id: r_deflector_painted_25cm\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_25cm_aero": {
+		"message": "페인트, 25cm 에어로",
+		"description": "Id: r_deflector_painted_25cm_aero\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_25cm_chrome_strip": {
+		"message": "페인트, 25cm 크롬 스트립",
+		"description": "Id: r_deflector_painted_25cm_chrome_strip\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_25cm_long": {
+		"message": "페인트, 25cm 롱",
+		"description": "Id: r_deflector_painted_25cm_long\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_5cm": {
+		"message": "페인트, 5cm",
+		"description": "Id: r_deflector_painted_5cm\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_5cm_aero": {
+		"message": "페인트, 5cm 에어로",
+		"description": "Id: r_deflector_painted_5cm_aero\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_5cm_chrome_strip": {
+		"message": "페인트, 5cm 크롬 스트립",
+		"description": "Id: r_deflector_painted_5cm_chrome_strip\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_5cm_long": {
+		"message": "페인트, 5cm 롱",
+		"description": "Id: r_deflector_painted_5cm_long\nGroup: Accessory Names"
+	},
+	"r_deflector_painted_5cm_short": {
+		"message": "페인트, 5cm 숏",
+		"description": "Id: r_deflector_painted_5cm_short\nGroup: Accessory Names"
 	},
 	"r_deflector_painted_ii": {
 		"message": "페인트 II",
@@ -41094,6 +41282,18 @@
 	"r_grill_chromed": {
 		"message": "크롬",
 		"description": "Id: r_grill_chromed\nChromed mirror, doorhandle or other accessory\nGroup: Accessory Names"
+	},
+	"r_grill_hs_crossbar_blackberry_basic": {
+		"message": "HS 크로스바 블랙베리 기본",
+		"description": "Id: r_grill_hs_crossbar_blackberry_basic\nGroup: Accessory Names"
+	},
+	"r_grill_hs_crossbar_blackberry_lightbox": {
+		"message": "HS 크로스바 블랙베리 라이트박스",
+		"description": "Id: r_grill_hs_crossbar_blackberry_lightbox\nGroup: Accessory Names"
+	},
+	"r_grill_hs_crossbar_blackberry_lightbox_led": {
+		"message": "HS 크로스바 블랙베리 라이트박스, LED",
+		"description": "Id: r_grill_hs_crossbar_blackberry_lightbox_led\nGroup: Accessory Names"
 	},
 	"r_grill_david": {
 		"message": "David",
@@ -41674,6 +41874,10 @@
 	"rcover_scania_chromed": {
 		"message": "Scania, 크롬",
 		"description": "Id: rcover_scania_chromed\nGroup: Accessory Names"
+	},
+	"rcover_scania_special_2026": {
+		"message": "Scania 스패셜 2026",
+		"description": "Id: rcover_scania_special_2026\nGroup: Accessory Names"
 	},
 	"rcover_sirius": {
 		"message": "시리우스",
@@ -42323,9 +42527,33 @@
 		"message": "에어로",
 		"description": "Id: s_deflector_aero\nGroup: Accessory Names"
 	},
+	"s_deflector_heavy_duty_painted": {
+		"message": "헤비 듀티, 페인트",
+		"description": "Id: s_deflector_heavy_duty_painted\nGroup: Accessory Names"
+	},
 	"s_deflector_painted": {
 		"message": "페인트",
 		"description": "Id: s_deflector_painted\nPainted mirror, doorhandle or other accessory\nGroup: Accessory Names"
+	},
+	"s_deflector_painted_12cm": {
+		"message": "페인트, 12cm",
+		"description": "Id: s_deflector_painted_12cm\nGroup: Accessory Names"
+	},
+	"s_deflector_painted_45cm": {
+		"message": "페인트, 45cm",
+		"description": "Id: s_deflector_painted_45cm\nGroup: Accessory Names"
+	},
+	"s_deflector_painted_53cm": {
+		"message": "페인트, 53cm",
+		"description": "Id: s_deflector_painted_53cm\nGroup: Accessory Names"
+	},
+	"s_deflector_painted_53cm_chrome_strip": {
+		"message": "페인트, 53cm 크롬 스트립",
+		"description": "Id: s_deflector_painted_53cm_chrome_strip\nGroup: Accessory Names"
+	},
+	"s_deflector_painted_66cm": {
+		"message": "페인트, 66cm",
+		"description": "Id: s_deflector_painted_66cm\nGroup: Accessory Names"
 	},
 	"s_deflector_painted_aero": {
 		"message": "페인트 에어로",
@@ -42682,6 +42910,10 @@
 	"sideskirt_painted_aero": {
 		"message": "페인트, 에어로",
 		"description": "Id: sideskirt_painted_aero\n\"Painted mirror, doorhandle or other accessory\", \"Aerodynamic version of sideskirt, fender or other accessory\" (AutoMerged)\nGroup: Accessory Names"
+	},
+	"sideskirt_painted_aero_ii": {
+		"message": "페인트, 에어로 II",
+		"description": "Id: sideskirt_painted_aero_ii\nGroup: Accessory Names"
 	},
 	"sideskirt_painted_chromed": {
 		"message": "페인트 & 크롬",
@@ -43047,6 +43279,10 @@
 		"message": "검정",
 		"description": "Id: sunshield_black\nGroup: Accessory Names"
 	},
+	"sunshield_carbon": {
+		"message": "카본",
+		"description": "Id: sunshield_carbon\nGroup: Accessory Names"
+	},
 	"sunshield_individual_lion_s": {
 		"message": "Individual Lion S",
 		"description": "Id: sunshield_individual_lion_s\nGroup: Accessory Names"
@@ -43062,6 +43298,10 @@
 	"sunshield_painted_glossy": {
 		"message": "페인트 & 광택",
 		"description": "Id: sunshield_painted_glossy\nGroup: Accessory Names"
+	},
+	"sunshield_painted_ii": {
+		"message": "페인트 II",
+		"description": "Id: sunshield_painted_ii\nGroup: Accessory Names"
 	},
 	"sunshield_standard": {
 		"message": "일반형",
@@ -43253,7 +43493,7 @@
 	},
 	"tank_2x205_l": {
 		"message": "2x 205 l",
-		"description": "Id: tank_2x205_l\nGroup: Accessory Names"
+		"description": "Id: tank_2x205_l\nLitre\nGroup: Accessory Names"
 	},
 	"tank_310_200_l": {
 		"message": "310 + 200 l",
@@ -43273,7 +43513,7 @@
 	},
 	"tank_3x205_l": {
 		"message": "3x 205 l",
-		"description": "Id: tank_3x205_l\nGroup: Accessory Names"
+		"description": "Id: tank_3x205_l\nLitre\nGroup: Accessory Names"
 	},
 	"tank_400_200_l": {
 		"message": "400 + 200 l",
@@ -43313,7 +43553,7 @@
 	},
 	"tank_4x205_l": {
 		"message": "4x 205 l",
-		"description": "Id: tank_4x205_l\nGroup: Accessory Names"
+		"description": "Id: tank_4x205_l\nLitre\nGroup: Accessory Names"
 	},
 	"tank_500_500_l": {
 		"message": "500 + 500 l",
@@ -43329,11 +43569,11 @@
 	},
 	"tank_525_l": {
 		"message": "525 l",
-		"description": "Id: tank_525_l\nGroup: Accessory Names"
+		"description": "Id: tank_525_l\nLitre\nGroup: Accessory Names"
 	},
 	"tank_525_l_185_l": {
 		"message": "525 l + 185 l",
-		"description": "Id: tank_525_l_185_l\nGroup: Accessory Names"
+		"description": "Id: tank_525_l_185_l\nLitre\nGroup: Accessory Names"
 	},
 	"tank_565_400_l": {
 		"message": "565 + 400 l",
@@ -43354,6 +43594,10 @@
 	"tank_650_420_l": {
 		"message": "650 + 420 l",
 		"description": "Id: tank_650_420_l\nLitre\nGroup: Accessory Names"
+	},
+	"tank_700_355_l": {
+		"message": "355 + 700 l",
+		"description": "Id: tank_700_355_l\nLitre\nGroup: Accessory Names"
 	},
 	"tank_710_290_l": {
 		"message": "290 + 710 l",
@@ -43394,6 +43638,18 @@
 	"tank_940_l": {
 		"message": "940 l",
 		"description": "Id: tank_940_l\nLitre\nGroup: Accessory Names"
+	},
+	"tank_960_l": {
+		"message": "960 l",
+		"description": "Id: tank_960_l\nLitre\nGroup: Accessory Names"
+	},
+	"tank_960_l_pressure_assembly": {
+		"message": "960 l + 압력 어셈블리",
+		"description": "Id: tank_960_l_pressure_assembly\nLitre\nGroup: Accessory Names"
+	},
+	"tank_960_l_pressure_assembly_ii": {
+		"message": "960 l + 압력 어셈블리 II",
+		"description": "Id: tank_960_l_pressure_assembly_ii\nLitre\nGroup: Accessory Names"
 	},
 	"tank_965_l": {
 		"message": "965 l",
@@ -43550,6 +43806,10 @@
 	"toy_chihuahua_bobblehead": {
 		"message": "치와와 보블헤드",
 		"description": "Id: toy_chihuahua_bobblehead\nGroup: Accessory Names"
+	},
+	"toy_chocolate_hand_bell": {
+		"message": "초콜릿 핸드 벨",
+		"description": "Id: toy_chocolate_hand_bell\nGroup: Accessory Names"
 	},
 	"toy_christmas_bells": {
 		"message": "크리스마스 벨",
@@ -43862,6 +44122,10 @@
 	"toy_fire_extinguisher": {
 		"message": "소화기",
 		"description": "Id: toy_fire_extinguisher\nGroup: Accessory Names"
+	},
+	"toy_first_skier_snowman": {
+		"message": "퍼스트 스키어 스노우맨",
+		"description": "Id: toy_first_skier_snowman\nGroup: Accessory Names"
 	},
 	"toy_flame_pillow": {
 		"message": "불꽃 무늬 베개",
@@ -44395,6 +44659,10 @@
 		"message": "올드 오크 증기 기관차",
 		"description": "Id: toy_old_oak_steam_train\nGroup: Accessory Names"
 	},
+	"toy_opening_night_drum": {
+		"message": "개벽 드럼",
+		"description": "Id: toy_opening_night_drum\nGroup: Accessory Names"
+	},
 	"toy_pace_pete_bobblehead": {
 		"message": "페이스 피트 보블헤드",
 		"description": "Id: toy_pace_pete_bobblehead\nGroup: Accessory Names"
@@ -44470,6 +44738,10 @@
 	"toy_portugal_pennant": {
 		"message": "포르투갈 페넌트",
 		"description": "Id: toy_portugal_pennant\nGroup: Accessory Names"
+	},
+	"toy_postbox_mug": {
+		"message": "우체통 머그잔",
+		"description": "Id: toy_postbox_mug\nGroup: Accessory Names"
 	},
 	"toy_pot_of_gold": {
 		"message": "Pot of Gold",
@@ -45007,6 +45279,10 @@
 		"message": "예스터이어 테디 베어",
 		"description": "Id: toy_yesteryear_teddy_bear\nGroup: Accessory Names"
 	},
+	"toy_yule_goat_marionette": {
+		"message": "율 염소 마리오네트",
+		"description": "Id: toy_yule_goat_marionette\nGroup: Accessory Names"
+	},
 	"toy_zzz_pillow": {
 		"message": "ZZZ 베개",
 		"description": "Id: toy_zzz_pillow\nGroup: Accessory Names"
@@ -45496,11 +45772,11 @@
 		"description": "Id: pj_amber_glory_metallic\nGroup: Names of paintjob accessories."
 	},
 	"pj_amber_orange": {
-		"message": "Amber 오렌지",
+		"message": "앰버 오렌지",
 		"description": "Id: pj_amber_orange\nGroup: Names of paintjob accessories."
 	},
 	"pj_amber_yellow": {
-		"message": "Amber 노랑",
+		"message": "앰버 노랑",
 		"description": "Id: pj_amber_yellow\nGroup: Names of paintjob accessories."
 	},
 	"pj_amor": {
@@ -46384,7 +46660,7 @@
 		"description": "Id: pj_green_metallic\nGroup: Names of paintjob accessories."
 	},
 	"pj_grey_blue": {
-		"message": "Grey Blue",
+		"message": "그레이 블루",
 		"description": "Id: pj_grey_blue\nGroup: Names of paintjob accessories."
 	},
 	"pj_grim_reaper": {
@@ -46398,6 +46674,10 @@
 	"pj_halloween_pumpkin": {
 		"message": "할로윈 호박",
 		"description": "Id: pj_halloween_pumpkin\nGroup: Names of paintjob accessories."
+	},
+	"pj_halo_grey": {
+		"message": "헤일로 그레이",
+		"description": "Id: pj_halo_grey\nGroup: Names of paintjob accessories."
 	},
 	"pj_happy_snowman": {
 		"message": "해피 스노우맨",
@@ -47200,7 +47480,7 @@
 		"description": "Id: pj_pure_black_metallic\nGroup: Names of paintjob accessories."
 	},
 	"pj_pure_grey": {
-		"message": "Pure Grey",
+		"message": "퓨어 그레이",
 		"description": "Id: pj_pure_grey\nGroup: Names of paintjob accessories."
 	},
 	"pj_pure_white": {
@@ -47444,7 +47724,7 @@
 		"description": "Id: pj_silver\nGroup: Names of paintjob accessories."
 	},
 	"pj_silver_grey": {
-		"message": "Silver Grey",
+		"message": "실버 그레이",
 		"description": "Id: pj_silver_grey\nGroup: Names of paintjob accessories."
 	},
 	"pj_silver_metallic": {
@@ -47584,7 +47864,7 @@
 		"description": "Id: pj_steel_bite\nGroup: Names of paintjob accessories."
 	},
 	"pj_stone_grey": {
-		"message": "Stone Grey",
+		"message": "스톤 그레이",
 		"description": "Id: pj_stone_grey\nGroup: Names of paintjob accessories."
 	},
 	"pj_stormy_blue": {
@@ -48436,7 +48716,7 @@
 		"description": "Id: ls_dn73_bran_romania"
 	},
 	"ls_dn73_e574_carpathian_mountains_romania": {
-		"message": "DN73/E574 (Carpathian Mountains), Romania",
+		"message": "DN73/E574 (카르파티아 산맥), 루마니아",
 		"description": "Id: ls_dn73_e574_carpathian_mountains_romania"
 	},
 	"ls_double_trailer_handling": {
@@ -48946,6 +49226,10 @@
 	"blke_cut_edirne_desc": {
 		"message": "에디르네는 1453년 콘스탄티노플이 정복되기 전까지 거의 한 세기 동안 오스만 제국의 수도 역할을 했습니다.<br><br>14세기부터 이어져 온 에디르네의 커크피나르 올리브유 레슬링 축제는 선수들에게 거의 2톤에 달하는 올리브유를 뿌리며, 가장 오래된 스포츠 대회로 기네스 기록을 보유하고 있습니다.",
 		"description": "Id: blke_cut_edirne_desc\nGroup: Viewpoint descriptions for Tourist Jobs photo album"
+	},
+	"blke_cut_istanbul_desc": {
+		"message": "이스탄불은 흑해와 마르마라해 사이에 위치한 보스포루스 해협을 경계로 두 대륙에 걸쳐 있는, 세계에서 유일한 도시입니다.<br><br>비잔틴 시대에 그리스어를 사용하던 현지인들에게 콘스탄티노플은 그저 도시(폴리스, Polis) 그 자체였기에, 그 주변에 사는 사람들은 자신들이 \"스티미 폴린\", 즉 \"도시로 간다\"고 말했을 거예요.",
+		"description": "Id: blke_cut_istanbul_desc\nGroup: Viewpoint descriptions for Tourist Jobs photo album"
 	},
 	"blke_cut_orsova_desc": {
 		"message": "오르쇼바는 루마니아 남서부에 위치한 다뉴브 강의 마을로, 체르나 강이 다뉴브 강과 만나는 지점 근처의 철문 협곡 바로 위에 자리잡고 있습니다.<br><br>철문 I 댐 건설로 다뉴브 강 수위가 약 30미터 상승하면서 1970년에 옛 오르쇼바 강이 물에 잠겼습니다. 주민들은 1966년부터 1971년 사이에 더 높은 지대에 새로 조성된 완전히 새로운 마을로 이주했습니다.",
